@@ -1,0 +1,8 @@
+paso,registros_entrada,registros_salida,registros_excluidos,motivo
+0. Carga de la base,2150,2150,0,Base original descargada
+1. Estandarización de nombres y textos,2150,2150,0,Se renombran columnas y se limpian espacios. No se elimina ningún registro
+2. Eliminación de duplicados,2150,2150,0,"Registros repetidos por año, colegio, grado y área"
+3. Filtro de grados 5.° y 9.°,2150,1406,744,Se excluyen los registros de grado 3.°
+4. Exclusión de registros sin puntaje,1406,1378,28,Puntaje no publicado por bajo número de evaluados
+5. Validación de rangos y consistencia,1378,1378,0,"Puntaje fuera de 100-500, desviación no positiva o niveles que no suman cerca de 100"
+6. Creación de variables derivadas,1378,1378,0,"Se agregan zona, nombre de comuna, pct_bajo y pct_alto"

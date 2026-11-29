@@ -1,0 +1,19 @@
+variable,tipo,descripcion,rol,faltantes_base_original
+anio,Entero,Año de aplicación de la prueba. Siempre es 2017,Control,0 %
+codigo_dane,Texto,"Código DANE del colegio, de 12 dígitos",Llave única,0 %
+establecimiento_educativo,Texto,Nombre del colegio,Identificación,0 %
+sector_educativo,Categórica,"Oficial, privado o contratación",Explicativa,0 %
+comuna,Entero,Código de la comuna (1 a 16) o corregimiento (50 a 90),Explicativa,0 %
+nombre_comuna,Categórica,Nombre de la comuna o corregimiento. Variable creada,Descriptiva,No aplica
+zona,Categórica,Urbana para comunas y rural para corregimientos. Variable creada,Explicativa,No aplica
+grado,Categórica,5 o 9,Explicativa,0 %
+area,Categórica,Lenguaje o matemáticas,Separa la variable objetivo,0 %
+puntaje_promedio,Numérica,"Puntaje promedio del colegio, escala 100 a 500",Objetivo (lenguaje) y complementaria (matemáticas),"2,5 %"
+desviacion,Numérica,Desviación estándar de los puntajes dentro del colegio,Descriptiva,"2,5 %"
+nivel_insuficiente,Numérica,% de estudiantes en nivel insuficiente (antes nivel_superior),Descriptiva,0 %
+nivel_minimo,Numérica,% de estudiantes en nivel mínimo,Descriptiva,0 %
+nivel_satisfactorio,Numérica,% de estudiantes en nivel satisfactorio,Descriptiva,0 %
+nivel_avanzado,Numérica,% de estudiantes en nivel avanzado,Descriptiva,0 %
+pct_bajo,Numérica,Insuficiente + mínimo. Variable creada,Descriptiva,No aplica
+pct_alto,Numérica,Satisfactorio + avanzado. Variable creada,Descriptiva,No aplica
+atipico,Lógica,Atípico por rango intercuartílico dentro de grado y área,Control,No aplica
