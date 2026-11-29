@@ -1,0 +1,1379 @@
+anio,codigo_dane,establecimiento_educativo,sector_educativo,comuna,nombre_comuna,zona,grado,area,puntaje_promedio,desviacion,nivel_insuficiente,nivel_minimo,nivel_satisfactorio,nivel_avanzado,pct_bajo,pct_alto,atipico
+2017,105001000001,inst educ jose maria velaz,oficial,2,Santa Cruz,urbana,5,lenguaje,312.0,58.0,11,46,33,11,57,44,False
+2017,105001000001,inst educ jose maria velaz,oficial,2,Santa Cruz,urbana,5,matematicas,286.0,58.0,51,28,15,6,79,21,False
+2017,105001000001,inst educ jose maria velaz,oficial,2,Santa Cruz,urbana,9,lenguaje,310.0,58.0,7,51,39,4,58,43,False
+2017,105001000001,inst educ jose maria velaz,oficial,2,Santa Cruz,urbana,9,matematicas,292.0,58.0,21,63,14,2,84,16,False
+2017,105001000043,inst educ barrio santa cruz,oficial,2,Santa Cruz,urbana,5,lenguaje,286.0,49.0,19,54,25,2,73,27,False
+2017,105001000043,inst educ barrio santa cruz,oficial,2,Santa Cruz,urbana,5,matematicas,255.0,53.0,66,27,3,3,93,6,False
+2017,105001000043,inst educ barrio santa cruz,oficial,2,Santa Cruz,urbana,9,lenguaje,290.0,62.0,17,52,26,4,69,30,False
+2017,105001000043,inst educ barrio santa cruz,oficial,2,Santa Cruz,urbana,9,matematicas,273.0,50.0,35,61,2,2,96,4,False
+2017,105001000132,inst educ jose maria bernal,oficial,16,Belén,urbana,5,lenguaje,315.0,76.0,15,41,27,18,56,45,False
+2017,105001000132,inst educ jose maria bernal,oficial,16,Belén,urbana,5,matematicas,281.0,63.0,54,23,16,7,77,23,False
+2017,105001000132,inst educ jose maria bernal,oficial,16,Belén,urbana,9,lenguaje,351.0,55.0,0,26,61,13,26,74,False
+2017,105001000132,inst educ jose maria bernal,oficial,16,Belén,urbana,9,matematicas,334.0,60.0,6,54,33,7,60,40,False
+2017,105001000141,inst educ camilo torres restrepo,oficial,4,Aranjuez,urbana,5,lenguaje,311.0,54.0,8,46,41,5,54,46,False
+2017,105001000141,inst educ camilo torres restrepo,oficial,4,Aranjuez,urbana,5,matematicas,320.0,46.0,15,46,31,8,61,39,False
+2017,105001000141,inst educ camilo torres restrepo,oficial,4,Aranjuez,urbana,9,lenguaje,317.0,54.0,9,41,46,4,50,50,False
+2017,105001000141,inst educ camilo torres restrepo,oficial,4,Aranjuez,urbana,9,matematicas,289.0,54.0,28,50,22,0,78,22,False
+2017,105001000167,col la pastora-en administracion (ac),contratacion,1,Popular,urbana,5,lenguaje,330.0,45.0,4,27,60,9,31,69,False
+2017,105001000167,col la pastora-en administracion (ac),contratacion,1,Popular,urbana,5,matematicas,290.0,46.0,42,42,16,0,84,16,False
+2017,105001000175,inst educ gabriel restrepo moreno,oficial,3,Manrique,urbana,5,lenguaje,304.0,52.0,9,53,29,9,62,38,False
+2017,105001000175,inst educ gabriel restrepo moreno,oficial,3,Manrique,urbana,5,matematicas,281.0,56.0,48,33,18,1,81,19,False
+2017,105001000175,inst educ gabriel restrepo moreno,oficial,3,Manrique,urbana,9,lenguaje,287.0,55.0,15,55,30,0,70,30,False
+2017,105001000175,inst educ gabriel restrepo moreno,oficial,3,Manrique,urbana,9,matematicas,273.0,55.0,40,48,10,2,88,12,False
+2017,105001000205,inst educ san agustin,oficial,4,Aranjuez,urbana,5,lenguaje,269.0,57.0,30,51,15,5,81,20,False
+2017,105001000205,inst educ san agustin,oficial,4,Aranjuez,urbana,5,matematicas,241.0,51.0,86,7,3,3,93,6,False
+2017,105001000205,inst educ san agustin,oficial,4,Aranjuez,urbana,9,lenguaje,323.0,55.0,6,34,56,4,40,60,False
+2017,105001000205,inst educ san agustin,oficial,4,Aranjuez,urbana,9,matematicas,296.0,55.0,26,56,17,1,82,18,False
+2017,105001000256,inst educ hector abad gomez,oficial,10,La Candelaria,urbana,5,lenguaje,299.0,58.0,18,50,23,10,68,33,False
+2017,105001000256,inst educ hector abad gomez,oficial,10,La Candelaria,urbana,5,matematicas,261.0,56.0,68,22,6,4,90,10,False
+2017,105001000256,inst educ hector abad gomez,oficial,10,La Candelaria,urbana,9,lenguaje,313.0,57.0,9,42,47,3,51,50,False
+2017,105001000256,inst educ hector abad gomez,oficial,10,La Candelaria,urbana,9,matematicas,287.0,57.0,28,51,19,2,79,21,False
+2017,105001000353,inst educ juan de la cruz posada,oficial,8,Villa Hermosa,urbana,5,lenguaje,318.0,61.0,10,37,39,14,47,53,False
+2017,105001000353,inst educ juan de la cruz posada,oficial,8,Villa Hermosa,urbana,5,matematicas,270.0,58.0,63,23,10,4,86,14,False
+2017,105001000353,inst educ juan de la cruz posada,oficial,8,Villa Hermosa,urbana,9,lenguaje,325.0,57.0,6,35,54,5,41,59,False
+2017,105001000353,inst educ juan de la cruz posada,oficial,8,Villa Hermosa,urbana,9,matematicas,289.0,55.0,25,61,12,1,86,13,False
+2017,105001000396,inst educ jose acevedo y gomez,oficial,15,Guayabal,urbana,5,lenguaje,299.0,59.0,20,42,31,7,62,38,False
+2017,105001000396,inst educ jose acevedo y gomez,oficial,15,Guayabal,urbana,5,matematicas,288.0,61.0,45,38,9,7,83,16,False
+2017,105001000396,inst educ jose acevedo y gomez,oficial,15,Guayabal,urbana,9,lenguaje,302.0,56.0,9,51,36,4,60,40,False
+2017,105001000396,inst educ jose acevedo y gomez,oficial,15,Guayabal,urbana,9,matematicas,279.0,57.0,39,48,12,1,87,13,False
+2017,105001000418,inst educ la milagrosa,oficial,9,Buenos Aires,urbana,5,lenguaje,330.0,70.0,11,33,36,20,44,56,False
+2017,105001000418,inst educ la milagrosa,oficial,9,Buenos Aires,urbana,5,matematicas,308.0,71.0,36,32,13,20,68,33,False
+2017,105001000418,inst educ la milagrosa,oficial,9,Buenos Aires,urbana,9,lenguaje,291.0,60.0,18,49,31,3,67,34,False
+2017,105001000418,inst educ la milagrosa,oficial,9,Buenos Aires,urbana,9,matematicas,271.0,55.0,39,52,7,2,91,9,False
+2017,105001000485,inst educ la salle de campoamor,oficial,15,Guayabal,urbana,5,lenguaje,317.0,64.0,12,44,28,15,56,43,False
+2017,105001000485,inst educ la salle de campoamor,oficial,15,Guayabal,urbana,5,matematicas,301.0,62.0,37,36,17,9,73,26,False
+2017,105001000485,inst educ la salle de campoamor,oficial,15,Guayabal,urbana,9,lenguaje,336.0,53.0,0,36,56,8,36,64,False
+2017,105001000485,inst educ la salle de campoamor,oficial,15,Guayabal,urbana,9,matematicas,323.0,69.0,11,54,24,11,65,35,False
+2017,105001000493,inst educ ramon giraldo ceballos,oficial,16,Belén,urbana,5,lenguaje,288.0,49.0,18,54,25,3,72,28,False
+2017,105001000493,inst educ ramon giraldo ceballos,oficial,16,Belén,urbana,5,matematicas,266.0,60.0,66,16,14,4,82,18,False
+2017,105001000493,inst educ ramon giraldo ceballos,oficial,16,Belén,urbana,9,lenguaje,305.0,64.0,15,41,40,3,56,43,False
+2017,105001000493,inst educ ramon giraldo ceballos,oficial,16,Belén,urbana,9,matematicas,282.0,66.0,41,44,12,3,85,15,False
+2017,105001000566,inst educ caracas,oficial,8,Villa Hermosa,urbana,5,lenguaje,309.0,60.0,13,43,33,11,56,44,False
+2017,105001000566,inst educ caracas,oficial,8,Villa Hermosa,urbana,5,matematicas,293.0,70.0,46,33,12,9,79,21,False
+2017,105001000566,inst educ caracas,oficial,8,Villa Hermosa,urbana,9,lenguaje,299.0,61.0,8,60,27,5,68,32,False
+2017,105001000566,inst educ caracas,oficial,8,Villa Hermosa,urbana,9,matematicas,284.0,47.0,27,64,8,1,91,9,False
+2017,105001000621,inst educ escuela normal superior de medellin,oficial,8,Villa Hermosa,urbana,5,lenguaje,303.0,58.0,15,47,28,10,62,38,False
+2017,105001000621,inst educ escuela normal superior de medellin,oficial,8,Villa Hermosa,urbana,5,matematicas,295.0,62.0,43,29,20,8,72,28,False
+2017,105001000621,inst educ escuela normal superior de medellin,oficial,8,Villa Hermosa,urbana,9,lenguaje,345.0,62.0,4,27,54,16,31,70,False
+2017,105001000621,inst educ escuela normal superior de medellin,oficial,8,Villa Hermosa,urbana,9,matematicas,328.0,66.0,12,51,30,7,63,37,False
+2017,105001000795,inst educ alfredo cock arango,oficial,6,Doce de Octubre,urbana,5,lenguaje,316.0,45.0,4,45,45,6,49,51,False
+2017,105001000795,inst educ alfredo cock arango,oficial,6,Doce de Octubre,urbana,5,matematicas,279.0,51.0,51,36,9,4,87,13,False
+2017,105001000795,inst educ alfredo cock arango,oficial,6,Doce de Octubre,urbana,9,lenguaje,309.0,55.0,4,49,45,2,53,47,False
+2017,105001000795,inst educ alfredo cock arango,oficial,6,Doce de Octubre,urbana,9,matematicas,296.0,62.0,25,59,12,4,84,16,False
+2017,105001000809,inst educ perpetuo socorro,oficial,13,San Javier,urbana,5,lenguaje,296.0,58.0,16,52,25,7,68,32,False
+2017,105001000809,inst educ perpetuo socorro,oficial,13,San Javier,urbana,5,matematicas,271.0,62.0,60,25,9,6,85,15,False
+2017,105001000809,inst educ perpetuo socorro,oficial,13,San Javier,urbana,9,lenguaje,318.0,63.0,13,30,51,6,43,57,False
+2017,105001000809,inst educ perpetuo socorro,oficial,13,San Javier,urbana,9,matematicas,288.0,61.0,30,51,19,0,81,19,False
+2017,105001000841,inst educ jesus maria - el rosal,oficial,5,Castilla,urbana,5,lenguaje,359.0,58.0,2,20,49,29,22,78,False
+2017,105001000841,inst educ jesus maria - el rosal,oficial,5,Castilla,urbana,5,matematicas,328.0,59.0,15,47,21,17,62,38,False
+2017,105001000841,inst educ jesus maria - el rosal,oficial,5,Castilla,urbana,9,lenguaje,359.0,50.0,1,11,76,12,12,88,False
+2017,105001000841,inst educ jesus maria - el rosal,oficial,5,Castilla,urbana,9,matematicas,348.0,50.0,1,49,42,8,50,50,False
+2017,105001000868,inst educ republica de venezuela,oficial,16,Belén,urbana,5,lenguaje,292.0,55.0,19,54,22,6,73,28,False
+2017,105001000868,inst educ republica de venezuela,oficial,16,Belén,urbana,5,matematicas,269.0,48.0,61,28,9,2,89,11,False
+2017,105001000868,inst educ republica de venezuela,oficial,16,Belén,urbana,9,lenguaje,327.0,50.0,3,42,53,3,45,56,False
+2017,105001000868,inst educ republica de venezuela,oficial,16,Belén,urbana,9,matematicas,320.0,63.0,8,64,14,14,72,28,False
+2017,105001000876,i.e. javiera londoño-sevilla,oficial,4,Aranjuez,urbana,5,lenguaje,309.0,62.0,14,44,30,13,58,43,False
+2017,105001000876,i.e. javiera londoño-sevilla,oficial,4,Aranjuez,urbana,5,matematicas,282.0,56.0,49,34,13,5,83,18,False
+2017,105001000876,i.e. javiera londoño-sevilla,oficial,4,Aranjuez,urbana,9,lenguaje,336.0,51.0,0,37,56,7,37,63,False
+2017,105001000876,i.e. javiera londoño-sevilla,oficial,4,Aranjuez,urbana,9,matematicas,322.0,66.0,12,55,26,7,67,33,False
+2017,105001000931,inst educ diego echavarria misas,oficial,5,Castilla,urbana,5,lenguaje,322.0,61.0,9,38,40,14,47,54,False
+2017,105001000931,inst educ diego echavarria misas,oficial,5,Castilla,urbana,5,matematicas,293.0,55.0,41,37,15,7,78,22,False
+2017,105001000931,inst educ diego echavarria misas,oficial,5,Castilla,urbana,9,lenguaje,335.0,60.0,4,32,54,10,36,64,False
+2017,105001000931,inst educ diego echavarria misas,oficial,5,Castilla,urbana,9,matematicas,306.0,62.0,22,48,28,2,70,30,False
+2017,105001000981,inst educ gilberto alzate avendaño,oficial,4,Aranjuez,urbana,5,lenguaje,290.0,60.0,19,53,19,9,72,28,False
+2017,105001000981,inst educ gilberto alzate avendaño,oficial,4,Aranjuez,urbana,5,matematicas,263.0,55.0,66,24,7,3,90,10,False
+2017,105001000981,inst educ gilberto alzate avendaño,oficial,4,Aranjuez,urbana,9,lenguaje,317.0,62.0,10,38,46,6,48,52,False
+2017,105001000981,inst educ gilberto alzate avendaño,oficial,4,Aranjuez,urbana,9,matematicas,294.0,61.0,27,54,16,4,81,20,False
+2017,105001000990,inst educ gonzalo restrepo jaramillo,oficial,9,Buenos Aires,urbana,5,lenguaje,321.0,62.0,9,43,32,16,52,48,False
+2017,105001000990,inst educ gonzalo restrepo jaramillo,oficial,9,Buenos Aires,urbana,5,matematicas,287.0,63.0,45,32,15,8,77,23,False
+2017,105001000990,inst educ gonzalo restrepo jaramillo,oficial,9,Buenos Aires,urbana,9,lenguaje,316.0,58.0,10,41,44,4,51,48,False
+2017,105001000990,inst educ gonzalo restrepo jaramillo,oficial,9,Buenos Aires,urbana,9,matematicas,285.0,56.0,30,53,17,1,83,18,False
+2017,105001001023,inst educ antonio ricaurte,oficial,16,Belén,urbana,5,lenguaje,295.0,61.0,22,49,21,8,71,29,False
+2017,105001001023,inst educ antonio ricaurte,oficial,16,Belén,urbana,5,matematicas,255.0,56.0,74,18,4,4,92,8,False
+2017,105001001023,inst educ antonio ricaurte,oficial,16,Belén,urbana,9,lenguaje,309.0,57.0,7,53,37,4,60,41,False
+2017,105001001023,inst educ antonio ricaurte,oficial,16,Belén,urbana,9,matematicas,292.0,48.0,22,64,15,0,86,15,False
+2017,105001001121,inst educ jose roberto vasquez,oficial,3,Manrique,urbana,5,lenguaje,283.0,56.0,27,46,23,5,73,28,False
+2017,105001001121,inst educ jose roberto vasquez,oficial,3,Manrique,urbana,5,matematicas,278.0,60.0,56,30,8,6,86,14,False
+2017,105001001121,inst educ jose roberto vasquez,oficial,3,Manrique,urbana,9,lenguaje,314.0,56.0,9,42,45,4,51,49,False
+2017,105001001121,inst educ jose roberto vasquez,oficial,3,Manrique,urbana,9,matematicas,264.0,45.0,41,53,6,0,94,6,False
+2017,105001001155,inst educ san juan bautista de la salle,oficial,3,Manrique,urbana,5,lenguaje,309.0,56.0,11,49,31,10,60,41,False
+2017,105001001155,inst educ san juan bautista de la salle,oficial,3,Manrique,urbana,5,matematicas,282.0,62.0,53,27,13,7,80,20,False
+2017,105001001155,inst educ san juan bautista de la salle,oficial,3,Manrique,urbana,9,lenguaje,305.0,54.0,9,45,43,3,54,46,False
+2017,105001001155,inst educ san juan bautista de la salle,oficial,3,Manrique,urbana,9,matematicas,293.0,49.0,21,67,11,1,88,12,False
+2017,105001001163,inst educ la asuncion,oficial,2,Santa Cruz,urbana,5,lenguaje,328.0,52.0,4,44,37,15,48,52,False
+2017,105001001163,inst educ la asuncion,oficial,2,Santa Cruz,urbana,5,matematicas,308.0,53.0,35,31,27,7,66,34,False
+2017,105001001163,inst educ la asuncion,oficial,2,Santa Cruz,urbana,9,lenguaje,348.0,59.0,0,28,56,16,28,72,False
+2017,105001001163,inst educ la asuncion,oficial,2,Santa Cruz,urbana,9,matematicas,334.0,62.0,10,49,34,7,59,41,False
+2017,105001001198,inst educ aures,oficial,7,Robledo,urbana,5,lenguaje,285.0,55.0,17,60,20,4,77,24,False
+2017,105001001198,inst educ aures,oficial,7,Robledo,urbana,5,matematicas,269.0,57.0,63,23,12,3,86,15,False
+2017,105001001198,inst educ aures,oficial,7,Robledo,urbana,9,lenguaje,306.0,61.0,11,40,46,3,51,49,False
+2017,105001001198,inst educ aures,oficial,7,Robledo,urbana,9,matematicas,284.0,62.0,32,58,8,2,90,10,False
+2017,105001001236,i.e. montecarlo guillermo gaviria correa,oficial,3,Manrique,urbana,5,lenguaje,283.0,49.0,21,58,19,3,79,22,False
+2017,105001001236,i.e. montecarlo guillermo gaviria correa,oficial,3,Manrique,urbana,5,matematicas,258.0,45.0,74,19,7,1,93,8,False
+2017,105001001236,i.e. montecarlo guillermo gaviria correa,oficial,3,Manrique,urbana,9,lenguaje,286.0,67.0,21,49,26,5,70,31,False
+2017,105001001236,i.e. montecarlo guillermo gaviria correa,oficial,3,Manrique,urbana,9,matematicas,278.0,55.0,32,58,11,0,90,11,False
+2017,105001001252,inst educ cristobal colon,oficial,12,La América,urbana,5,lenguaje,308.0,67.0,15,45,25,15,60,40,False
+2017,105001001252,inst educ cristobal colon,oficial,12,La América,urbana,5,matematicas,293.0,73.0,51,22,14,14,73,28,False
+2017,105001001252,inst educ cristobal colon,oficial,12,La América,urbana,9,lenguaje,325.0,57.0,6,39,49,6,45,55,False
+2017,105001001252,inst educ cristobal colon,oficial,12,La América,urbana,9,matematicas,287.0,47.0,26,64,11,0,90,11,False
+2017,105001001279,inst educ ciro mendia,oficial,2,Santa Cruz,urbana,5,lenguaje,303.0,55.0,11,57,24,9,68,33,False
+2017,105001001279,inst educ ciro mendia,oficial,2,Santa Cruz,urbana,5,matematicas,284.0,53.0,44,39,14,3,83,17,False
+2017,105001001279,inst educ ciro mendia,oficial,2,Santa Cruz,urbana,9,lenguaje,289.0,67.0,21,44,32,3,65,35,False
+2017,105001001279,inst educ ciro mendia,oficial,2,Santa Cruz,urbana,9,matematicas,292.0,57.0,25,58,16,1,83,17,False
+2017,105001001317,inst educ madre maria mazarello,oficial,9,Buenos Aires,urbana,5,lenguaje,350.0,52.0,2,26,45,26,28,71,False
+2017,105001001317,inst educ madre maria mazarello,oficial,9,Buenos Aires,urbana,5,matematicas,305.0,55.0,33,42,15,10,75,25,False
+2017,105001001317,inst educ madre maria mazarello,oficial,9,Buenos Aires,urbana,9,lenguaje,362.0,44.0,1,14,75,10,15,85,False
+2017,105001001317,inst educ madre maria mazarello,oficial,9,Buenos Aires,urbana,9,matematicas,337.0,58.0,7,51,36,7,58,43,False
+2017,105001001368,inst educ alvaro marin velasco,oficial,3,Manrique,urbana,5,lenguaje,342.0,52.0,5,18,41,36,23,77,False
+2017,105001001368,inst educ alvaro marin velasco,oficial,3,Manrique,urbana,5,matematicas,306.0,49.0,27,41,32,0,68,32,False
+2017,105001001368,inst educ alvaro marin velasco,oficial,3,Manrique,urbana,9,lenguaje,318.0,63.0,19,26,48,7,45,55,False
+2017,105001001368,inst educ alvaro marin velasco,oficial,3,Manrique,urbana,9,matematicas,299.0,78.0,33,37,22,7,70,29,False
+2017,105001001473,inst educ manuela beltran,oficial,3,Manrique,urbana,5,lenguaje,282.0,51.0,21,61,13,4,82,17,False
+2017,105001001473,inst educ manuela beltran,oficial,3,Manrique,urbana,5,matematicas,247.0,54.0,81,15,1,3,96,4,False
+2017,105001001473,inst educ manuela beltran,oficial,3,Manrique,urbana,9,lenguaje,298.0,55.0,12,49,39,0,61,39,False
+2017,105001001473,inst educ manuela beltran,oficial,3,Manrique,urbana,9,matematicas,286.0,45.0,21,69,10,0,90,10,False
+2017,105001001490,inst educ lola gonzalez,oficial,12,La América,urbana,5,lenguaje,337.0,61.0,3,38,37,22,41,59,False
+2017,105001001490,inst educ lola gonzalez,oficial,12,La América,urbana,5,matematicas,308.0,61.0,29,42,22,8,71,30,False
+2017,105001001490,inst educ lola gonzalez,oficial,12,La América,urbana,9,lenguaje,319.0,63.0,9,38,46,7,47,53,False
+2017,105001001490,inst educ lola gonzalez,oficial,12,La América,urbana,9,matematicas,294.0,61.0,25,56,16,3,81,19,False
+2017,105001001562,inst educ javiera londoño,oficial,10,La Candelaria,urbana,5,lenguaje,325.0,63.0,9,39,37,16,48,53,False
+2017,105001001562,inst educ javiera londoño,oficial,10,La Candelaria,urbana,5,matematicas,300.0,62.0,36,40,11,14,76,25,False
+2017,105001001562,inst educ javiera londoño,oficial,10,La Candelaria,urbana,9,lenguaje,351.0,56.0,4,19,63,15,23,78,False
+2017,105001001562,inst educ javiera londoño,oficial,10,La Candelaria,urbana,9,matematicas,329.0,60.0,12,50,30,8,62,38,False
+2017,105001001635,inst educ yermo y parres,oficial,16,Belén,urbana,5,lenguaje,329.0,62.0,6,38,34,22,44,56,False
+2017,105001001635,inst educ yermo y parres,oficial,16,Belén,urbana,5,matematicas,285.0,62.0,53,23,18,6,76,24,False
+2017,105001001635,inst educ yermo y parres,oficial,16,Belén,urbana,9,lenguaje,337.0,62.0,6,32,54,9,38,63,False
+2017,105001001635,inst educ yermo y parres,oficial,16,Belén,urbana,9,matematicas,312.0,67.0,23,45,27,5,68,32,False
+2017,105001001651,inst educ jose celestino mutis,oficial,8,Villa Hermosa,urbana,5,lenguaje,310.0,56.0,10,49,25,15,59,40,False
+2017,105001001651,inst educ jose celestino mutis,oficial,8,Villa Hermosa,urbana,5,matematicas,286.0,65.0,46,34,14,7,80,21,False
+2017,105001001651,inst educ jose celestino mutis,oficial,8,Villa Hermosa,urbana,9,lenguaje,320.0,65.0,10,32,48,10,42,58,False
+2017,105001001651,inst educ jose celestino mutis,oficial,8,Villa Hermosa,urbana,9,matematicas,299.0,56.0,21,60,18,2,81,20,False
+2017,105001001660,inst educ jose antonio galan,oficial,3,Manrique,urbana,5,lenguaje,291.0,52.0,11,63,21,6,74,27,False
+2017,105001001660,inst educ jose antonio galan,oficial,3,Manrique,urbana,5,matematicas,269.0,58.0,65,22,4,8,87,12,False
+2017,105001001660,inst educ jose antonio galan,oficial,3,Manrique,urbana,9,lenguaje,317.0,56.0,4,42,48,6,46,54,False
+2017,105001001660,inst educ jose antonio galan,oficial,3,Manrique,urbana,9,matematicas,306.0,60.0,19,50,31,0,69,31,False
+2017,105001001716,inst educ santa catalina de siena,oficial,14,El Poblado,urbana,5,lenguaje,295.0,56.0,19,47,30,4,66,34,False
+2017,105001001716,inst educ santa catalina de siena,oficial,14,El Poblado,urbana,5,matematicas,284.0,57.0,56,23,16,5,79,21,False
+2017,105001001716,inst educ santa catalina de siena,oficial,14,El Poblado,urbana,9,lenguaje,304.0,51.0,9,53,38,0,62,38,False
+2017,105001001716,inst educ santa catalina de siena,oficial,14,El Poblado,urbana,9,matematicas,247.0,47.0,59,41,0,0,100,0,False
+2017,105001001791,inst educ monseñor gerardo valencia cano,oficial,7,Robledo,urbana,5,lenguaje,331.0,61.0,8,34,38,20,42,58,False
+2017,105001001791,inst educ monseñor gerardo valencia cano,oficial,7,Robledo,urbana,5,matematicas,314.0,63.0,26,42,20,12,68,32,False
+2017,105001001791,inst educ monseñor gerardo valencia cano,oficial,7,Robledo,urbana,9,lenguaje,338.0,56.0,5,26,63,5,31,68,False
+2017,105001001791,inst educ monseñor gerardo valencia cano,oficial,7,Robledo,urbana,9,matematicas,335.0,58.0,7,49,35,9,56,44,False
+2017,105001001805,inst educ fe y alegria popular nro. 1,oficial,1,Popular,urbana,5,lenguaje,279.0,48.0,22,56,20,2,78,22,False
+2017,105001001805,inst educ fe y alegria popular nro. 1,oficial,1,Popular,urbana,5,matematicas,250.0,47.0,74,23,1,2,97,3,False
+2017,105001001805,inst educ fe y alegria popular nro. 1,oficial,1,Popular,urbana,9,lenguaje,273.0,60.0,28,45,27,0,73,27,False
+2017,105001001805,inst educ fe y alegria popular nro. 1,oficial,1,Popular,urbana,9,matematicas,247.0,42.0,54,45,1,0,99,1,False
+2017,105001001848,inst educ sor juana ines de la cruz,oficial,5,Castilla,urbana,5,lenguaje,344.0,64.0,2,34,35,29,36,64,False
+2017,105001001848,inst educ sor juana ines de la cruz,oficial,5,Castilla,urbana,5,matematicas,307.0,65.0,34,36,18,12,70,30,False
+2017,105001001848,inst educ sor juana ines de la cruz,oficial,5,Castilla,urbana,9,lenguaje,342.0,63.0,6,22,65,6,28,71,False
+2017,105001001848,inst educ sor juana ines de la cruz,oficial,5,Castilla,urbana,9,matematicas,321.0,72.0,18,43,30,10,61,40,False
+2017,105001001881,i.e. carlos vieco ortiz,oficial,13,San Javier,urbana,5,lenguaje,316.0,56.0,6,51,29,14,57,43,False
+2017,105001001881,i.e. carlos vieco ortiz,oficial,13,San Javier,urbana,5,matematicas,289.0,52.0,46,35,15,5,81,20,False
+2017,105001001881,i.e. carlos vieco ortiz,oficial,13,San Javier,urbana,9,lenguaje,344.0,59.0,2,28,58,11,30,69,False
+2017,105001001881,i.e. carlos vieco ortiz,oficial,13,San Javier,urbana,9,matematicas,325.0,61.0,10,56,27,8,66,35,False
+2017,105001002003,inst educ san roberto belarmino,oficial,16,Belén,urbana,5,lenguaje,281.0,60.0,28,47,19,6,75,25,False
+2017,105001002003,inst educ san roberto belarmino,oficial,16,Belén,urbana,5,matematicas,261.0,59.0,63,26,9,3,89,12,False
+2017,105001002003,inst educ san roberto belarmino,oficial,16,Belén,urbana,9,lenguaje,322.0,62.0,4,40,47,9,44,56,False
+2017,105001002003,inst educ san roberto belarmino,oficial,16,Belén,urbana,9,matematicas,292.0,51.0,20,63,17,0,83,17,False
+2017,105001002011,inst educ federico ozanam,oficial,9,Buenos Aires,urbana,5,lenguaje,306.0,63.0,13,48,28,10,61,38,False
+2017,105001002011,inst educ federico ozanam,oficial,9,Buenos Aires,urbana,5,matematicas,279.0,59.0,55,25,15,5,80,20,False
+2017,105001002011,inst educ federico ozanam,oficial,9,Buenos Aires,urbana,9,lenguaje,316.0,56.0,9,37,50,4,46,54,False
+2017,105001002011,inst educ federico ozanam,oficial,9,Buenos Aires,urbana,9,matematicas,299.0,62.0,25,51,22,2,76,24,False
+2017,105001002020,inst educ rafael uribe uribe,oficial,12,La América,urbana,5,lenguaje,326.0,63.0,10,41,31,18,51,49,False
+2017,105001002020,inst educ rafael uribe uribe,oficial,12,La América,urbana,5,matematicas,309.0,69.0,34,29,22,15,63,37,False
+2017,105001002020,inst educ rafael uribe uribe,oficial,12,La América,urbana,9,lenguaje,327.0,61.0,5,35,55,4,40,59,False
+2017,105001002020,inst educ rafael uribe uribe,oficial,12,La América,urbana,9,matematicas,308.0,65.0,17,54,26,3,71,29,False
+2017,105001002038,inst educ jose eusebio caro,oficial,4,Aranjuez,urbana,5,lenguaje,292.0,52.0,14,58,25,4,72,29,False
+2017,105001002038,inst educ jose eusebio caro,oficial,4,Aranjuez,urbana,5,matematicas,265.0,58.0,63,27,5,6,90,11,False
+2017,105001002038,inst educ jose eusebio caro,oficial,4,Aranjuez,urbana,9,lenguaje,327.0,54.0,5,36,52,7,41,59,False
+2017,105001002038,inst educ jose eusebio caro,oficial,4,Aranjuez,urbana,9,matematicas,304.0,63.0,20,60,16,5,80,21,False
+2017,105001002071,i.e. benjamin herrera,oficial,15,Guayabal,urbana,5,lenguaje,292.0,54.0,18,58,14,10,76,24,False
+2017,105001002071,i.e. benjamin herrera,oficial,15,Guayabal,urbana,5,matematicas,264.0,48.0,66,28,4,2,94,6,False
+2017,105001002071,i.e. benjamin herrera,oficial,15,Guayabal,urbana,9,lenguaje,305.0,57.0,9,53,35,3,62,38,False
+2017,105001002071,i.e. benjamin herrera,oficial,15,Guayabal,urbana,9,matematicas,291.0,61.0,28,57,12,3,85,15,False
+2017,105001002101,inst educ juan de dios cock,oficial,4,Aranjuez,urbana,5,lenguaje,286.0,61.0,21,51,23,5,72,28,False
+2017,105001002101,inst educ juan de dios cock,oficial,4,Aranjuez,urbana,5,matematicas,262.0,51.0,70,22,5,3,92,8,False
+2017,105001002101,inst educ juan de dios cock,oficial,4,Aranjuez,urbana,9,lenguaje,318.0,68.0,13,33,44,10,46,54,False
+2017,105001002101,inst educ juan de dios cock,oficial,4,Aranjuez,urbana,9,matematicas,282.0,69.0,42,45,7,6,87,13,False
+2017,105001002119,i.e. marco fidel suarez,oficial,11,Laureles-Estadio,urbana,5,lenguaje,320.0,60.0,8,44,33,15,52,48,False
+2017,105001002119,i.e. marco fidel suarez,oficial,11,Laureles-Estadio,urbana,5,matematicas,294.0,68.0,46,27,16,11,73,27,False
+2017,105001002119,i.e. marco fidel suarez,oficial,11,Laureles-Estadio,urbana,9,lenguaje,321.0,59.0,9,39,48,5,48,53,False
+2017,105001002119,i.e. marco fidel suarez,oficial,11,Laureles-Estadio,urbana,9,matematicas,310.0,54.0,14,59,26,1,73,27,False
+2017,105001002135,inst educ ramon munera lopera,oficial,3,Manrique,urbana,5,lenguaje,279.0,51.0,22,60,14,4,82,18,False
+2017,105001002135,inst educ ramon munera lopera,oficial,3,Manrique,urbana,5,matematicas,243.0,52.0,82,14,3,2,96,5,False
+2017,105001002135,inst educ ramon munera lopera,oficial,3,Manrique,urbana,9,lenguaje,323.0,46.0,4,36,57,2,40,59,False
+2017,105001002135,inst educ ramon munera lopera,oficial,3,Manrique,urbana,9,matematicas,283.0,51.0,28,60,13,0,88,13,False
+2017,105001002305,inst educ mariscal robledo,oficial,7,Robledo,urbana,5,lenguaje,311.0,60.0,12,45,30,12,57,42,False
+2017,105001002305,inst educ mariscal robledo,oficial,7,Robledo,urbana,5,matematicas,291.0,61.0,44,34,15,7,78,22,False
+2017,105001002305,inst educ mariscal robledo,oficial,7,Robledo,urbana,9,lenguaje,327.0,54.0,7,30,60,3,37,63,False
+2017,105001002305,inst educ mariscal robledo,oficial,7,Robledo,urbana,9,matematicas,297.0,56.0,21,60,17,2,81,19,False
+2017,105001002348,inst educ fe y alegria santo domingo savio,oficial,1,Popular,urbana,5,lenguaje,268.0,45.0,28,62,10,1,90,11,False
+2017,105001002348,inst educ fe y alegria santo domingo savio,oficial,1,Popular,urbana,5,matematicas,244.0,41.0,82,16,1,1,98,2,False
+2017,105001002348,inst educ fe y alegria santo domingo savio,oficial,1,Popular,urbana,9,lenguaje,282.0,54.0,19,56,24,1,75,25,False
+2017,105001002348,inst educ fe y alegria santo domingo savio,oficial,1,Popular,urbana,9,matematicas,261.0,48.0,45,51,5,0,96,5,False
+2017,105001002356,inst educ gabriel garcia marquez,oficial,8,Villa Hermosa,urbana,5,lenguaje,283.0,55.0,22,53,21,4,75,25,False
+2017,105001002356,inst educ gabriel garcia marquez,oficial,8,Villa Hermosa,urbana,5,matematicas,270.0,55.0,62,29,6,4,91,10,False
+2017,105001002356,inst educ gabriel garcia marquez,oficial,8,Villa Hermosa,urbana,9,lenguaje,303.0,65.0,11,52,32,5,63,37,False
+2017,105001002356,inst educ gabriel garcia marquez,oficial,8,Villa Hermosa,urbana,9,matematicas,273.0,50.0,34,59,7,0,93,7,False
+2017,105001002461,inst educ lucrecio jaramillo velez,oficial,11,Laureles-Estadio,urbana,5,lenguaje,338.0,61.0,6,28,44,23,34,67,False
+2017,105001002461,inst educ lucrecio jaramillo velez,oficial,11,Laureles-Estadio,urbana,5,matematicas,318.0,61.0,28,30,26,16,58,42,False
+2017,105001002461,inst educ lucrecio jaramillo velez,oficial,11,Laureles-Estadio,urbana,9,lenguaje,358.0,54.0,2,18,67,13,20,80,False
+2017,105001002461,inst educ lucrecio jaramillo velez,oficial,11,Laureles-Estadio,urbana,9,matematicas,358.0,74.0,8,29,47,17,37,64,False
+2017,105001002470,inst educ san vicente de paul,oficial,7,Robledo,urbana,5,lenguaje,323.0,63.0,10,41,31,18,51,49,False
+2017,105001002470,inst educ san vicente de paul,oficial,7,Robledo,urbana,5,matematicas,308.0,65.0,39,28,18,15,67,33,False
+2017,105001002470,inst educ san vicente de paul,oficial,7,Robledo,urbana,9,lenguaje,333.0,58.0,5,33,52,10,38,62,False
+2017,105001002470,inst educ san vicente de paul,oficial,7,Robledo,urbana,9,matematicas,292.0,53.0,26,57,17,0,83,17,False
+2017,105001002488,inst educ pedro luis villa,oficial,3,Manrique,urbana,5,lenguaje,292.0,62.0,19,51,22,8,70,30,False
+2017,105001002488,inst educ pedro luis villa,oficial,3,Manrique,urbana,5,matematicas,278.0,62.0,56,27,10,8,83,18,False
+2017,105001002488,inst educ pedro luis villa,oficial,3,Manrique,urbana,9,lenguaje,313.0,57.0,8,41,45,6,49,51,False
+2017,105001002488,inst educ pedro luis villa,oficial,3,Manrique,urbana,9,matematicas,290.0,59.0,26,64,8,2,90,10,False
+2017,105001002496,inst educ cristo rey,oficial,15,Guayabal,urbana,5,lenguaje,361.0,62.0,2,25,38,36,27,74,False
+2017,105001002496,inst educ cristo rey,oficial,15,Guayabal,urbana,5,matematicas,331.0,60.0,21,32,25,21,53,46,False
+2017,105001002496,inst educ cristo rey,oficial,15,Guayabal,urbana,9,lenguaje,319.0,59.0,8,41,47,5,49,52,False
+2017,105001002496,inst educ cristo rey,oficial,15,Guayabal,urbana,9,matematicas,295.0,55.0,19,61,19,2,80,21,False
+2017,105001002526,inst educ samuel barrientos restrepo,oficial,12,La América,urbana,5,lenguaje,320.0,61.0,9,43,31,17,52,48,False
+2017,105001002526,inst educ samuel barrientos restrepo,oficial,12,La América,urbana,5,matematicas,298.0,63.0,41,32,16,12,73,28,False
+2017,105001002526,inst educ samuel barrientos restrepo,oficial,12,La América,urbana,9,lenguaje,322.0,57.0,5,40,51,4,45,55,False
+2017,105001002526,inst educ samuel barrientos restrepo,oficial,12,La América,urbana,9,matematicas,284.0,52.0,28,59,11,1,87,12,False
+2017,105001002780,inst educ san francisco de asis,oficial,8,Villa Hermosa,urbana,5,lenguaje,291.0,54.0,15,59,18,8,74,26,False
+2017,105001002780,inst educ san francisco de asis,oficial,8,Villa Hermosa,urbana,5,matematicas,281.0,49.0,53,34,9,4,87,13,False
+2017,105001002780,inst educ san francisco de asis,oficial,8,Villa Hermosa,urbana,9,lenguaje,309.0,47.0,6,43,51,0,49,51,False
+2017,105001002780,inst educ san francisco de asis,oficial,8,Villa Hermosa,urbana,9,matematicas,295.0,41.0,9,81,9,0,90,9,False
+2017,105001002798,inst educ mater dei,oficial,11,Laureles-Estadio,urbana,5,lenguaje,341.0,66.0,7,35,30,28,42,58,False
+2017,105001002798,inst educ mater dei,oficial,11,Laureles-Estadio,urbana,5,matematicas,345.0,72.0,16,37,16,30,53,46,False
+2017,105001002798,inst educ mater dei,oficial,11,Laureles-Estadio,urbana,9,lenguaje,357.0,54.0,0,22,54,24,22,78,False
+2017,105001002798,inst educ mater dei,oficial,11,Laureles-Estadio,urbana,9,matematicas,337.0,63.0,7,49,32,12,56,44,False
+2017,105001002895,inst educ francisco antonio zea,oficial,12,La América,urbana,5,lenguaje,317.0,52.0,8,44,40,9,52,49,False
+2017,105001002895,inst educ francisco antonio zea,oficial,12,La América,urbana,5,matematicas,302.0,53.0,30,39,24,6,69,30,False
+2017,105001002895,inst educ francisco antonio zea,oficial,12,La América,urbana,9,lenguaje,334.0,56.0,4,35,53,9,39,62,False
+2017,105001002895,inst educ francisco antonio zea,oficial,12,La América,urbana,9,matematicas,312.0,68.0,20,50,21,9,70,30,False
+2017,105001002976,inst educ la piedad,oficial,12,La América,urbana,5,lenguaje,293.0,52.0,12,57,25,6,69,31,False
+2017,105001002976,inst educ la piedad,oficial,12,La América,urbana,5,matematicas,257.0,47.0,67,28,4,1,95,5,False
+2017,105001002976,inst educ la piedad,oficial,12,La América,urbana,9,lenguaje,309.0,55.0,6,48,45,1,54,46,False
+2017,105001002976,inst educ la piedad,oficial,12,La América,urbana,9,matematicas,288.0,55.0,27,61,11,2,88,13,False
+2017,105001003123,i.e. fatima nutibara,oficial,16,Belén,urbana,5,lenguaje,362.0,54.0,0,21,40,40,21,80,False
+2017,105001003123,i.e. fatima nutibara,oficial,16,Belén,urbana,5,matematicas,291.0,62.0,47,26,18,8,73,26,False
+2017,105001003123,i.e. fatima nutibara,oficial,16,Belén,urbana,9,lenguaje,343.0,60.0,3,26,62,8,29,70,False
+2017,105001003123,i.e. fatima nutibara,oficial,16,Belén,urbana,9,matematicas,314.0,66.0,16,53,26,5,69,31,False
+2017,105001003131,inst educ republica de honduras,oficial,2,Santa Cruz,urbana,5,lenguaje,276.0,50.0,18,63,17,2,81,19,False
+2017,105001003131,inst educ republica de honduras,oficial,2,Santa Cruz,urbana,5,matematicas,259.0,47.0,65,29,5,1,94,6,False
+2017,105001003131,inst educ republica de honduras,oficial,2,Santa Cruz,urbana,9,lenguaje,302.0,59.0,15,44,42,0,59,42,False
+2017,105001003131,inst educ republica de honduras,oficial,2,Santa Cruz,urbana,9,matematicas,299.0,45.0,21,60,19,0,81,19,False
+2017,105001003221,institucion educativa manuel jose cayzedo,oficial,9,Buenos Aires,urbana,5,lenguaje,308.0,57.0,12,48,35,6,60,41,False
+2017,105001003221,institucion educativa manuel jose cayzedo,oficial,9,Buenos Aires,urbana,5,matematicas,295.0,70.0,42,33,17,8,75,25,False
+2017,105001003221,institucion educativa manuel jose cayzedo,oficial,9,Buenos Aires,urbana,9,lenguaje,308.0,54.0,9,44,44,2,53,46,False
+2017,105001003221,institucion educativa manuel jose cayzedo,oficial,9,Buenos Aires,urbana,9,matematicas,269.0,51.0,35,58,7,0,93,7,False
+2017,105001003271,inst educ octavio harry - jacqueline kennedy,oficial,16,Belén,urbana,5,lenguaje,288.0,57.0,23,42,31,5,65,36,False
+2017,105001003271,inst educ octavio harry - jacqueline kennedy,oficial,16,Belén,urbana,5,matematicas,272.0,58.0,60,26,11,3,86,14,False
+2017,105001003271,inst educ octavio harry - jacqueline kennedy,oficial,16,Belén,urbana,9,lenguaje,350.0,52.0,1,20,65,14,21,79,False
+2017,105001003271,inst educ octavio harry - jacqueline kennedy,oficial,16,Belén,urbana,9,matematicas,325.0,62.0,15,48,30,6,63,36,False
+2017,105001003280,inst educ maria montessori,oficial,5,Castilla,urbana,5,lenguaje,282.0,53.0,20,58,19,4,78,23,False
+2017,105001003280,inst educ maria montessori,oficial,5,Castilla,urbana,5,matematicas,279.0,65.0,49,35,8,7,84,15,False
+2017,105001003280,inst educ maria montessori,oficial,5,Castilla,urbana,9,lenguaje,306.0,67.0,16,40,37,6,56,43,False
+2017,105001003280,inst educ maria montessori,oficial,5,Castilla,urbana,9,matematicas,292.0,63.0,22,57,16,5,79,21,False
+2017,105001003298,inst educ lorenza villegas de santos,oficial,4,Aranjuez,urbana,5,lenguaje,337.0,59.0,6,31,42,21,37,63,False
+2017,105001003298,inst educ lorenza villegas de santos,oficial,4,Aranjuez,urbana,5,matematicas,307.0,57.0,36,35,16,13,71,29,False
+2017,105001003298,inst educ lorenza villegas de santos,oficial,4,Aranjuez,urbana,9,lenguaje,339.0,47.0,0,32,61,7,32,68,False
+2017,105001003298,inst educ lorenza villegas de santos,oficial,4,Aranjuez,urbana,9,matematicas,289.0,47.0,20,69,11,0,89,11,False
+2017,105001003387,inst educ santa rosa de lima,oficial,12,La América,urbana,5,lenguaje,291.0,61.0,14,55,23,7,69,30,False
+2017,105001003387,inst educ santa rosa de lima,oficial,12,La América,urbana,5,matematicas,266.0,56.0,59,31,7,2,90,9,False
+2017,105001003387,inst educ santa rosa de lima,oficial,12,La América,urbana,9,lenguaje,289.0,60.0,21,45,32,1,66,33,False
+2017,105001003387,inst educ santa rosa de lima,oficial,12,La América,urbana,9,matematicas,268.0,57.0,50,41,8,1,91,9,False
+2017,105001003425,inst educ jose maria bravo marquez,oficial,4,Aranjuez,urbana,5,lenguaje,305.0,57.0,13,51,27,9,64,36,False
+2017,105001003425,inst educ jose maria bravo marquez,oficial,4,Aranjuez,urbana,5,matematicas,278.0,49.0,54,32,12,2,86,14,False
+2017,105001003425,inst educ jose maria bravo marquez,oficial,4,Aranjuez,urbana,9,lenguaje,317.0,59.0,9,41,44,5,50,49,False
+2017,105001003425,inst educ jose maria bravo marquez,oficial,4,Aranjuez,urbana,9,matematicas,291.0,58.0,28,53,16,3,81,19,False
+2017,105001003441,ins tec industrial pascual bravo,oficial,7,Robledo,urbana,9,lenguaje,344.0,56.0,2,31,56,12,33,68,False
+2017,105001003441,ins tec industrial pascual bravo,oficial,7,Robledo,urbana,9,matematicas,330.0,59.0,9,53,31,7,62,38,False
+2017,105001003450,inst educ rosalia suarez,oficial,16,Belén,urbana,5,lenguaje,355.0,69.0,4,24,38,34,28,72,False
+2017,105001003450,inst educ rosalia suarez,oficial,16,Belén,urbana,5,matematicas,333.0,79.0,23,29,21,27,52,48,False
+2017,105001003450,inst educ rosalia suarez,oficial,16,Belén,urbana,9,lenguaje,338.0,54.0,2,32,56,10,34,66,False
+2017,105001003450,inst educ rosalia suarez,oficial,16,Belén,urbana,9,matematicas,310.0,58.0,15,59,23,2,74,25,False
+2017,105001004472,inst educ la presentacion,oficial,15,Guayabal,urbana,5,lenguaje,358.0,59.0,1,24,38,36,25,74,False
+2017,105001004472,inst educ la presentacion,oficial,15,Guayabal,urbana,5,matematicas,313.0,54.0,27,40,24,9,67,33,False
+2017,105001004472,inst educ la presentacion,oficial,15,Guayabal,urbana,9,lenguaje,361.0,54.0,2,20,61,17,22,78,False
+2017,105001004472,inst educ la presentacion,oficial,15,Guayabal,urbana,9,matematicas,362.0,59.0,2,33,50,15,35,65,False
+2017,105001004791,inst educ santo angel,oficial,15,Guayabal,urbana,5,lenguaje,355.0,57.0,4,16,53,28,20,81,False
+2017,105001004791,inst educ santo angel,oficial,15,Guayabal,urbana,5,matematicas,344.0,61.0,17,24,35,24,41,59,False
+2017,105001004791,inst educ santo angel,oficial,15,Guayabal,urbana,9,lenguaje,365.0,61.0,2,18,59,21,20,80,False
+2017,105001004791,inst educ santo angel,oficial,15,Guayabal,urbana,9,matematicas,372.0,79.0,4,33,40,23,37,63,False
+2017,105001005291,inst educ campo valdes,oficial,4,Aranjuez,urbana,5,lenguaje,302.0,68.0,19,38,28,16,57,44,False
+2017,105001005291,inst educ campo valdes,oficial,4,Aranjuez,urbana,5,matematicas,286.0,67.0,55,21,15,9,76,24,False
+2017,105001005291,inst educ campo valdes,oficial,4,Aranjuez,urbana,9,lenguaje,325.0,59.0,7,31,60,2,38,62,False
+2017,105001005291,inst educ campo valdes,oficial,4,Aranjuez,urbana,9,matematicas,312.0,57.0,14,59,22,5,73,27,False
+2017,105001005339,inst educ monseñor francisco cristobal toro,oficial,4,Aranjuez,urbana,5,lenguaje,306.0,58.0,10,51,30,8,61,38,False
+2017,105001005339,inst educ monseñor francisco cristobal toro,oficial,4,Aranjuez,urbana,5,matematicas,282.0,54.0,50,34,12,4,84,16,False
+2017,105001005339,inst educ monseñor francisco cristobal toro,oficial,4,Aranjuez,urbana,9,lenguaje,316.0,57.0,8,39,48,5,47,53,False
+2017,105001005339,inst educ monseñor francisco cristobal toro,oficial,4,Aranjuez,urbana,9,matematicas,307.0,59.0,13,64,20,3,77,23,False
+2017,105001005347,inst educ tulio ospina,oficial,10,La Candelaria,urbana,5,lenguaje,315.0,61.0,10,42,35,13,52,48,False
+2017,105001005347,inst educ tulio ospina,oficial,10,La Candelaria,urbana,5,matematicas,281.0,56.0,54,28,12,6,82,18,False
+2017,105001005347,inst educ tulio ospina,oficial,10,La Candelaria,urbana,9,lenguaje,340.0,48.0,0,32,58,10,32,68,False
+2017,105001005347,inst educ tulio ospina,oficial,10,La Candelaria,urbana,9,matematicas,306.0,57.0,19,57,21,2,76,23,False
+2017,105001005380,i.e. manuel uribe ángel,oficial,2,Santa Cruz,urbana,5,lenguaje,277.0,52.0,24,55,18,3,79,21,False
+2017,105001005380,i.e. manuel uribe ángel,oficial,2,Santa Cruz,urbana,5,matematicas,246.0,51.0,78,16,4,2,94,6,False
+2017,105001005380,i.e. manuel uribe ángel,oficial,2,Santa Cruz,urbana,9,lenguaje,281.0,60.0,21,53,24,2,74,26,False
+2017,105001005380,i.e. manuel uribe ángel,oficial,2,Santa Cruz,urbana,9,matematicas,276.0,59.0,32,57,9,2,89,11,False
+2017,105001005410,inst educ juan de dios carvajal,oficial,8,Villa Hermosa,urbana,5,lenguaje,304.0,61.0,20,42,31,8,62,39,False
+2017,105001005410,inst educ juan de dios carvajal,oficial,8,Villa Hermosa,urbana,5,matematicas,268.0,59.0,62,20,15,3,82,18,False
+2017,105001005410,inst educ juan de dios carvajal,oficial,8,Villa Hermosa,urbana,9,lenguaje,297.0,57.0,14,49,36,1,63,37,False
+2017,105001005410,inst educ juan de dios carvajal,oficial,8,Villa Hermosa,urbana,9,matematicas,281.0,62.0,33,51,14,2,84,16,False
+2017,105001005495,inst educ republica de uruguay,oficial,5,Castilla,urbana,5,lenguaje,319.0,54.0,6,44,39,11,50,50,False
+2017,105001005495,inst educ republica de uruguay,oficial,5,Castilla,urbana,5,matematicas,261.0,56.0,69,21,7,3,90,10,False
+2017,105001005495,inst educ republica de uruguay,oficial,5,Castilla,urbana,9,lenguaje,314.0,68.0,15,38,39,9,53,48,False
+2017,105001005495,inst educ republica de uruguay,oficial,5,Castilla,urbana,9,matematicas,285.0,58.0,28,58,12,2,86,14,False
+2017,105001005525,inst educ enrique olaya herrera,oficial,3,Manrique,urbana,5,lenguaje,312.0,49.0,7,46,41,7,53,48,False
+2017,105001005525,inst educ enrique olaya herrera,oficial,3,Manrique,urbana,5,matematicas,295.0,47.0,41,37,17,4,78,21,False
+2017,105001005525,inst educ enrique olaya herrera,oficial,3,Manrique,urbana,9,lenguaje,306.0,49.0,7,52,39,3,59,42,False
+2017,105001005525,inst educ enrique olaya herrera,oficial,3,Manrique,urbana,9,matematicas,288.0,50.0,21,67,11,1,88,12,False
+2017,105001005878,inst educ francisco miranda,oficial,4,Aranjuez,urbana,5,lenguaje,295.0,52.0,15,50,33,3,65,36,False
+2017,105001005878,inst educ francisco miranda,oficial,4,Aranjuez,urbana,5,matematicas,278.0,53.0,54,32,12,3,86,15,False
+2017,105001005878,inst educ francisco miranda,oficial,4,Aranjuez,urbana,9,lenguaje,325.0,49.0,1,37,59,2,38,61,False
+2017,105001005878,inst educ francisco miranda,oficial,4,Aranjuez,urbana,9,matematicas,287.0,48.0,20,72,7,1,92,8,False
+2017,105001006068,inst educ dinamarca,oficial,5,Castilla,urbana,5,lenguaje,293.0,58.0,18,48,30,4,66,34,False
+2017,105001006068,inst educ dinamarca,oficial,5,Castilla,urbana,5,matematicas,272.0,54.0,59,29,10,3,88,13,False
+2017,105001006068,inst educ dinamarca,oficial,5,Castilla,urbana,9,lenguaje,331.0,57.0,4,35,55,7,39,62,False
+2017,105001006068,inst educ dinamarca,oficial,5,Castilla,urbana,9,matematicas,311.0,57.0,13,56,28,3,69,31,False
+2017,105001006092,inst educ julio cesar garcia,oficial,5,Castilla,urbana,5,lenguaje,321.0,56.0,9,34,46,11,43,57,False
+2017,105001006092,inst educ julio cesar garcia,oficial,5,Castilla,urbana,5,matematicas,303.0,60.0,36,39,16,10,75,26,False
+2017,105001006092,inst educ julio cesar garcia,oficial,5,Castilla,urbana,9,lenguaje,325.0,63.0,6,39,49,6,45,55,False
+2017,105001006092,inst educ julio cesar garcia,oficial,5,Castilla,urbana,9,matematicas,312.0,71.0,19,55,18,8,74,26,False
+2017,105001006181,inst educ pedro octavio amado,oficial,16,Belén,urbana,5,lenguaje,288.0,56.0,20,53,23,5,73,28,False
+2017,105001006181,inst educ pedro octavio amado,oficial,16,Belén,urbana,5,matematicas,286.0,64.0,45,37,10,9,82,19,False
+2017,105001006181,inst educ pedro octavio amado,oficial,16,Belén,urbana,9,lenguaje,302.0,57.0,14,51,32,3,65,35,False
+2017,105001006181,inst educ pedro octavio amado,oficial,16,Belén,urbana,9,matematicas,278.0,54.0,33,58,7,2,91,9,False
+2017,105001006246,inst educ jorge robledo,oficial,7,Robledo,urbana,5,lenguaje,300.0,52.0,12,53,28,7,65,35,False
+2017,105001006246,inst educ jorge robledo,oficial,7,Robledo,urbana,5,matematicas,284.0,53.0,51,30,15,4,81,19,False
+2017,105001006246,inst educ jorge robledo,oficial,7,Robledo,urbana,9,lenguaje,317.0,57.0,3,45,47,5,48,52,False
+2017,105001006246,inst educ jorge robledo,oficial,7,Robledo,urbana,9,matematicas,285.0,64.0,32,55,10,3,87,13,False
+2017,105001006483,inst educ rodrigo correa palacio,oficial,5,Castilla,urbana,5,lenguaje,309.0,61.0,19,42,23,15,61,38,False
+2017,105001006483,inst educ rodrigo correa palacio,oficial,5,Castilla,urbana,5,matematicas,264.0,42.0,65,27,8,0,92,8,False
+2017,105001006483,inst educ rodrigo correa palacio,oficial,5,Castilla,urbana,9,lenguaje,337.0,60.0,0,44,39,17,44,56,False
+2017,105001006483,inst educ rodrigo correa palacio,oficial,5,Castilla,urbana,9,matematicas,288.0,50.0,22,70,9,0,92,9,False
+2017,105001006556,inst educ juan xxiii,oficial,13,San Javier,urbana,5,lenguaje,315.0,59.0,11,39,38,12,50,50,False
+2017,105001006556,inst educ juan xxiii,oficial,13,San Javier,urbana,5,matematicas,296.0,52.0,31,46,20,4,77,24,False
+2017,105001006556,inst educ juan xxiii,oficial,13,San Javier,urbana,9,lenguaje,310.0,62.0,15,38,42,6,53,48,False
+2017,105001006556,inst educ juan xxiii,oficial,13,San Javier,urbana,9,matematicas,300.0,59.0,22,57,19,3,79,22,False
+2017,105001006718,inst educ asia ignaciana,oficial,2,Santa Cruz,urbana,5,lenguaje,300.0,55.0,11,54,28,7,65,35,False
+2017,105001006718,inst educ asia ignaciana,oficial,2,Santa Cruz,urbana,5,matematicas,287.0,54.0,45,41,10,5,86,15,False
+2017,105001006718,inst educ asia ignaciana,oficial,2,Santa Cruz,urbana,9,lenguaje,343.0,64.0,6,29,52,13,35,65,False
+2017,105001006718,inst educ asia ignaciana,oficial,2,Santa Cruz,urbana,9,matematicas,319.0,60.0,12,53,30,4,65,34,False
+2017,105001006980,inst educ concejo de medellin,oficial,12,La América,urbana,5,lenguaje,322.0,68.0,12,36,30,22,48,52,False
+2017,105001006980,inst educ concejo de medellin,oficial,12,La América,urbana,5,matematicas,286.0,71.0,57,22,11,10,79,21,False
+2017,105001006980,inst educ concejo de medellin,oficial,12,La América,urbana,9,lenguaje,341.0,61.0,5,24,59,12,29,71,False
+2017,105001006980,inst educ concejo de medellin,oficial,12,La América,urbana,9,matematicas,288.0,64.0,31,52,15,3,83,18,False
+2017,105001007111,inst educ sebastian de belalcazar,oficial,5,Castilla,urbana,5,lenguaje,293.0,57.0,21,48,25,7,69,32,False
+2017,105001007111,inst educ sebastian de belalcazar,oficial,5,Castilla,urbana,5,matematicas,267.0,58.0,64,23,11,2,87,13,False
+2017,105001007111,inst educ sebastian de belalcazar,oficial,5,Castilla,urbana,9,lenguaje,321.0,60.0,6,38,45,11,44,56,False
+2017,105001007111,inst educ sebastian de belalcazar,oficial,5,Castilla,urbana,9,matematicas,301.0,57.0,17,66,15,2,83,17,False
+2017,105001007188,inst educ benedikta zur nieden,oficial,12,La América,urbana,5,lenguaje,323.0,56.0,6,43,38,13,49,51,False
+2017,105001007188,inst educ benedikta zur nieden,oficial,12,La América,urbana,5,matematicas,294.0,55.0,40,41,13,6,81,19,False
+2017,105001007188,inst educ benedikta zur nieden,oficial,12,La América,urbana,9,lenguaje,320.0,65.0,11,36,48,6,47,54,False
+2017,105001007188,inst educ benedikta zur nieden,oficial,12,La América,urbana,9,matematicas,287.0,50.0,26,60,12,1,86,13,False
+2017,105001007218,inst educ maria de los angeles cano marquez,oficial,1,Popular,urbana,5,lenguaje,295.0,52.0,16,51,27,7,67,34,False
+2017,105001007218,inst educ maria de los angeles cano marquez,oficial,1,Popular,urbana,5,matematicas,266.0,49.0,62,30,7,2,92,9,False
+2017,105001007218,inst educ maria de los angeles cano marquez,oficial,1,Popular,urbana,9,lenguaje,319.0,57.0,8,37,50,5,45,55,False
+2017,105001007218,inst educ maria de los angeles cano marquez,oficial,1,Popular,urbana,9,matematicas,298.0,54.0,23,60,14,3,83,17,False
+2017,105001007421,inst educ octavio calderon mejia,oficial,15,Guayabal,urbana,5,lenguaje,311.0,52.0,11,49,32,9,60,41,False
+2017,105001007421,inst educ octavio calderon mejia,oficial,15,Guayabal,urbana,5,matematicas,285.0,58.0,41,43,11,5,84,16,False
+2017,105001007421,inst educ octavio calderon mejia,oficial,15,Guayabal,urbana,9,lenguaje,326.0,55.0,6,33,55,5,39,60,False
+2017,105001007421,inst educ octavio calderon mejia,oficial,15,Guayabal,urbana,9,matematicas,305.0,61.0,18,64,12,6,82,18,False
+2017,105001007439,inst educ pedro claver aguirre,oficial,5,Castilla,urbana,5,lenguaje,272.0,54.0,25,60,10,5,85,15,False
+2017,105001007439,inst educ pedro claver aguirre,oficial,5,Castilla,urbana,5,matematicas,257.0,45.0,70,24,5,2,94,7,False
+2017,105001007439,inst educ pedro claver aguirre,oficial,5,Castilla,urbana,9,lenguaje,308.0,52.0,6,50,43,2,56,45,False
+2017,105001007439,inst educ pedro claver aguirre,oficial,5,Castilla,urbana,9,matematicas,300.0,51.0,17,65,17,2,82,19,False
+2017,105001007889,inst educ juvenil nuevo futuro,oficial,6,Doce de Octubre,urbana,5,lenguaje,302.0,60.0,11,53,29,8,64,37,False
+2017,105001007889,inst educ juvenil nuevo futuro,oficial,6,Doce de Octubre,urbana,5,matematicas,282.0,62.0,50,31,16,3,81,19,False
+2017,105001007889,inst educ juvenil nuevo futuro,oficial,6,Doce de Octubre,urbana,9,lenguaje,316.0,58.0,8,42,46,5,50,51,False
+2017,105001007889,inst educ juvenil nuevo futuro,oficial,6,Doce de Octubre,urbana,9,matematicas,283.0,52.0,29,58,14,0,87,14,False
+2017,105001007919,col sagrada familia aldea pablo vi,contratacion,1,Popular,urbana,5,lenguaje,318.0,54.0,10,41,40,9,51,49,False
+2017,105001007919,col sagrada familia aldea pablo vi,contratacion,1,Popular,urbana,5,matematicas,297.0,49.0,37,44,13,6,81,19,False
+2017,105001007919,col sagrada familia aldea pablo vi,contratacion,1,Popular,urbana,9,lenguaje,352.0,55.0,2,24,61,13,26,74,False
+2017,105001007919,col sagrada familia aldea pablo vi,contratacion,1,Popular,urbana,9,matematicas,323.0,65.0,11,54,26,9,65,35,False
+2017,105001007978,inst educ pablo neruda,oficial,2,Santa Cruz,urbana,5,lenguaje,302.0,49.0,10,53,33,3,63,36,False
+2017,105001007978,inst educ pablo neruda,oficial,2,Santa Cruz,urbana,5,matematicas,267.0,54.0,62,26,10,2,88,12,False
+2017,105001007978,inst educ pablo neruda,oficial,2,Santa Cruz,urbana,9,lenguaje,271.0,48.0,20,62,18,0,82,18,False
+2017,105001007978,inst educ pablo neruda,oficial,2,Santa Cruz,urbana,9,matematicas,252.0,50.0,56,40,2,2,96,4,False
+2017,105001008150,inst educ el diamante,oficial,7,Robledo,urbana,5,lenguaje,304.0,61.0,14,49,24,13,63,37,False
+2017,105001008150,inst educ el diamante,oficial,7,Robledo,urbana,5,matematicas,291.0,67.0,53,25,9,13,78,22,False
+2017,105001008150,inst educ el diamante,oficial,7,Robledo,urbana,9,lenguaje,325.0,69.0,12,28,52,8,40,60,False
+2017,105001008150,inst educ el diamante,oficial,7,Robledo,urbana,9,matematicas,301.0,60.0,21,58,15,6,79,21,False
+2017,105001008249,inst educ bello horizonte,oficial,7,Robledo,urbana,5,lenguaje,285.0,51.0,24,55,18,4,79,22,False
+2017,105001008249,inst educ bello horizonte,oficial,7,Robledo,urbana,5,matematicas,238.0,42.0,86,14,0,0,100,0,False
+2017,105001008249,inst educ bello horizonte,oficial,7,Robledo,urbana,9,lenguaje,307.0,54.0,9,47,41,3,56,44,False
+2017,105001008249,inst educ bello horizonte,oficial,7,Robledo,urbana,9,matematicas,275.0,57.0,33,55,12,0,88,12,False
+2017,105001008389,inst educ loreto-gabriela gomez carvajal,oficial,9,Buenos Aires,urbana,5,lenguaje,302.0,59.0,15,46,30,9,61,39,False
+2017,105001008389,inst educ loreto-gabriela gomez carvajal,oficial,9,Buenos Aires,urbana,5,matematicas,296.0,57.0,40,37,15,8,77,23,False
+2017,105001008389,inst educ loreto-gabriela gomez carvajal,oficial,9,Buenos Aires,urbana,9,lenguaje,296.0,57.0,14,51,34,2,65,36,False
+2017,105001008389,inst educ loreto-gabriela gomez carvajal,oficial,9,Buenos Aires,urbana,9,matematicas,292.0,57.0,32,49,18,2,81,20,False
+2017,105001008486,i.e. capilla del rosario,oficial,16,Belén,urbana,5,lenguaje,283.0,59.0,26,55,9,9,81,18,False
+2017,105001008486,i.e. capilla del rosario,oficial,16,Belén,urbana,5,matematicas,249.0,44.0,74,25,2,0,99,2,False
+2017,105001008486,i.e. capilla del rosario,oficial,16,Belén,urbana,9,lenguaje,297.0,56.0,17,47,36,0,64,36,False
+2017,105001008486,i.e. capilla del rosario,oficial,16,Belén,urbana,9,matematicas,285.0,48.0,21,70,9,0,91,9,False
+2017,105001009652,inst educ san lorenzo de aburra,oficial,3,Manrique,urbana,5,lenguaje,310.0,62.0,13,49,24,15,62,39,False
+2017,105001009652,inst educ san lorenzo de aburra,oficial,3,Manrique,urbana,5,matematicas,298.0,61.0,43,27,19,10,70,29,False
+2017,105001009652,inst educ san lorenzo de aburra,oficial,3,Manrique,urbana,9,lenguaje,314.0,51.0,4,47,48,2,51,50,False
+2017,105001009652,inst educ san lorenzo de aburra,oficial,3,Manrique,urbana,9,matematicas,305.0,56.0,15,61,23,2,76,25,False
+2017,105001009695,inst educ san juan bosco,oficial,4,Aranjuez,urbana,5,lenguaje,336.0,58.0,7,30,43,20,37,63,False
+2017,105001009695,inst educ san juan bosco,oficial,4,Aranjuez,urbana,5,matematicas,305.0,65.0,36,31,21,12,67,33,False
+2017,105001009695,inst educ san juan bosco,oficial,4,Aranjuez,urbana,9,lenguaje,353.0,58.0,4,23,65,9,27,74,False
+2017,105001009695,inst educ san juan bosco,oficial,4,Aranjuez,urbana,9,matematicas,318.0,51.0,11,54,35,0,65,35,False
+2017,105001009709,inst educ felix henao botero,oficial,8,Villa Hermosa,urbana,5,lenguaje,272.0,50.0,27,58,12,3,85,15,False
+2017,105001009709,inst educ felix henao botero,oficial,8,Villa Hermosa,urbana,5,matematicas,261.0,52.0,68,20,11,1,88,12,False
+2017,105001009709,inst educ felix henao botero,oficial,8,Villa Hermosa,urbana,9,lenguaje,289.0,51.0,18,54,26,1,72,27,False
+2017,105001009709,inst educ felix henao botero,oficial,8,Villa Hermosa,urbana,9,matematicas,274.0,60.0,39,52,8,1,91,9,False
+2017,105001009865,inst educ hernan toro agudelo,oficial,3,Manrique,urbana,5,lenguaje,302.0,60.0,16,47,27,10,63,37,False
+2017,105001009865,inst educ hernan toro agudelo,oficial,3,Manrique,urbana,5,matematicas,281.0,59.0,54,26,16,4,80,20,False
+2017,105001009865,inst educ hernan toro agudelo,oficial,3,Manrique,urbana,9,lenguaje,309.0,63.0,11,42,41,6,53,47,False
+2017,105001009865,inst educ hernan toro agudelo,oficial,3,Manrique,urbana,9,matematicas,301.0,55.0,23,50,25,2,73,27,False
+2017,105001010111,inst educ maestro fernando botero,oficial,6,Doce de Octubre,urbana,5,lenguaje,303.0,58.0,13,54,21,12,67,33,False
+2017,105001010111,inst educ maestro fernando botero,oficial,6,Doce de Octubre,urbana,5,matematicas,284.0,64.0,55,25,13,7,80,20,False
+2017,105001010111,inst educ maestro fernando botero,oficial,6,Doce de Octubre,urbana,9,lenguaje,296.0,63.0,15,46,38,2,61,40,False
+2017,105001010111,inst educ maestro fernando botero,oficial,6,Doce de Octubre,urbana,9,matematicas,293.0,57.0,26,58,14,2,84,16,False
+2017,105001010367,inst educ santos angeles custodios,oficial,15,Guayabal,urbana,5,lenguaje,314.0,49.0,6,44,43,6,50,49,False
+2017,105001010367,inst educ santos angeles custodios,oficial,15,Guayabal,urbana,5,matematicas,273.0,54.0,60,30,6,4,90,10,False
+2017,105001010367,inst educ santos angeles custodios,oficial,15,Guayabal,urbana,9,lenguaje,322.0,53.0,5,35,58,2,40,60,False
+2017,105001010367,inst educ santos angeles custodios,oficial,15,Guayabal,urbana,9,matematicas,301.0,65.0,21,54,21,5,75,26,False
+2017,105001010448,inst educ la esperanza,oficial,6,Doce de Octubre,urbana,5,lenguaje,306.0,61.0,15,44,31,11,59,42,False
+2017,105001010448,inst educ la esperanza,oficial,6,Doce de Octubre,urbana,5,matematicas,271.0,54.0,59,30,7,4,89,11,False
+2017,105001010448,inst educ la esperanza,oficial,6,Doce de Octubre,urbana,9,lenguaje,323.0,61.0,8,37,47,8,45,55,False
+2017,105001010448,inst educ la esperanza,oficial,6,Doce de Octubre,urbana,9,matematicas,296.0,65.0,33,43,23,1,76,24,False
+2017,105001010588,inst educ fe y alegria la cima,oficial,3,Manrique,urbana,5,lenguaje,299.0,55.0,13,52,28,8,65,36,False
+2017,105001010588,inst educ fe y alegria la cima,oficial,3,Manrique,urbana,5,matematicas,291.0,56.0,42,37,13,7,79,20,False
+2017,105001010588,inst educ fe y alegria la cima,oficial,3,Manrique,urbana,9,lenguaje,317.0,56.0,10,35,51,4,45,55,False
+2017,105001010588,inst educ fe y alegria la cima,oficial,3,Manrique,urbana,9,matematicas,291.0,58.0,29,50,18,2,79,20,False
+2017,105001010855,inst educ ana de castrillon,oficial,10,La Candelaria,urbana,5,lenguaje,288.0,45.0,18,53,26,3,71,29,False
+2017,105001010855,inst educ ana de castrillon,oficial,10,La Candelaria,urbana,5,matematicas,263.0,67.0,67,21,4,8,88,12,False
+2017,105001010855,inst educ ana de castrillon,oficial,10,La Candelaria,urbana,9,lenguaje,317.0,56.0,8,40,47,6,48,53,False
+2017,105001010855,inst educ ana de castrillon,oficial,10,La Candelaria,urbana,9,matematicas,294.0,65.0,27,50,19,3,77,22,False
+2017,105001010928,cent educal don bosco,privado,5,Castilla,urbana,5,lenguaje,341.0,62.0,5,33,30,32,38,62,False
+2017,105001010928,cent educal don bosco,privado,5,Castilla,urbana,5,matematicas,300.0,65.0,42,25,20,13,67,33,False
+2017,105001010928,cent educal don bosco,privado,5,Castilla,urbana,9,lenguaje,360.0,56.0,0,23,65,13,23,78,False
+2017,105001010928,cent educal don bosco,privado,5,Castilla,urbana,9,matematicas,339.0,68.0,13,58,15,15,71,30,False
+2017,105001011011,inst educ tomas carrasquilla no. 2,oficial,7,Robledo,urbana,5,lenguaje,327.0,59.0,5,43,33,19,48,52,False
+2017,105001011011,inst educ tomas carrasquilla no. 2,oficial,7,Robledo,urbana,5,matematicas,293.0,65.0,41,33,19,7,74,26,False
+2017,105001011011,inst educ tomas carrasquilla no. 2,oficial,7,Robledo,urbana,9,lenguaje,320.0,65.0,11,37,49,3,48,52,False
+2017,105001011011,inst educ tomas carrasquilla no. 2,oficial,7,Robledo,urbana,9,matematicas,299.0,59.0,21,61,16,3,82,19,False
+2017,105001011061,inst educ jose asuncion silva,oficial,5,Castilla,urbana,5,lenguaje,301.0,60.0,16,46,29,9,62,38,False
+2017,105001011061,inst educ jose asuncion silva,oficial,5,Castilla,urbana,5,matematicas,293.0,62.0,43,34,14,9,77,23,False
+2017,105001011061,inst educ jose asuncion silva,oficial,5,Castilla,urbana,9,lenguaje,310.0,59.0,8,49,40,4,57,44,False
+2017,105001011061,inst educ jose asuncion silva,oficial,5,Castilla,urbana,9,matematicas,298.0,55.0,21,58,20,1,79,21,False
+2017,105001011070,inst educ merceditas gomez martinez,oficial,9,Buenos Aires,urbana,5,lenguaje,289.0,56.0,19,54,22,5,73,27,False
+2017,105001011070,inst educ merceditas gomez martinez,oficial,9,Buenos Aires,urbana,5,matematicas,268.0,57.0,60,27,10,4,87,14,False
+2017,105001011070,inst educ merceditas gomez martinez,oficial,9,Buenos Aires,urbana,9,lenguaje,314.0,55.0,7,48,41,4,55,45,False
+2017,105001011070,inst educ merceditas gomez martinez,oficial,9,Buenos Aires,urbana,9,matematicas,292.0,51.0,20,68,11,1,88,12,False
+2017,105001011088,inst educ ciudadela las americas,oficial,6,Doce de Octubre,urbana,5,lenguaje,312.0,65.0,18,40,28,15,58,43,False
+2017,105001011088,inst educ ciudadela las americas,oficial,6,Doce de Octubre,urbana,5,matematicas,292.0,57.0,48,28,14,10,76,24,False
+2017,105001011088,inst educ ciudadela las americas,oficial,6,Doce de Octubre,urbana,9,lenguaje,288.0,64.0,19,48,33,0,67,33,False
+2017,105001011088,inst educ ciudadela las americas,oficial,6,Doce de Octubre,urbana,9,matematicas,279.0,52.0,31,55,13,0,86,13,False
+2017,105001011363,inst educ doce de octubre,oficial,6,Doce de Octubre,urbana,5,lenguaje,314.0,54.0,9,49,33,9,58,42,False
+2017,105001011363,inst educ doce de octubre,oficial,6,Doce de Octubre,urbana,5,matematicas,283.0,51.0,51,32,13,4,83,17,False
+2017,105001011363,inst educ doce de octubre,oficial,6,Doce de Octubre,urbana,9,lenguaje,310.0,59.0,11,43,41,6,54,47,False
+2017,105001011363,inst educ doce de octubre,oficial,6,Doce de Octubre,urbana,9,matematicas,286.0,59.0,30,56,13,1,86,14,False
+2017,105001011461,inst educ fe y alegria aures,oficial,7,Robledo,urbana,5,lenguaje,296.0,58.0,17,51,24,9,68,33,False
+2017,105001011461,inst educ fe y alegria aures,oficial,7,Robledo,urbana,5,matematicas,271.0,42.0,61,34,6,0,95,6,False
+2017,105001011461,inst educ fe y alegria aures,oficial,7,Robledo,urbana,9,lenguaje,339.0,53.0,2,33,56,9,35,65,False
+2017,105001011461,inst educ fe y alegria aures,oficial,7,Robledo,urbana,9,matematicas,340.0,63.0,9,44,40,7,53,47,False
+2017,105001011606,inst educ horacio muñoz suescun,oficial,16,Belén,urbana,5,lenguaje,312.0,63.0,15,40,35,11,55,46,False
+2017,105001011606,inst educ horacio muñoz suescun,oficial,16,Belén,urbana,5,matematicas,284.0,63.0,50,29,16,5,79,21,False
+2017,105001011606,inst educ horacio muñoz suescun,oficial,16,Belén,urbana,9,lenguaje,317.0,57.0,7,44,45,4,51,49,False
+2017,105001011606,inst educ horacio muñoz suescun,oficial,16,Belén,urbana,9,matematicas,273.0,50.0,37,55,8,1,92,9,False
+2017,105001011631,inst educ asamblea departamental,oficial,9,Buenos Aires,urbana,5,lenguaje,329.0,60.0,6,39,33,21,45,54,False
+2017,105001011631,inst educ asamblea departamental,oficial,9,Buenos Aires,urbana,5,matematicas,300.0,71.0,42,28,17,14,70,31,False
+2017,105001011631,inst educ asamblea departamental,oficial,9,Buenos Aires,urbana,9,lenguaje,316.0,62.0,10,41,44,5,51,49,False
+2017,105001011631,inst educ asamblea departamental,oficial,9,Buenos Aires,urbana,9,matematicas,290.0,67.0,30,50,16,4,80,20,False
+2017,105001011690,inst educ federico carrasquilla,oficial,1,Popular,urbana,5,lenguaje,284.0,55.0,18,59,18,5,77,23,False
+2017,105001011690,inst educ federico carrasquilla,oficial,1,Popular,urbana,5,matematicas,258.0,56.0,62,30,7,1,92,8,False
+2017,105001011690,inst educ federico carrasquilla,oficial,1,Popular,urbana,9,lenguaje,320.0,55.0,4,48,44,5,52,49,False
+2017,105001011690,inst educ federico carrasquilla,oficial,1,Popular,urbana,9,matematicas,299.0,57.0,20,61,18,1,81,19,False
+2017,105001011711,inst educ fe y alegria villa de la candelaria,oficial,7,Robledo,urbana,5,lenguaje,307.0,62.0,13,45,31,11,58,42,False
+2017,105001011711,inst educ fe y alegria villa de la candelaria,oficial,7,Robledo,urbana,5,matematicas,296.0,69.0,40,39,11,10,79,21,False
+2017,105001011711,inst educ fe y alegria villa de la candelaria,oficial,7,Robledo,urbana,9,lenguaje,325.0,64.0,8,38,47,8,46,55,False
+2017,105001011711,inst educ fe y alegria villa de la candelaria,oficial,7,Robledo,urbana,9,matematicas,306.0,54.0,14,63,22,2,77,24,False
+2017,105001011886,inst educ america,oficial,12,La América,urbana,5,lenguaje,279.0,51.0,24,54,21,2,78,23,False
+2017,105001011886,inst educ america,oficial,12,La América,urbana,5,matematicas,268.0,59.0,63,23,8,6,86,14,False
+2017,105001011886,inst educ america,oficial,12,La América,urbana,9,lenguaje,309.0,64.0,13,39,44,4,52,48,False
+2017,105001011886,inst educ america,oficial,12,La América,urbana,9,matematicas,293.0,60.0,25,57,17,1,82,18,False
+2017,105001012076,escuela universidad nacional,oficial,7,Robledo,urbana,5,lenguaje,342.0,49.0,7,21,50,21,28,71,False
+2017,105001012076,escuela universidad nacional,oficial,7,Robledo,urbana,5,matematicas,340.0,65.0,14,29,36,21,43,57,False
+2017,105001012092,inst educ barrio santander,oficial,6,Doce de Octubre,urbana,5,lenguaje,293.0,58.0,18,51,24,6,69,30,False
+2017,105001012092,inst educ barrio santander,oficial,6,Doce de Octubre,urbana,5,matematicas,268.0,58.0,65,23,9,4,88,13,False
+2017,105001012092,inst educ barrio santander,oficial,6,Doce de Octubre,urbana,9,lenguaje,303.0,55.0,11,55,31,3,66,34,False
+2017,105001012092,inst educ barrio santander,oficial,6,Doce de Octubre,urbana,9,matematicas,293.0,55.0,27,57,14,2,84,16,False
+2017,105001012106,inst educ juan maria cespedes,oficial,16,Belén,urbana,5,lenguaje,334.0,68.0,9,35,30,26,44,56,False
+2017,105001012106,inst educ juan maria cespedes,oficial,16,Belén,urbana,5,matematicas,303.0,83.0,49,22,11,18,71,29,False
+2017,105001012106,inst educ juan maria cespedes,oficial,16,Belén,urbana,9,lenguaje,337.0,59.0,4,35,54,8,39,62,False
+2017,105001012106,inst educ juan maria cespedes,oficial,16,Belén,urbana,9,matematicas,329.0,73.0,14,48,28,11,62,39,False
+2017,105001012165,inst educ guadalupe,oficial,1,Popular,urbana,5,lenguaje,281.0,55.0,23,53,19,5,76,24,False
+2017,105001012165,inst educ guadalupe,oficial,1,Popular,urbana,5,matematicas,252.0,48.0,77,17,5,1,94,6,False
+2017,105001012165,inst educ guadalupe,oficial,1,Popular,urbana,9,lenguaje,279.0,59.0,24,49,28,0,73,28,False
+2017,105001012165,inst educ guadalupe,oficial,1,Popular,urbana,9,matematicas,263.0,38.0,40,57,3,0,97,3,False
+2017,105001012581,inst educ reino de belgica,oficial,3,Manrique,urbana,5,lenguaje,276.0,54.0,27,54,17,4,81,21,False
+2017,105001012581,inst educ reino de belgica,oficial,3,Manrique,urbana,5,matematicas,243.0,49.0,80,16,4,1,96,5,False
+2017,105001012581,inst educ reino de belgica,oficial,3,Manrique,urbana,9,lenguaje,290.0,61.0,16,49,32,4,65,36,False
+2017,105001012581,inst educ reino de belgica,oficial,3,Manrique,urbana,9,matematicas,285.0,56.0,29,55,15,1,84,16,False
+2017,105001012696,inst educ alfonso lopez pumarejo,oficial,10,La Candelaria,urbana,5,lenguaje,291.0,59.0,19,52,22,7,71,29,False
+2017,105001012696,inst educ alfonso lopez pumarejo,oficial,10,La Candelaria,urbana,5,matematicas,245.0,53.0,78,18,3,1,96,4,False
+2017,105001012696,inst educ alfonso lopez pumarejo,oficial,10,La Candelaria,urbana,9,lenguaje,318.0,55.0,7,43,44,6,50,50,False
+2017,105001012696,inst educ alfonso lopez pumarejo,oficial,10,La Candelaria,urbana,9,matematicas,303.0,53.0,13,70,15,3,83,18,False
+2017,105001012700,inst educ san pablo,oficial,1,Popular,urbana,5,lenguaje,279.0,51.0,21,59,16,4,80,20,False
+2017,105001012700,inst educ san pablo,oficial,1,Popular,urbana,5,matematicas,255.0,50.0,70,24,5,1,94,6,False
+2017,105001012700,inst educ san pablo,oficial,1,Popular,urbana,9,lenguaje,304.0,64.0,13,47,35,5,60,40,False
+2017,105001012700,inst educ san pablo,oficial,1,Popular,urbana,9,matematicas,282.0,59.0,34,51,15,0,85,15,False
+2017,105001013013,institucion educativa el picachito,oficial,6,Doce de Octubre,urbana,5,lenguaje,291.0,56.0,14,60,18,8,74,26,False
+2017,105001013013,institucion educativa el picachito,oficial,6,Doce de Octubre,urbana,5,matematicas,271.0,54.0,60,25,14,1,85,15,False
+2017,105001013013,institucion educativa el picachito,oficial,6,Doce de Octubre,urbana,9,lenguaje,314.0,58.0,9,44,44,3,53,47,False
+2017,105001013013,institucion educativa el picachito,oficial,6,Doce de Octubre,urbana,9,matematicas,312.0,55.0,10,70,17,3,80,20,False
+2017,105001013072,inst educ maestro pedro nel gomez,oficial,5,Castilla,urbana,5,lenguaje,310.0,57.0,8,54,30,8,62,38,False
+2017,105001013072,inst educ maestro pedro nel gomez,oficial,5,Castilla,urbana,5,matematicas,289.0,57.0,41,38,16,5,79,21,False
+2017,105001013072,inst educ maestro pedro nel gomez,oficial,5,Castilla,urbana,9,lenguaje,322.0,66.0,10,40,42,8,50,50,False
+2017,105001013072,inst educ maestro pedro nel gomez,oficial,5,Castilla,urbana,9,matematicas,302.0,61.0,20,50,26,4,70,30,False
+2017,105001013145,inst educ santa teresa,oficial,2,Santa Cruz,urbana,5,lenguaje,340.0,56.0,3,29,49,19,32,68,False
+2017,105001013145,inst educ santa teresa,oficial,2,Santa Cruz,urbana,5,matematicas,316.0,63.0,27,36,24,13,63,37,False
+2017,105001013145,inst educ santa teresa,oficial,2,Santa Cruz,urbana,9,lenguaje,330.0,53.0,2,40,52,6,42,58,False
+2017,105001013145,inst educ santa teresa,oficial,2,Santa Cruz,urbana,9,matematicas,324.0,68.0,13,51,29,7,64,36,False
+2017,105001013340,inst educ inem jose felix de restrepo,oficial,14,El Poblado,urbana,5,lenguaje,332.0,64.0,7,36,35,22,43,57,False
+2017,105001013340,inst educ inem jose felix de restrepo,oficial,14,El Poblado,urbana,5,matematicas,300.0,68.0,41,30,20,10,71,30,False
+2017,105001013340,inst educ inem jose felix de restrepo,oficial,14,El Poblado,urbana,9,lenguaje,342.0,57.0,4,26,60,10,30,70,False
+2017,105001013340,inst educ inem jose felix de restrepo,oficial,14,El Poblado,urbana,9,matematicas,323.0,60.0,11,54,29,5,65,34,False
+2017,105001013439,inst educ felix de bedout moreno,oficial,5,Castilla,urbana,5,lenguaje,295.0,50.0,13,57,27,3,70,30,False
+2017,105001013439,inst educ felix de bedout moreno,oficial,5,Castilla,urbana,5,matematicas,283.0,58.0,53,28,13,6,81,19,False
+2017,105001013439,inst educ felix de bedout moreno,oficial,5,Castilla,urbana,9,lenguaje,332.0,66.0,9,30,49,11,39,60,False
+2017,105001013439,inst educ felix de bedout moreno,oficial,5,Castilla,urbana,9,matematicas,314.0,67.0,15,59,17,9,74,26,False
+2017,105001013447,inst educ jose horacio betancur,oficial,60,San Cristóbal,rural,5,lenguaje,293.0,55.0,16,50,27,7,66,34,False
+2017,105001013447,inst educ jose horacio betancur,oficial,60,San Cristóbal,rural,5,matematicas,267.0,51.0,61,29,8,2,90,10,False
+2017,105001013447,inst educ jose horacio betancur,oficial,60,San Cristóbal,rural,9,lenguaje,305.0,55.0,13,36,48,3,49,51,False
+2017,105001013447,inst educ jose horacio betancur,oficial,60,San Cristóbal,rural,9,matematicas,293.0,49.0,19,65,16,0,84,16,False
+2017,105001013633,inst educ loma hermosa,oficial,60,San Cristóbal,rural,5,lenguaje,291.0,57.0,16,60,20,4,76,24,False
+2017,105001013633,inst educ loma hermosa,oficial,60,San Cristóbal,rural,5,matematicas,265.0,60.0,67,20,9,4,87,13,False
+2017,105001014052,inst educ nuevo horizonte,oficial,1,Popular,urbana,5,lenguaje,272.0,45.0,29,55,16,1,84,17,False
+2017,105001014052,inst educ nuevo horizonte,oficial,1,Popular,urbana,5,matematicas,233.0,45.0,91,8,1,1,99,2,False
+2017,105001014052,inst educ nuevo horizonte,oficial,1,Popular,urbana,9,lenguaje,304.0,52.0,10,54,35,2,64,37,False
+2017,105001014052,inst educ nuevo horizonte,oficial,1,Popular,urbana,9,matematicas,277.0,49.0,35,56,10,0,91,10,False
+2017,105001014397,inst educ luis lopez de mesa,oficial,7,Robledo,urbana,5,lenguaje,309.0,56.0,10,49,31,11,59,42,False
+2017,105001014397,inst educ luis lopez de mesa,oficial,7,Robledo,urbana,5,matematicas,289.0,61.0,45,31,18,7,76,25,False
+2017,105001014397,inst educ luis lopez de mesa,oficial,7,Robledo,urbana,9,lenguaje,310.0,63.0,13,40,43,4,53,47,False
+2017,105001014397,inst educ luis lopez de mesa,oficial,7,Robledo,urbana,9,matematicas,298.0,56.0,23,62,14,1,85,15,False
+2017,105001014851,inst educ jesus rey,oficial,7,Robledo,urbana,5,lenguaje,326.0,66.0,8,40,34,18,48,52,False
+2017,105001014851,inst educ jesus rey,oficial,7,Robledo,urbana,5,matematicas,295.0,65.0,47,28,11,14,75,25,False
+2017,105001014851,inst educ jesus rey,oficial,7,Robledo,urbana,9,lenguaje,343.0,58.0,3,28,59,11,31,70,False
+2017,105001014851,inst educ jesus rey,oficial,7,Robledo,urbana,9,matematicas,313.0,57.0,15,58,24,3,73,27,False
+2017,105001015091,inst educ fe y alegria granizal,oficial,1,Popular,urbana,5,lenguaje,271.0,61.0,29,56,10,5,85,15,False
+2017,105001015091,inst educ fe y alegria granizal,oficial,1,Popular,urbana,5,matematicas,255.0,58.0,71,21,5,3,92,8,False
+2017,105001015091,inst educ fe y alegria granizal,oficial,1,Popular,urbana,9,lenguaje,298.0,58.0,12,49,37,1,61,38,False
+2017,105001015091,inst educ fe y alegria granizal,oficial,1,Popular,urbana,9,matematicas,285.0,48.0,23,67,9,1,90,10,False
+2017,105001015148,inst educ camilo mora carrasquilla,oficial,7,Robledo,urbana,5,lenguaje,298.0,57.0,19,49,24,8,68,32,False
+2017,105001015148,inst educ camilo mora carrasquilla,oficial,7,Robledo,urbana,5,matematicas,266.0,63.0,67,19,8,6,86,14,False
+2017,105001015148,inst educ camilo mora carrasquilla,oficial,7,Robledo,urbana,9,lenguaje,278.0,54.0,23,52,26,0,75,26,False
+2017,105001015148,inst educ camilo mora carrasquilla,oficial,7,Robledo,urbana,9,matematicas,255.0,38.0,50,50,0,0,100,0,False
+2017,105001015172,inst educ eduardo santos,oficial,13,San Javier,urbana,5,lenguaje,278.0,51.0,22,56,20,2,78,22,False
+2017,105001015172,inst educ eduardo santos,oficial,13,San Javier,urbana,5,matematicas,261.0,49.0,68,25,6,1,93,7,False
+2017,105001015172,inst educ eduardo santos,oficial,13,San Javier,urbana,9,lenguaje,306.0,55.0,8,48,42,2,56,44,False
+2017,105001015172,inst educ eduardo santos,oficial,13,San Javier,urbana,9,matematicas,284.0,50.0,28,63,8,1,91,9,False
+2017,105001015211,inst educ la libertad,oficial,8,Villa Hermosa,urbana,5,lenguaje,272.0,47.0,25,59,14,2,84,16,False
+2017,105001015211,inst educ la libertad,oficial,8,Villa Hermosa,urbana,5,matematicas,253.0,42.0,78,19,3,0,97,3,False
+2017,105001015211,inst educ la libertad,oficial,8,Villa Hermosa,urbana,9,lenguaje,263.0,52.0,27,60,14,0,87,14,False
+2017,105001015211,inst educ la libertad,oficial,8,Villa Hermosa,urbana,9,matematicas,264.0,44.0,35,62,3,0,97,3,False
+2017,105001015831,inst educ vallejuelos,oficial,7,Robledo,urbana,5,lenguaje,262.0,50.0,34,57,8,2,91,10,False
+2017,105001015831,inst educ vallejuelos,oficial,7,Robledo,urbana,5,matematicas,231.0,48.0,86,15,0,0,101,0,False
+2017,105001015831,inst educ vallejuelos,oficial,7,Robledo,urbana,9,lenguaje,302.0,51.0,6,53,40,2,59,42,False
+2017,105001015831,inst educ vallejuelos,oficial,7,Robledo,urbana,9,matematicas,272.0,51.0,34,57,8,2,91,10,False
+2017,105001016420,inst educ tricentenario,oficial,5,Castilla,urbana,5,lenguaje,299.0,64.0,18,46,28,8,64,36,False
+2017,105001016420,inst educ tricentenario,oficial,5,Castilla,urbana,5,matematicas,283.0,66.0,53,25,16,6,78,22,False
+2017,105001016420,inst educ tricentenario,oficial,5,Castilla,urbana,9,lenguaje,309.0,53.0,8,43,46,3,51,49,False
+2017,105001016420,inst educ tricentenario,oficial,5,Castilla,urbana,9,matematicas,278.0,49.0,25,67,7,1,92,8,False
+2017,105001017132,inst educ fe y alegria san jose,oficial,7,Robledo,urbana,5,lenguaje,287.0,46.0,15,59,23,3,74,26,False
+2017,105001017132,inst educ fe y alegria san jose,oficial,7,Robledo,urbana,5,matematicas,261.0,54.0,67,25,6,2,92,8,False
+2017,105001017132,inst educ fe y alegria san jose,oficial,7,Robledo,urbana,9,lenguaje,308.0,52.0,8,46,43,2,54,45,False
+2017,105001017132,inst educ fe y alegria san jose,oficial,7,Robledo,urbana,9,matematicas,273.0,54.0,39,52,6,2,91,8,False
+2017,105001017876,inst educ francisco luis hernandez betancur,oficial,4,Aranjuez,urbana,5,lenguaje,308.0,57.0,10,48,28,14,58,42,False
+2017,105001017876,inst educ francisco luis hernandez betancur,oficial,4,Aranjuez,urbana,5,matematicas,251.0,40.0,79,14,7,0,93,7,False
+2017,105001017876,inst educ francisco luis hernandez betancur,oficial,4,Aranjuez,urbana,9,lenguaje,297.0,72.0,21,29,48,2,50,50,False
+2017,105001017876,inst educ francisco luis hernandez betancur,oficial,4,Aranjuez,urbana,9,matematicas,282.0,55.0,29,56,13,2,85,15,False
+2017,105001017965,inst educ manuel jose gomez s,oficial,5,Castilla,urbana,5,lenguaje,311.0,69.0,14,46,21,20,60,41,False
+2017,105001017965,inst educ manuel jose gomez s,oficial,5,Castilla,urbana,5,matematicas,295.0,60.0,47,26,17,10,73,27,False
+2017,105001017965,inst educ manuel jose gomez s,oficial,5,Castilla,urbana,9,lenguaje,326.0,54.0,1,42,52,6,43,58,False
+2017,105001017965,inst educ manuel jose gomez s,oficial,5,Castilla,urbana,9,matematicas,324.0,66.0,11,57,25,7,68,32,False
+2017,105001018759,inst educ fe y alegria el limonar,oficial,80,San Antonio de Prado,rural,5,lenguaje,273.0,47.0,28,56,13,3,84,16,False
+2017,105001018759,inst educ fe y alegria el limonar,oficial,80,San Antonio de Prado,rural,5,matematicas,246.0,50.0,75,20,5,0,95,5,False
+2017,105001018759,inst educ fe y alegria el limonar,oficial,80,San Antonio de Prado,rural,9,lenguaje,300.0,58.0,15,47,35,4,62,39,False
+2017,105001018759,inst educ fe y alegria el limonar,oficial,80,San Antonio de Prado,rural,9,matematicas,280.0,64.0,31,55,11,4,86,15,False
+2017,105001019011,i.e. stella velez londoño,oficial,13,San Javier,urbana,5,lenguaje,269.0,52.0,35,51,9,5,86,14,False
+2017,105001019011,i.e. stella velez londoño,oficial,13,San Javier,urbana,5,matematicas,238.0,48.0,80,17,2,0,97,2,False
+2017,105001019011,i.e. stella velez londoño,oficial,13,San Javier,urbana,9,lenguaje,302.0,57.0,11,49,36,4,60,40,False
+2017,105001019011,i.e. stella velez londoño,oficial,13,San Javier,urbana,9,matematicas,280.0,54.0,29,56,15,0,85,15,False
+2017,105001019062,inst educ alfonso mora naranjo,oficial,4,Aranjuez,urbana,5,lenguaje,312.0,61.0,13,40,36,11,53,47,False
+2017,105001019062,inst educ alfonso mora naranjo,oficial,4,Aranjuez,urbana,5,matematicas,288.0,44.0,49,38,7,6,87,13,False
+2017,105001019062,inst educ alfonso mora naranjo,oficial,4,Aranjuez,urbana,9,lenguaje,297.0,68.0,22,41,33,4,63,37,False
+2017,105001019062,inst educ alfonso mora naranjo,oficial,4,Aranjuez,urbana,9,matematicas,268.0,59.0,35,54,11,0,89,11,False
+2017,105001019089,inst educ vida para todos,oficial,8,Villa Hermosa,urbana,5,lenguaje,274.0,46.0,26,56,18,1,82,19,False
+2017,105001019089,inst educ vida para todos,oficial,8,Villa Hermosa,urbana,5,matematicas,247.0,41.0,80,19,1,0,99,1,False
+2017,105001019089,inst educ vida para todos,oficial,8,Villa Hermosa,urbana,9,lenguaje,289.0,60.0,19,46,33,3,65,36,False
+2017,105001019089,inst educ vida para todos,oficial,8,Villa Hermosa,urbana,9,matematicas,266.0,51.0,43,46,11,0,89,11,False
+2017,105001019143,i.e. jorge eliecer gaitan,oficial,6,Doce de Octubre,urbana,5,lenguaje,310.0,52.0,11,52,30,7,63,37,False
+2017,105001019143,i.e. jorge eliecer gaitan,oficial,6,Doce de Octubre,urbana,5,matematicas,268.0,50.0,63,26,11,1,89,12,False
+2017,105001019143,i.e. jorge eliecer gaitan,oficial,6,Doce de Octubre,urbana,9,lenguaje,315.0,59.0,12,35,52,2,47,54,False
+2017,105001019143,i.e. jorge eliecer gaitan,oficial,6,Doce de Octubre,urbana,9,matematicas,285.0,51.0,29,58,14,0,87,14,False
+2017,105001019194,inst educ el pedregal,oficial,6,Doce de Octubre,urbana,5,lenguaje,293.0,55.0,16,51,29,4,67,33,False
+2017,105001019194,inst educ el pedregal,oficial,6,Doce de Octubre,urbana,5,matematicas,275.0,59.0,54,36,6,4,90,10,False
+2017,105001019194,inst educ el pedregal,oficial,6,Doce de Octubre,urbana,9,lenguaje,335.0,62.0,6,43,37,14,49,51,False
+2017,105001019194,inst educ el pedregal,oficial,6,Doce de Octubre,urbana,9,matematicas,297.0,75.0,29,51,14,6,80,20,False
+2017,105001019305,inst educ la avanzada,oficial,1,Popular,urbana,5,lenguaje,277.0,40.0,19,64,14,3,83,17,False
+2017,105001019305,inst educ la avanzada,oficial,1,Popular,urbana,5,matematicas,265.0,42.0,69,22,8,0,91,8,False
+2017,105001019305,inst educ la avanzada,oficial,1,Popular,urbana,9,lenguaje,312.0,60.0,4,57,32,7,61,39,False
+2017,105001019305,inst educ la avanzada,oficial,1,Popular,urbana,9,matematicas,308.0,56.0,14,64,18,4,78,22,False
+2017,105001019330,inst educ barrio santa margarita,oficial,7,Robledo,urbana,5,lenguaje,301.0,64.0,18,45,23,14,63,37,False
+2017,105001019330,inst educ barrio santa margarita,oficial,7,Robledo,urbana,5,matematicas,295.0,70.0,46,27,17,10,73,27,False
+2017,105001019330,inst educ barrio santa margarita,oficial,7,Robledo,urbana,9,lenguaje,332.0,57.0,6,36,46,13,42,59,False
+2017,105001019330,inst educ barrio santa margarita,oficial,7,Robledo,urbana,9,matematicas,275.0,48.0,32,63,5,1,95,6,False
+2017,105001019429,inst educ luis carlos galan sarmiento,oficial,8,Villa Hermosa,urbana,5,lenguaje,320.0,60.0,11,42,32,15,53,47,False
+2017,105001019429,inst educ luis carlos galan sarmiento,oficial,8,Villa Hermosa,urbana,5,matematicas,291.0,66.0,45,26,22,8,71,30,False
+2017,105001019429,inst educ luis carlos galan sarmiento,oficial,8,Villa Hermosa,urbana,9,lenguaje,305.0,53.0,8,48,42,2,56,44,False
+2017,105001019429,inst educ luis carlos galan sarmiento,oficial,8,Villa Hermosa,urbana,9,matematicas,276.0,51.0,32,60,7,2,92,9,False
+2017,105001019453,inst educ villa del socorro,oficial,2,Santa Cruz,urbana,5,lenguaje,287.0,57.0,20,56,19,6,76,25,False
+2017,105001019453,inst educ villa del socorro,oficial,2,Santa Cruz,urbana,5,matematicas,277.0,60.0,59,27,8,7,86,15,False
+2017,105001019453,inst educ villa del socorro,oficial,2,Santa Cruz,urbana,9,lenguaje,315.0,54.0,7,42,48,4,49,52,False
+2017,105001019453,inst educ villa del socorro,oficial,2,Santa Cruz,urbana,9,matematicas,292.0,56.0,22,60,17,1,82,18,False
+2017,105001019534,inst educ rodrigo lara bonilla,oficial,3,Manrique,urbana,5,lenguaje,277.0,53.0,22,61,14,4,83,18,False
+2017,105001019534,inst educ rodrigo lara bonilla,oficial,3,Manrique,urbana,5,matematicas,249.0,48.0,80,14,5,2,94,7,False
+2017,105001019534,inst educ rodrigo lara bonilla,oficial,3,Manrique,urbana,9,lenguaje,281.0,56.0,22,52,25,2,74,27,False
+2017,105001019534,inst educ rodrigo lara bonilla,oficial,3,Manrique,urbana,9,matematicas,260.0,52.0,48,42,9,0,90,9,False
+2017,105001019674,inst educ miraflores - luis eduardo valencia garcia,oficial,9,Buenos Aires,urbana,5,lenguaje,307.0,63.0,16,40,32,13,56,45,False
+2017,105001019674,inst educ miraflores - luis eduardo valencia garcia,oficial,9,Buenos Aires,urbana,5,matematicas,281.0,62.0,56,21,18,6,77,24,False
+2017,105001019674,inst educ miraflores - luis eduardo valencia garcia,oficial,9,Buenos Aires,urbana,9,lenguaje,333.0,45.0,1,33,64,2,34,66,False
+2017,105001019674,inst educ miraflores - luis eduardo valencia garcia,oficial,9,Buenos Aires,urbana,9,matematicas,293.0,58.0,21,59,18,2,80,20,False
+2017,105001019798,inst educ alfonso lopez,oficial,5,Castilla,urbana,5,lenguaje,313.0,55.0,10,43,35,13,53,48,False
+2017,105001019798,inst educ alfonso lopez,oficial,5,Castilla,urbana,5,matematicas,279.0,57.0,54,25,16,5,79,21,False
+2017,105001019798,inst educ alfonso lopez,oficial,5,Castilla,urbana,9,lenguaje,327.0,52.0,3,31,66,0,34,66,False
+2017,105001019798,inst educ alfonso lopez,oficial,5,Castilla,urbana,9,matematicas,316.0,62.0,24,41,31,3,65,34,False
+2017,105001019925,inst educ alcaldia de medellin,oficial,16,Belén,urbana,5,lenguaje,292.0,51.0,15,59,22,4,74,26,False
+2017,105001019925,inst educ alcaldia de medellin,oficial,16,Belén,urbana,5,matematicas,279.0,61.0,53,28,13,6,81,19,False
+2017,105001019925,inst educ alcaldia de medellin,oficial,16,Belén,urbana,9,lenguaje,325.0,64.0,6,40,47,7,46,54,False
+2017,105001019925,inst educ alcaldia de medellin,oficial,16,Belén,urbana,9,matematicas,302.0,63.0,18,61,17,4,79,21,False
+2017,105001020028,inst educ el salvador,oficial,10,La Candelaria,urbana,5,lenguaje,310.0,56.0,10,52,32,6,62,38,False
+2017,105001020028,inst educ el salvador,oficial,10,La Candelaria,urbana,5,matematicas,290.0,61.0,49,30,14,7,79,21,False
+2017,105001020028,inst educ el salvador,oficial,10,La Candelaria,urbana,9,lenguaje,312.0,62.0,9,46,38,8,55,46,False
+2017,105001020028,inst educ el salvador,oficial,10,La Candelaria,urbana,9,matematicas,302.0,63.0,20,53,24,3,73,27,False
+2017,105001020052,inst educ rafael garcia herreros,oficial,7,Robledo,urbana,5,lenguaje,315.0,48.0,3,53,34,11,56,45,False
+2017,105001020052,inst educ rafael garcia herreros,oficial,7,Robledo,urbana,5,matematicas,285.0,55.0,45,40,11,5,85,16,False
+2017,105001020052,inst educ rafael garcia herreros,oficial,7,Robledo,urbana,9,lenguaje,315.0,53.0,7,39,55,0,46,55,False
+2017,105001020052,inst educ rafael garcia herreros,oficial,7,Robledo,urbana,9,matematicas,288.0,44.0,19,71,10,0,90,10,False
+2017,105001020273,inst educ ciudad don bosco,oficial,7,Robledo,urbana,5,lenguaje,320.0,71.0,11,33,41,15,44,56,False
+2017,105001020273,inst educ ciudad don bosco,oficial,7,Robledo,urbana,5,matematicas,286.0,66.0,48,33,7,11,81,18,False
+2017,105001020273,inst educ ciudad don bosco,oficial,7,Robledo,urbana,9,lenguaje,325.0,48.0,0,43,50,7,43,57,False
+2017,105001020273,inst educ ciudad don bosco,oficial,7,Robledo,urbana,9,matematicas,281.0,64.0,21,71,0,7,92,7,False
+2017,105001021199,inst educ la independencia,oficial,13,San Javier,urbana,5,lenguaje,279.0,50.0,19,62,17,2,81,19,False
+2017,105001021199,inst educ la independencia,oficial,13,San Javier,urbana,5,matematicas,262.0,51.0,68,25,6,2,93,8,False
+2017,105001021199,inst educ la independencia,oficial,13,San Javier,urbana,9,lenguaje,308.0,53.0,9,48,40,3,57,43,False
+2017,105001021199,inst educ la independencia,oficial,13,San Javier,urbana,9,matematicas,279.0,54.0,33,56,10,2,89,12,False
+2017,105001021547,inst educ villa flora,oficial,7,Robledo,urbana,5,lenguaje,333.0,61.0,6,37,41,17,43,58,False
+2017,105001021547,inst educ villa flora,oficial,7,Robledo,urbana,5,matematicas,292.0,59.0,45,35,12,8,80,20,False
+2017,105001021547,inst educ villa flora,oficial,7,Robledo,urbana,9,lenguaje,333.0,53.0,2,34,60,4,36,64,False
+2017,105001021547,inst educ villa flora,oficial,7,Robledo,urbana,9,matematicas,316.0,61.0,19,47,28,6,66,34,False
+2017,105001021636,inst educ kennedy,oficial,6,Doce de Octubre,urbana,5,lenguaje,286.0,52.0,21,56,19,5,77,24,False
+2017,105001021636,inst educ kennedy,oficial,6,Doce de Octubre,urbana,5,matematicas,266.0,55.0,65,26,7,3,91,10,False
+2017,105001021636,inst educ kennedy,oficial,6,Doce de Octubre,urbana,9,lenguaje,302.0,49.0,11,47,43,0,58,43,False
+2017,105001021636,inst educ kennedy,oficial,6,Doce de Octubre,urbana,9,matematicas,293.0,48.0,20,68,12,0,88,12,False
+2017,105001021873,inst educ sol de oriente,oficial,8,Villa Hermosa,urbana,5,lenguaje,309.0,61.0,12,45,33,10,57,43,False
+2017,105001021873,inst educ sol de oriente,oficial,8,Villa Hermosa,urbana,5,matematicas,289.0,59.0,46,35,13,7,81,20,False
+2017,105001021873,inst educ sol de oriente,oficial,8,Villa Hermosa,urbana,9,lenguaje,297.0,55.0,13,51,35,1,64,36,False
+2017,105001021873,inst educ sol de oriente,oficial,8,Villa Hermosa,urbana,9,matematicas,280.0,45.0,26,63,11,0,89,11,False
+2017,105001022101,inst educ las nieves,oficial,3,Manrique,urbana,5,lenguaje,305.0,57.0,11,49,29,11,60,40,False
+2017,105001022101,inst educ las nieves,oficial,3,Manrique,urbana,5,matematicas,286.0,52.0,49,32,15,3,81,18,False
+2017,105001022101,inst educ las nieves,oficial,3,Manrique,urbana,9,lenguaje,303.0,59.0,15,46,39,0,61,39,False
+2017,105001022101,inst educ las nieves,oficial,3,Manrique,urbana,9,matematicas,312.0,65.0,22,44,32,2,66,34,False
+2017,105001023965,inst educ finca la mesa,oficial,2,Santa Cruz,urbana,5,lenguaje,287.0,58.0,21,53,19,7,74,26,False
+2017,105001023965,inst educ finca la mesa,oficial,2,Santa Cruz,urbana,5,matematicas,277.0,65.0,59,28,7,7,87,14,False
+2017,105001023965,inst educ finca la mesa,oficial,2,Santa Cruz,urbana,9,lenguaje,310.0,58.0,9,44,42,5,53,47,False
+2017,105001023965,inst educ finca la mesa,oficial,2,Santa Cruz,urbana,9,matematicas,301.0,68.0,25,53,17,5,78,22,False
+2017,105001024073,inst educ casd,oficial,6,Doce de Octubre,urbana,5,lenguaje,312.0,47.0,7,53,33,7,60,40,False
+2017,105001024073,inst educ casd,oficial,6,Doce de Octubre,urbana,5,matematicas,281.0,57.0,49,33,13,4,82,17,False
+2017,105001024073,inst educ casd,oficial,6,Doce de Octubre,urbana,9,lenguaje,302.0,60.0,12,46,39,2,58,41,False
+2017,105001024073,inst educ casd,oficial,6,Doce de Octubre,urbana,9,matematicas,283.0,58.0,34,51,16,0,85,16,False
+2017,105001025763,inst educ debora arango perez,oficial,70,Altavista,rural,5,lenguaje,304.0,48.0,7,54,31,9,61,40,False
+2017,105001025763,inst educ debora arango perez,oficial,70,Altavista,rural,5,matematicas,270.0,60.0,59,30,10,1,89,11,False
+2017,105001025763,inst educ debora arango perez,oficial,70,Altavista,rural,9,lenguaje,285.0,61.0,29,41,26,5,70,31,False
+2017,105001025763,inst educ debora arango perez,oficial,70,Altavista,rural,9,matematicas,284.0,60.0,36,48,14,2,84,16,False
+2017,105001025771,inst educ joaquin vallejo arbelaez,oficial,8,Villa Hermosa,urbana,5,lenguaje,285.0,57.0,25,48,22,5,73,27,False
+2017,105001025771,inst educ joaquin vallejo arbelaez,oficial,8,Villa Hermosa,urbana,5,matematicas,257.0,53.0,68,26,5,2,94,7,False
+2017,105001025771,inst educ joaquin vallejo arbelaez,oficial,8,Villa Hermosa,urbana,9,lenguaje,303.0,50.0,8,52,40,1,60,41,False
+2017,105001025771,inst educ joaquin vallejo arbelaez,oficial,8,Villa Hermosa,urbana,9,matematicas,279.0,59.0,31,58,9,2,89,11,False
+2017,105001025780,inst educ pbro antonio jose bernal londoño sj,oficial,5,Castilla,urbana,5,lenguaje,287.0,57.0,21,53,22,5,74,27,False
+2017,105001025780,inst educ pbro antonio jose bernal londoño sj,oficial,5,Castilla,urbana,5,matematicas,268.0,43.0,63,28,9,1,91,10,False
+2017,105001025780,inst educ pbro antonio jose bernal londoño sj,oficial,5,Castilla,urbana,9,lenguaje,305.0,51.0,10,47,41,2,57,43,False
+2017,105001025780,inst educ pbro antonio jose bernal londoño sj,oficial,5,Castilla,urbana,9,matematicas,294.0,56.0,27,56,16,2,83,18,False
+2017,105001025798,inst educ angela restrepo moreno,oficial,80,San Antonio de Prado,rural,5,lenguaje,304.0,60.0,16,46,29,9,62,38,False
+2017,105001025798,inst educ angela restrepo moreno,oficial,80,San Antonio de Prado,rural,5,matematicas,284.0,59.0,51,29,16,5,80,21,False
+2017,105001025798,inst educ angela restrepo moreno,oficial,80,San Antonio de Prado,rural,9,lenguaje,331.0,65.0,6,37,46,11,43,57,False
+2017,105001025798,inst educ angela restrepo moreno,oficial,80,San Antonio de Prado,rural,9,matematicas,284.0,56.0,35,50,12,4,85,16,False
+2017,105001025844,inst educ antonio derka - santo domingo,oficial,1,Popular,urbana,5,lenguaje,283.0,49.0,22,54,21,3,76,24,False
+2017,105001025844,inst educ antonio derka - santo domingo,oficial,1,Popular,urbana,5,matematicas,271.0,53.0,60,29,10,1,89,11,False
+2017,105001025844,inst educ antonio derka - santo domingo,oficial,1,Popular,urbana,9,lenguaje,291.0,52.0,15,53,31,1,68,32,False
+2017,105001025844,inst educ antonio derka - santo domingo,oficial,1,Popular,urbana,9,matematicas,277.0,51.0,33,59,7,1,92,8,False
+2017,105001025984,i.e. colegio loyola para la ciencia y la innovación,oficial,5,Castilla,urbana,9,lenguaje,386.0,56.0,2,10,58,31,12,89,False
+2017,105001025984,i.e. colegio loyola para la ciencia y la innovación,oficial,5,Castilla,urbana,9,matematicas,385.0,75.0,3,26,45,26,29,71,False
+2017,105001025992,i.e. la huerta,oficial,60,San Cristóbal,rural,5,lenguaje,285.0,59.0,21,56,17,6,77,23,False
+2017,105001025992,i.e. la huerta,oficial,60,San Cristóbal,rural,5,matematicas,271.0,55.0,58,26,13,3,84,16,False
+2017,105001025992,i.e. la huerta,oficial,60,San Cristóbal,rural,9,lenguaje,331.0,58.0,5,29,59,7,34,66,False
+2017,105001025992,i.e. la huerta,oficial,60,San Cristóbal,rural,9,matematicas,295.0,67.0,29,49,16,7,78,23,False
+2017,105001026000,inst educ ciudadela nuevo occidente,oficial,60,San Cristóbal,rural,5,lenguaje,276.0,55.0,28,50,18,4,78,22,False
+2017,105001026000,inst educ ciudadela nuevo occidente,oficial,60,San Cristóbal,rural,5,matematicas,245.0,46.0,80,15,5,0,95,5,False
+2017,105001026000,inst educ ciudadela nuevo occidente,oficial,60,San Cristóbal,rural,9,lenguaje,310.0,60.0,12,44,39,6,56,45,False
+2017,105001026000,inst educ ciudadela nuevo occidente,oficial,60,San Cristóbal,rural,9,matematicas,288.0,55.0,23,62,13,2,85,15,False
+2017,105001026131,i.e. el pinal,oficial,8,Villa Hermosa,urbana,5,lenguaje,296.0,56.0,13,55,26,6,68,32,False
+2017,105001026131,i.e. el pinal,oficial,8,Villa Hermosa,urbana,5,matematicas,267.0,66.0,66,20,7,7,86,14,False
+2017,105001026131,i.e. el pinal,oficial,8,Villa Hermosa,urbana,9,lenguaje,309.0,59.0,15,34,48,3,49,51,False
+2017,105001026131,i.e. el pinal,oficial,8,Villa Hermosa,urbana,9,matematicas,263.0,40.0,40,55,5,0,95,5,False
+2017,105001026352,inst educ el corazón,oficial,13,San Javier,urbana,5,lenguaje,269.0,50.0,30,55,12,3,85,15,False
+2017,105001026352,inst educ el corazón,oficial,13,San Javier,urbana,5,matematicas,251.0,51.0,73,21,3,3,94,6,False
+2017,105001026352,inst educ el corazón,oficial,13,San Javier,urbana,9,lenguaje,274.0,51.0,22,58,20,0,80,20,False
+2017,105001026352,inst educ el corazón,oficial,13,San Javier,urbana,9,matematicas,260.0,49.0,42,51,7,0,93,7,False
+2017,105001026361,inst educ jesus maria valle,oficial,6,Doce de Octubre,urbana,5,lenguaje,295.0,55.0,20,49,24,7,69,31,False
+2017,105001026361,inst educ jesus maria valle,oficial,6,Doce de Octubre,urbana,5,matematicas,285.0,56.0,49,32,14,5,81,19,False
+2017,105001026361,inst educ jesus maria valle,oficial,6,Doce de Octubre,urbana,9,lenguaje,309.0,59.0,9,46,40,5,55,45,False
+2017,105001026361,inst educ jesus maria valle,oficial,6,Doce de Octubre,urbana,9,matematicas,281.0,58.0,31,52,16,1,83,17,False
+2017,105001026514,inst educ san benito,oficial,10,La Candelaria,urbana,5,lenguaje,288.0,67.0,18,53,24,6,71,30,False
+2017,105001026514,inst educ san benito,oficial,10,La Candelaria,urbana,5,matematicas,275.0,64.0,50,32,15,3,82,18,False
+2017,105001026514,inst educ san benito,oficial,10,La Candelaria,urbana,9,lenguaje,344.0,52.0,0,18,64,18,18,82,False
+2017,105001026514,inst educ san benito,oficial,10,La Candelaria,urbana,9,matematicas,355.0,72.0,9,36,36,18,45,54,False
+2017,105001026573,ie lusitania- paz de colombia,oficial,60,San Cristóbal,rural,5,lenguaje,280.0,55.0,24,52,20,4,76,24,False
+2017,105001026573,ie lusitania- paz de colombia,oficial,60,San Cristóbal,rural,5,matematicas,269.0,54.0,62,29,7,3,91,10,False
+2017,105001026573,ie lusitania- paz de colombia,oficial,60,San Cristóbal,rural,9,lenguaje,306.0,59.0,11,43,42,4,54,46,False
+2017,105001026573,ie lusitania- paz de colombia,oficial,60,San Cristóbal,rural,9,matematicas,291.0,56.0,27,56,17,1,83,18,False
+2017,105001026581,inst educ la sierra,oficial,8,Villa Hermosa,urbana,5,lenguaje,268.0,48.0,31,53,15,2,84,17,False
+2017,105001026581,inst educ la sierra,oficial,8,Villa Hermosa,urbana,5,matematicas,239.0,45.0,85,12,1,3,97,4,False
+2017,105001026581,inst educ la sierra,oficial,8,Villa Hermosa,urbana,9,lenguaje,276.0,56.0,29,46,24,2,75,26,False
+2017,105001026581,inst educ la sierra,oficial,8,Villa Hermosa,urbana,9,matematicas,254.0,45.0,60,35,5,0,95,5,False
+2017,105001026603,inst educ altavista,oficial,70,Altavista,rural,5,lenguaje,278.0,45.0,26,49,26,0,75,26,False
+2017,105001026603,inst educ altavista,oficial,70,Altavista,rural,5,matematicas,257.0,41.0,64,31,5,0,95,5,False
+2017,105001026603,inst educ altavista,oficial,70,Altavista,rural,9,lenguaje,288.0,45.0,9,73,18,0,82,18,False
+2017,105001026603,inst educ altavista,oficial,70,Altavista,rural,9,matematicas,263.0,49.0,50,46,5,0,96,5,False
+2017,105001026654,inst educ el playon,oficial,2,Santa Cruz,urbana,5,lenguaje,289.0,54.0,26,42,26,5,68,31,False
+2017,105001026654,inst educ el playon,oficial,2,Santa Cruz,urbana,5,matematicas,260.0,56.0,71,16,11,3,87,14,False
+2017,105001026654,inst educ el playon,oficial,2,Santa Cruz,urbana,9,lenguaje,303.0,64.0,14,43,38,5,57,43,False
+2017,105001026654,inst educ el playon,oficial,2,Santa Cruz,urbana,9,matematicas,266.0,55.0,48,41,12,0,89,12,False
+2017,105001026662,inst educ la pastora,oficial,9,Buenos Aires,urbana,5,lenguaje,276.0,50.0,24,55,18,3,79,21,False
+2017,105001026662,inst educ la pastora,oficial,9,Buenos Aires,urbana,5,matematicas,246.0,43.0,76,22,2,0,98,2,False
+2017,105001026662,inst educ la pastora,oficial,9,Buenos Aires,urbana,9,lenguaje,287.0,41.0,8,70,23,0,78,23,False
+2017,105001026662,inst educ la pastora,oficial,9,Buenos Aires,urbana,9,matematicas,269.0,54.0,38,53,10,0,91,10,False
+2017,105001026671,inst educ san nicolas,oficial,1,Popular,urbana,5,lenguaje,312.0,52.0,9,55,25,11,64,36,False
+2017,105001026671,inst educ san nicolas,oficial,1,Popular,urbana,5,matematicas,278.0,50.0,46,39,14,0,85,14,False
+2017,105001026671,inst educ san nicolas,oficial,1,Popular,urbana,9,lenguaje,323.0,57.0,3,44,47,6,47,53,False
+2017,105001026671,inst educ san nicolas,oficial,1,Popular,urbana,9,matematicas,310.0,62.0,14,56,28,3,70,31,False
+2017,105001026689,inst educ blanquizal,oficial,13,San Javier,urbana,5,lenguaje,271.0,49.0,26,62,9,3,88,12,False
+2017,105001026689,inst educ blanquizal,oficial,13,San Javier,urbana,5,matematicas,227.0,46.0,92,8,0,0,100,0,False
+2017,105001026689,inst educ blanquizal,oficial,13,San Javier,urbana,9,lenguaje,295.0,64.0,17,37,43,3,54,46,False
+2017,105001026689,inst educ blanquizal,oficial,13,San Javier,urbana,9,matematicas,272.0,60.0,37,49,14,0,86,14,False
+2017,105001026697,inst educ fundadores,oficial,13,San Javier,urbana,5,lenguaje,278.0,55.0,24,54,18,4,78,22,False
+2017,105001026697,inst educ fundadores,oficial,13,San Javier,urbana,5,matematicas,249.0,47.0,74,23,2,0,97,2,False
+2017,105001026697,inst educ fundadores,oficial,13,San Javier,urbana,9,lenguaje,287.0,55.0,17,54,27,2,71,29,False
+2017,105001026697,inst educ fundadores,oficial,13,San Javier,urbana,9,matematicas,253.0,42.0,59,37,4,0,96,4,False
+2017,105001026701,inst educ vida y paz,oficial,6,Doce de Octubre,urbana,5,lenguaje,290.0,52.0,19,55,23,3,74,26,False
+2017,105001026701,inst educ vida y paz,oficial,6,Doce de Octubre,urbana,5,matematicas,264.0,45.0,61,32,5,2,93,7,False
+2017,105001026701,inst educ vida y paz,oficial,6,Doce de Octubre,urbana,9,lenguaje,273.0,62.0,29,50,21,0,79,21,False
+2017,105001026701,inst educ vida y paz,oficial,6,Doce de Octubre,urbana,9,matematicas,262.0,55.0,50,40,10,0,90,10,False
+2017,105001026719,lic rodrigo arenas betancur en administracion (ac),oficial,7,Robledo,urbana,5,lenguaje,275.0,48.0,25,53,22,0,78,22,False
+2017,105001026719,lic rodrigo arenas betancur en administracion (ac),oficial,7,Robledo,urbana,5,matematicas,258.0,49.0,71,18,11,0,89,11,False
+2017,105001026719,lic rodrigo arenas betancur en administracion (ac),oficial,7,Robledo,urbana,9,lenguaje,298.0,50.0,6,61,33,0,67,33,False
+2017,105001026719,lic rodrigo arenas betancur en administracion (ac),oficial,7,Robledo,urbana,9,matematicas,274.0,48.0,37,52,10,0,89,10,False
+2017,205001001389,c.e. media luna,oficial,90,Santa Elena,rural,5,lenguaje,316.0,61.0,9,44,41,6,53,47,False
+2017,205001001389,c.e. media luna,oficial,90,Santa Elena,rural,5,matematicas,303.0,70.0,41,24,21,15,65,36,False
+2017,205001001672,inst educ monseñor victor wiedemann,oficial,80,San Antonio de Prado,rural,5,lenguaje,321.0,57.0,7,39,43,11,46,54,False
+2017,205001001672,inst educ monseñor victor wiedemann,oficial,80,San Antonio de Prado,rural,5,matematicas,297.0,53.0,36,37,27,1,73,28,False
+2017,205001001672,inst educ monseñor victor wiedemann,oficial,80,San Antonio de Prado,rural,9,lenguaje,319.0,55.0,9,34,54,3,43,57,False
+2017,205001001672,inst educ monseñor victor wiedemann,oficial,80,San Antonio de Prado,rural,9,matematicas,299.0,59.0,19,61,17,3,80,20,False
+2017,205001001966,cent educ la aldea,oficial,50,Palmitas,rural,5,lenguaje,331.0,50.0,0,46,46,7,46,53,False
+2017,205001001966,cent educ la aldea,oficial,50,Palmitas,rural,5,matematicas,317.0,70.0,29,25,32,14,54,46,False
+2017,205001002199,inst educ carlos alberto calderon,oficial,60,San Cristóbal,rural,5,lenguaje,271.0,57.0,33,46,15,5,79,20,False
+2017,205001002199,inst educ carlos alberto calderon,oficial,60,San Cristóbal,rural,5,matematicas,250.0,52.0,74,15,8,3,89,11,False
+2017,205001002199,inst educ carlos alberto calderon,oficial,60,San Cristóbal,rural,9,lenguaje,287.0,61.0,19,54,23,4,73,27,False
+2017,205001002199,inst educ carlos alberto calderon,oficial,60,San Cristóbal,rural,9,matematicas,274.0,61.0,36,51,11,1,87,12,False
+2017,205001002768,cent educ el salado,oficial,80,San Antonio de Prado,rural,5,lenguaje,289.0,53.0,12,69,12,8,81,20,False
+2017,205001002768,cent educ el salado,oficial,80,San Antonio de Prado,rural,5,matematicas,263.0,54.0,69,19,8,4,88,12,False
+2017,205001006119,cent educ juan andres patino,oficial,90,Santa Elena,rural,5,lenguaje,307.0,59.0,14,44,36,6,58,42,False
+2017,205001006119,cent educ juan andres patino,oficial,90,Santa Elena,rural,5,matematicas,309.0,66.0,36,28,25,11,64,36,False
+2017,205001006224,cent educ permanente mazo,oficial,90,Santa Elena,rural,5,lenguaje,295.0,51.0,10,57,29,5,67,34,False
+2017,205001006224,cent educ permanente mazo,oficial,90,Santa Elena,rural,5,matematicas,276.0,53.0,52,29,19,0,81,19,False
+2017,205001006232,inst educ san cristobal,oficial,60,San Cristóbal,rural,5,lenguaje,297.0,51.0,12,57,25,6,69,31,False
+2017,205001006232,inst educ san cristobal,oficial,60,San Cristóbal,rural,5,matematicas,257.0,52.0,73,20,4,4,93,8,False
+2017,205001006232,inst educ san cristobal,oficial,60,San Cristóbal,rural,9,lenguaje,317.0,62.0,8,40,44,7,48,51,False
+2017,205001006232,inst educ san cristobal,oficial,60,San Cristóbal,rural,9,matematicas,299.0,57.0,23,58,16,2,81,18,False
+2017,205001006526,inst educ marina orth,oficial,70,Altavista,rural,5,lenguaje,309.0,57.0,13,46,33,8,59,41,False
+2017,205001006526,inst educ marina orth,oficial,70,Altavista,rural,5,matematicas,287.0,59.0,51,28,13,8,79,21,False
+2017,205001006526,inst educ marina orth,oficial,70,Altavista,rural,9,lenguaje,275.0,50.0,25,58,17,0,83,17,False
+2017,205001006526,inst educ marina orth,oficial,70,Altavista,rural,9,matematicas,245.0,38.0,50,50,0,0,100,0,False
+2017,205001007735,inst educ hector rogelio montoya,oficial,50,Palmitas,rural,5,lenguaje,296.0,47.0,7,59,31,3,66,34,False
+2017,205001007735,inst educ hector rogelio montoya,oficial,50,Palmitas,rural,5,matematicas,265.0,55.0,59,31,7,3,90,10,False
+2017,205001007735,inst educ hector rogelio montoya,oficial,50,Palmitas,rural,9,lenguaje,313.0,54.0,7,48,42,3,55,45,False
+2017,205001007735,inst educ hector rogelio montoya,oficial,50,Palmitas,rural,9,matematicas,306.0,49.0,12,62,25,2,74,27,False
+2017,205001009797,inst educ manuel j. betancur,oficial,80,San Antonio de Prado,rural,5,lenguaje,323.0,60.0,10,38,36,17,48,53,False
+2017,205001009797,inst educ manuel j. betancur,oficial,80,San Antonio de Prado,rural,5,matematicas,302.0,63.0,42,35,14,10,77,24,False
+2017,205001009797,inst educ manuel j. betancur,oficial,80,San Antonio de Prado,rural,9,lenguaje,332.0,59.0,5,35,51,10,40,61,False
+2017,205001009797,inst educ manuel j. betancur,oficial,80,San Antonio de Prado,rural,9,matematicas,312.0,63.0,16,56,22,5,72,27,False
+2017,205001009916,cent educ el manzanillo,oficial,70,Altavista,rural,5,lenguaje,292.0,50.0,24,39,36,0,63,36,False
+2017,205001009916,cent educ el manzanillo,oficial,70,Altavista,rural,5,matematicas,279.0,48.0,49,39,9,3,88,12,False
+2017,205001010264,i.e. presbitero juan j. escobar,oficial,60,San Cristóbal,rural,5,lenguaje,303.0,58.0,14,50,26,10,64,36,False
+2017,205001010264,i.e. presbitero juan j. escobar,oficial,60,San Cristóbal,rural,5,matematicas,289.0,65.0,47,33,11,9,80,20,False
+2017,205001010264,i.e. presbitero juan j. escobar,oficial,60,San Cristóbal,rural,9,lenguaje,297.0,53.0,11,55,34,0,66,34,False
+2017,205001010264,i.e. presbitero juan j. escobar,oficial,60,San Cristóbal,rural,9,matematicas,277.0,55.0,31,59,8,1,90,9,False
+2017,205001010281,inst educ alfonso upegui orozco,oficial,60,San Cristóbal,rural,5,lenguaje,317.0,60.0,9,46,29,16,55,45,False
+2017,205001010281,inst educ alfonso upegui orozco,oficial,60,San Cristóbal,rural,5,matematicas,271.0,54.0,59,30,6,4,89,10,False
+2017,205001010281,inst educ alfonso upegui orozco,oficial,60,San Cristóbal,rural,9,lenguaje,333.0,57.0,6,31,53,10,37,63,False
+2017,205001010281,inst educ alfonso upegui orozco,oficial,60,San Cristóbal,rural,9,matematicas,274.0,54.0,47,41,10,1,88,11,False
+2017,205001011031,inst educ santa elena,oficial,90,Santa Elena,rural,5,lenguaje,342.0,66.0,0,44,35,22,44,57,False
+2017,205001011031,inst educ santa elena,oficial,90,Santa Elena,rural,5,matematicas,310.0,57.0,30,39,17,13,69,30,False
+2017,205001011031,inst educ santa elena,oficial,90,Santa Elena,rural,9,lenguaje,349.0,57.0,1,28,53,17,29,70,False
+2017,205001011031,inst educ santa elena,oficial,90,Santa Elena,rural,9,matematicas,363.0,64.0,1,41,41,16,42,57,False
+2017,205001012534,inst educ san antonio de prado,oficial,80,San Antonio de Prado,rural,5,lenguaje,302.0,62.0,15,46,30,8,61,38,False
+2017,205001012534,inst educ san antonio de prado,oficial,80,San Antonio de Prado,rural,5,matematicas,271.0,53.0,62,26,9,3,88,12,False
+2017,205001012534,inst educ san antonio de prado,oficial,80,San Antonio de Prado,rural,9,lenguaje,342.0,55.0,3,27,58,12,30,70,False
+2017,205001012534,inst educ san antonio de prado,oficial,80,San Antonio de Prado,rural,9,matematicas,325.0,65.0,11,50,32,7,61,39,False
+2017,205001014308,cent educ las playas,oficial,60,San Cristóbal,rural,5,lenguaje,334.0,68.0,3,35,38,24,38,62,False
+2017,205001014308,cent educ las playas,oficial,60,San Cristóbal,rural,5,matematicas,300.0,59.0,28,41,24,7,69,31,False
+2017,205001018745,inst educ el limonar,oficial,80,San Antonio de Prado,rural,5,lenguaje,312.0,51.0,8,51,31,10,59,41,False
+2017,205001018745,inst educ el limonar,oficial,80,San Antonio de Prado,rural,5,matematicas,311.0,58.0,30,39,23,8,69,31,False
+2017,205001018745,inst educ el limonar,oficial,80,San Antonio de Prado,rural,9,lenguaje,307.0,52.0,7,52,38,2,59,40,False
+2017,205001018745,inst educ el limonar,oficial,80,San Antonio de Prado,rural,9,matematicas,279.0,50.0,33,52,14,0,85,14,False
+2017,205001019318,inst educ san jose obrero,oficial,80,San Antonio de Prado,rural,5,lenguaje,311.0,57.0,9,47,34,11,56,45,False
+2017,205001019318,inst educ san jose obrero,oficial,80,San Antonio de Prado,rural,5,matematicas,291.0,64.0,46,31,12,11,77,23,False
+2017,205001019318,inst educ san jose obrero,oficial,80,San Antonio de Prado,rural,9,lenguaje,327.0,65.0,8,36,47,9,44,56,False
+2017,205001019318,inst educ san jose obrero,oficial,80,San Antonio de Prado,rural,9,matematicas,282.0,60.0,32,55,12,1,87,13,False
+2017,205001019989,cent educ travesias el morro,oficial,60,San Cristóbal,rural,5,lenguaje,298.0,58.0,11,59,20,9,70,29,False
+2017,205001019989,cent educ travesias el morro,oficial,60,San Cristóbal,rural,5,matematicas,279.0,65.0,57,26,10,7,83,17,False
+2017,205001021452,cent educ pedregal alto,oficial,60,San Cristóbal,rural,5,lenguaje,264.0,54.0,33,60,4,4,93,8,False
+2017,205001021452,cent educ pedregal alto,oficial,60,San Cristóbal,rural,5,matematicas,255.0,53.0,73,21,2,4,94,6,False
+2017,205001026624,inst educ compartir,oficial,80,San Antonio de Prado,rural,5,lenguaje,303.0,60.0,17,47,24,12,64,36,False
+2017,205001026624,inst educ compartir,oficial,80,San Antonio de Prado,rural,5,matematicas,269.0,51.0,59,29,11,1,88,12,False
+2017,205001026624,inst educ compartir,oficial,80,San Antonio de Prado,rural,9,lenguaje,339.0,49.0,0,33,62,5,33,67,False
+2017,205001026624,inst educ compartir,oficial,80,San Antonio de Prado,rural,9,matematicas,316.0,70.0,17,53,21,9,70,30,False
+2017,205001026632,inst educ corvide,oficial,80,San Antonio de Prado,rural,5,lenguaje,307.0,57.0,14,43,36,7,57,43,False
+2017,205001026632,inst educ corvide,oficial,80,San Antonio de Prado,rural,5,matematicas,268.0,56.0,56,35,7,2,91,9,False
+2017,205001026632,inst educ corvide,oficial,80,San Antonio de Prado,rural,9,lenguaje,303.0,58.0,12,42,45,2,54,47,False
+2017,205001026632,inst educ corvide,oficial,80,San Antonio de Prado,rural,9,matematicas,270.0,52.0,42,50,8,0,92,8,False
+2017,205001026641,inst educ pradito,oficial,80,San Antonio de Prado,rural,5,lenguaje,310.0,68.0,18,36,27,18,54,45,False
+2017,205001026641,inst educ pradito,oficial,80,San Antonio de Prado,rural,5,matematicas,284.0,57.0,52,27,15,6,79,21,False
+2017,205001026641,inst educ pradito,oficial,80,San Antonio de Prado,rural,9,lenguaje,294.0,49.0,8,55,37,0,63,37,False
+2017,205001026641,inst educ pradito,oficial,80,San Antonio de Prado,rural,9,matematicas,294.0,54.0,21,66,13,0,87,13,False
+2017,305001000000,cent educ sagrado nino,privado,9,Buenos Aires,urbana,5,lenguaje,344.0,61.0,8,24,48,20,32,68,False
+2017,305001000000,cent educ sagrado nino,privado,9,Buenos Aires,urbana,5,matematicas,329.0,73.0,20,44,16,20,64,36,False
+2017,305001000077,el nuevo col the new school,privado,14,El Poblado,urbana,5,lenguaje,362.0,64.0,3,23,36,39,26,75,False
+2017,305001000077,el nuevo col the new school,privado,14,El Poblado,urbana,5,matematicas,322.0,69.0,19,42,19,19,61,38,False
+2017,305001000077,el nuevo col the new school,privado,14,El Poblado,urbana,9,lenguaje,336.0,65.0,8,28,53,11,36,64,False
+2017,305001000077,el nuevo col the new school,privado,14,El Poblado,urbana,9,matematicas,324.0,75.0,22,42,33,3,64,36,False
+2017,305001000093,i.e. prados verdes,privado,10,La Candelaria,urbana,5,lenguaje,379.0,58.0,0,15,39,46,15,85,False
+2017,305001000093,i.e. prados verdes,privado,10,La Candelaria,urbana,5,matematicas,305.0,47.0,23,39,39,0,62,39,False
+2017,305001000093,i.e. prados verdes,privado,10,La Candelaria,urbana,9,lenguaje,344.0,43.0,0,11,89,0,11,89,False
+2017,305001000093,i.e. prados verdes,privado,10,La Candelaria,urbana,9,matematicas,355.0,61.0,0,44,44,11,44,55,False
+2017,305001000450,col de maria,privado,4,Aranjuez,urbana,5,lenguaje,330.0,65.0,6,42,31,22,48,53,False
+2017,305001000450,col de maria,privado,4,Aranjuez,urbana,5,matematicas,310.0,80.0,44,22,11,22,66,33,False
+2017,305001000450,col de maria,privado,4,Aranjuez,urbana,9,lenguaje,348.0,50.0,0,27,65,8,27,73,False
+2017,305001000450,col de maria,privado,4,Aranjuez,urbana,9,matematicas,321.0,58.0,12,54,27,8,66,35,False
+2017,305001003491,col calasanz femenino,privado,11,Laureles-Estadio,urbana,5,lenguaje,369.0,56.0,0,20,40,40,20,80,False
+2017,305001003491,col calasanz femenino,privado,11,Laureles-Estadio,urbana,5,matematicas,340.0,64.0,18,20,40,23,38,63,False
+2017,305001003491,col calasanz femenino,privado,11,Laureles-Estadio,urbana,9,lenguaje,376.0,58.0,0,17,59,24,17,83,False
+2017,305001003491,col calasanz femenino,privado,11,Laureles-Estadio,urbana,9,matematicas,373.0,73.0,5,29,45,21,34,66,False
+2017,305001003505,col santa clara de asis,privado,12,La América,urbana,5,lenguaje,374.0,54.0,0,22,39,39,22,78,False
+2017,305001003505,col santa clara de asis,privado,12,La América,urbana,5,matematicas,341.0,72.0,17,33,28,22,50,50,False
+2017,305001003505,col santa clara de asis,privado,12,La América,urbana,9,lenguaje,342.0,56.0,0,29,58,13,29,71,False
+2017,305001003505,col santa clara de asis,privado,12,La América,urbana,9,matematicas,320.0,71.0,17,46,29,8,63,37,False
+2017,305001003513,inst colombo venezolano,privado,12,La América,urbana,5,lenguaje,352.0,56.0,5,18,52,25,23,77,False
+2017,305001003513,inst colombo venezolano,privado,12,La América,urbana,5,matematicas,353.0,65.0,9,32,25,34,41,59,False
+2017,305001003513,inst colombo venezolano,privado,12,La América,urbana,9,lenguaje,348.0,63.0,5,29,52,14,34,66,False
+2017,305001003513,inst colombo venezolano,privado,12,La América,urbana,9,matematicas,365.0,67.0,5,41,38,17,46,55,False
+2017,305001003599,colegio san jose de la salle,privado,14,El Poblado,urbana,5,lenguaje,368.0,65.0,5,17,35,43,22,78,False
+2017,305001003599,colegio san jose de la salle,privado,14,El Poblado,urbana,5,matematicas,354.0,72.0,14,26,23,37,40,60,False
+2017,305001003599,colegio san jose de la salle,privado,14,El Poblado,urbana,9,lenguaje,369.0,59.0,2,16,58,24,18,82,False
+2017,305001003599,colegio san jose de la salle,privado,14,El Poblado,urbana,9,matematicas,380.0,76.0,3,33,41,23,36,64,False
+2017,305001003629,inst pedag claret,privado,4,Aranjuez,urbana,5,lenguaje,367.0,71.0,3,21,36,39,24,75,False
+2017,305001003629,inst pedag claret,privado,4,Aranjuez,urbana,5,matematicas,338.0,74.0,24,27,9,39,51,48,False
+2017,305001003629,inst pedag claret,privado,4,Aranjuez,urbana,9,lenguaje,350.0,73.0,4,29,50,17,33,67,False
+2017,305001003629,inst pedag claret,privado,4,Aranjuez,urbana,9,matematicas,324.0,58.0,13,50,33,4,63,37,False
+2017,305001003696,lic san rafael,privado,16,Belén,urbana,5,lenguaje,338.0,74.0,10,27,30,33,37,63,False
+2017,305001003696,lic san rafael,privado,16,Belén,urbana,5,matematicas,315.0,67.0,33,27,23,17,60,40,False
+2017,305001003696,lic san rafael,privado,16,Belén,urbana,9,lenguaje,355.0,59.0,5,14,67,14,19,81,False
+2017,305001003696,lic san rafael,privado,16,Belén,urbana,9,matematicas,321.0,67.0,16,51,28,5,67,33,False
+2017,305001003734,inst san carlos,privado,16,Belén,urbana,5,lenguaje,362.0,59.0,4,20,39,37,24,76,False
+2017,305001003734,inst san carlos,privado,16,Belén,urbana,5,matematicas,337.0,78.0,24,22,24,30,46,54,False
+2017,305001003734,inst san carlos,privado,16,Belén,urbana,9,lenguaje,353.0,56.0,0,27,57,16,27,73,False
+2017,305001003734,inst san carlos,privado,16,Belén,urbana,9,matematicas,366.0,67.0,3,40,39,19,43,58,False
+2017,305001003769,col marymount,privado,14,El Poblado,urbana,5,lenguaje,444.0,53.0,0,3,9,89,3,98,True
+2017,305001003769,col marymount,privado,14,El Poblado,urbana,5,matematicas,438.0,63.0,0,3,14,83,3,97,True
+2017,305001003769,col marymount,privado,14,El Poblado,urbana,9,lenguaje,431.0,44.0,0,0,29,71,0,100,True
+2017,305001003769,col marymount,privado,14,El Poblado,urbana,9,matematicas,438.0,62.0,0,6,35,60,6,95,True
+2017,305001003785,col milit jose maria cordoba,privado,10,La Candelaria,urbana,5,lenguaje,329.0,61.0,10,38,31,21,48,52,False
+2017,305001003785,col milit jose maria cordoba,privado,10,La Candelaria,urbana,5,matematicas,299.0,57.0,38,41,14,7,79,21,False
+2017,305001003785,col milit jose maria cordoba,privado,10,La Candelaria,urbana,9,lenguaje,306.0,63.0,14,36,47,3,50,50,False
+2017,305001003785,col milit jose maria cordoba,privado,10,La Candelaria,urbana,9,matematicas,284.0,72.0,44,36,14,6,80,20,False
+2017,305001003793,inst salesiano pedro justo berrio,privado,16,Belén,urbana,5,lenguaje,344.0,64.0,6,24,45,24,30,69,False
+2017,305001003793,inst salesiano pedro justo berrio,privado,16,Belén,urbana,5,matematicas,295.0,59.0,39,43,9,10,82,19,False
+2017,305001003793,inst salesiano pedro justo berrio,privado,16,Belén,urbana,9,lenguaje,346.0,63.0,3,29,54,15,32,69,False
+2017,305001003793,inst salesiano pedro justo berrio,privado,16,Belén,urbana,9,matematicas,336.0,80.0,17,39,29,16,56,45,False
+2017,305001003904,inst antioquia,privado,10,La Candelaria,urbana,5,lenguaje,332.0,69.0,20,20,40,20,40,60,False
+2017,305001003904,inst antioquia,privado,10,La Candelaria,urbana,5,matematicas,285.0,88.0,60,10,10,20,70,30,False
+2017,305001003947,cent educal conquistadores,privado,70,Altavista,rural,5,lenguaje,324.0,93.0,14,50,14,21,64,35,False
+2017,305001003947,cent educal conquistadores,privado,70,Altavista,rural,5,matematicas,301.0,64.0,50,21,21,7,71,28,False
+2017,305001003947,cent educal conquistadores,privado,70,Altavista,rural,9,lenguaje,330.0,63.0,6,29,59,6,35,65,False
+2017,305001003947,cent educal conquistadores,privado,70,Altavista,rural,9,matematicas,317.0,102.0,24,47,24,6,71,30,False
+2017,305001003955,comunidad colegio jesus maria,privado,11,Laureles-Estadio,urbana,5,lenguaje,433.0,58.0,0,4,16,80,4,96,True
+2017,305001003955,comunidad colegio jesus maria,privado,11,Laureles-Estadio,urbana,5,matematicas,421.0,66.0,1,3,30,66,4,96,True
+2017,305001003955,comunidad colegio jesus maria,privado,11,Laureles-Estadio,urbana,9,lenguaje,423.0,45.0,0,2,45,54,2,99,True
+2017,305001003955,comunidad colegio jesus maria,privado,11,Laureles-Estadio,urbana,9,matematicas,465.0,75.0,0,6,22,72,6,94,True
+2017,305001003963,lic salazar y herrera,privado,12,La América,urbana,5,lenguaje,370.0,67.0,3,22,31,44,25,75,False
+2017,305001003963,lic salazar y herrera,privado,12,La América,urbana,5,matematicas,338.0,74.0,21,28,23,27,49,50,False
+2017,305001003963,lic salazar y herrera,privado,12,La América,urbana,9,lenguaje,356.0,55.0,2,20,64,15,22,79,False
+2017,305001003963,lic salazar y herrera,privado,12,La América,urbana,9,matematicas,319.0,67.0,14,52,28,6,66,34,False
+2017,305001004161,col de la presentacion - medellin,privado,12,La América,urbana,5,lenguaje,339.0,57.0,3,36,39,23,39,62,False
+2017,305001004161,col de la presentacion - medellin,privado,12,La América,urbana,5,matematicas,338.0,67.0,14,37,30,19,51,49,False
+2017,305001004161,col de la presentacion - medellin,privado,12,La América,urbana,9,lenguaje,368.0,65.0,3,18,52,27,21,79,False
+2017,305001004161,col de la presentacion - medellin,privado,12,La América,urbana,9,matematicas,348.0,68.0,6,44,39,11,50,50,False
+2017,305001004200,col calasanz,privado,12,La América,urbana,5,lenguaje,390.0,68.0,1,16,25,58,17,83,False
+2017,305001004200,col calasanz,privado,12,La América,urbana,5,matematicas,385.0,81.0,10,22,17,51,32,68,True
+2017,305001004200,col calasanz,privado,12,La América,urbana,9,lenguaje,398.0,48.0,0,3,62,36,3,98,False
+2017,305001004200,col calasanz,privado,12,La América,urbana,9,matematicas,436.0,69.0,0,8,38,54,8,92,True
+2017,305001004218,col nuestra senora de lourdes,contratacion,4,Aranjuez,urbana,5,lenguaje,336.0,60.0,4,41,31,24,45,55,False
+2017,305001004218,col nuestra senora de lourdes,contratacion,4,Aranjuez,urbana,5,matematicas,301.0,59.0,37,34,23,7,71,30,False
+2017,305001004218,col nuestra senora de lourdes,contratacion,4,Aranjuez,urbana,9,lenguaje,351.0,63.0,2,30,53,16,32,69,False
+2017,305001004218,col nuestra senora de lourdes,contratacion,4,Aranjuez,urbana,9,matematicas,346.0,68.0,5,48,34,13,53,47,False
+2017,305001004293,colegio de la universidad pontificia bolivariana,privado,11,Laureles-Estadio,urbana,5,lenguaje,348.0,71.0,6,29,31,34,35,65,False
+2017,305001004293,colegio de la universidad pontificia bolivariana,privado,11,Laureles-Estadio,urbana,5,matematicas,328.0,73.0,28,28,22,23,56,45,False
+2017,305001004293,colegio de la universidad pontificia bolivariana,privado,11,Laureles-Estadio,urbana,9,lenguaje,372.0,55.0,1,15,61,24,16,85,False
+2017,305001004293,colegio de la universidad pontificia bolivariana,privado,11,Laureles-Estadio,urbana,9,matematicas,336.0,67.0,9,51,30,10,60,40,False
+2017,305001004315,col santa maria del rosario,privado,14,El Poblado,urbana,5,lenguaje,370.0,71.0,9,17,26,48,26,74,False
+2017,305001004315,col santa maria del rosario,privado,14,El Poblado,urbana,5,matematicas,354.0,44.0,4,30,35,30,34,65,False
+2017,305001004315,col santa maria del rosario,privado,14,El Poblado,urbana,9,lenguaje,377.0,54.0,0,12,59,29,12,88,False
+2017,305001004315,col santa maria del rosario,privado,14,El Poblado,urbana,9,matematicas,368.0,77.0,6,41,29,24,47,53,False
+2017,305001004404,col eucaristico de la milagrosa,privado,9,Buenos Aires,urbana,5,lenguaje,356.0,51.0,2,19,54,25,21,79,False
+2017,305001004404,col eucaristico de la milagrosa,privado,9,Buenos Aires,urbana,5,matematicas,313.0,66.0,37,32,14,18,69,32,False
+2017,305001004404,col eucaristico de la milagrosa,privado,9,Buenos Aires,urbana,9,lenguaje,360.0,50.0,2,14,70,14,16,84,False
+2017,305001004404,col eucaristico de la milagrosa,privado,9,Buenos Aires,urbana,9,matematicas,337.0,65.0,11,46,32,11,57,43,False
+2017,305001004455,col salesiano el sufragio,privado,10,La Candelaria,urbana,5,lenguaje,340.0,69.0,10,24,42,25,34,67,False
+2017,305001004455,col salesiano el sufragio,privado,10,La Candelaria,urbana,5,matematicas,340.0,70.0,20,25,29,26,45,55,False
+2017,305001004455,col salesiano el sufragio,privado,10,La Candelaria,urbana,9,lenguaje,356.0,54.0,1,21,61,18,22,79,False
+2017,305001004455,col salesiano el sufragio,privado,10,La Candelaria,urbana,9,matematicas,345.0,68.0,8,43,34,14,51,48,False
+2017,305001004498,col san ignacio de loyola,privado,11,Laureles-Estadio,urbana,5,lenguaje,395.0,81.0,3,16,26,56,19,82,False
+2017,305001004498,col san ignacio de loyola,privado,11,Laureles-Estadio,urbana,5,matematicas,400.0,90.0,10,15,12,62,25,74,True
+2017,305001004498,col san ignacio de loyola,privado,11,Laureles-Estadio,urbana,9,lenguaje,418.0,43.0,0,2,44,54,2,98,True
+2017,305001004498,col san ignacio de loyola,privado,11,Laureles-Estadio,urbana,9,matematicas,433.0,77.0,1,13,35,52,14,87,True
+2017,305001004501,col sagrados corazones,privado,7,Robledo,urbana,5,lenguaje,359.0,60.0,0,28,43,30,28,73,False
+2017,305001004501,col sagrados corazones,privado,7,Robledo,urbana,5,matematicas,313.0,73.0,28,36,23,13,64,36,False
+2017,305001004501,col sagrados corazones,privado,7,Robledo,urbana,9,lenguaje,382.0,56.0,0,8,58,33,8,91,False
+2017,305001004501,col sagrados corazones,privado,7,Robledo,urbana,9,matematicas,371.0,75.0,3,39,31,28,42,59,False
+2017,305001004528,col maria reina del carmelo,contratacion,3,Manrique,urbana,5,lenguaje,327.0,56.0,5,45,27,23,50,50,False
+2017,305001004528,col maria reina del carmelo,contratacion,3,Manrique,urbana,5,matematicas,296.0,64.0,48,26,16,11,74,27,False
+2017,305001004528,col maria reina del carmelo,contratacion,3,Manrique,urbana,9,lenguaje,344.0,55.0,4,24,60,13,28,73,False
+2017,305001004528,col maria reina del carmelo,contratacion,3,Manrique,urbana,9,matematicas,336.0,63.0,7,53,33,7,60,40,False
+2017,305001004544,inst tomas carrasquilla,contratacion,9,Buenos Aires,urbana,5,lenguaje,358.0,54.0,0,24,53,24,24,77,False
+2017,305001004544,inst tomas carrasquilla,contratacion,9,Buenos Aires,urbana,5,matematicas,329.0,65.0,21,41,18,21,62,39,False
+2017,305001004544,inst tomas carrasquilla,contratacion,9,Buenos Aires,urbana,9,lenguaje,326.0,54.0,4,37,56,4,41,60,False
+2017,305001004544,inst tomas carrasquilla,contratacion,9,Buenos Aires,urbana,9,matematicas,339.0,86.0,22,30,33,15,52,48,False
+2017,305001004579,col palermo de san jose,privado,14,El Poblado,urbana,5,lenguaje,369.0,58.0,3,18,41,38,21,79,False
+2017,305001004579,col palermo de san jose,privado,14,El Poblado,urbana,5,matematicas,339.0,70.0,21,35,18,27,56,45,False
+2017,305001004579,col palermo de san jose,privado,14,El Poblado,urbana,9,lenguaje,394.0,53.0,0,4,59,37,4,96,False
+2017,305001004579,col palermo de san jose,privado,14,El Poblado,urbana,9,matematicas,381.0,72.0,4,26,44,26,30,70,False
+2017,305001004633,inst jorge robledo,privado,11,Laureles-Estadio,urbana,5,lenguaje,395.0,63.0,2,13,27,59,15,86,False
+2017,305001004633,inst jorge robledo,privado,11,Laureles-Estadio,urbana,5,matematicas,365.0,64.0,6,24,30,40,30,70,False
+2017,305001004633,inst jorge robledo,privado,11,Laureles-Estadio,urbana,9,lenguaje,413.0,47.0,0,2,46,53,2,99,True
+2017,305001004633,inst jorge robledo,privado,11,Laureles-Estadio,urbana,9,matematicas,432.0,61.0,0,7,42,51,7,93,True
+2017,305001004668,col gimn los pinares,privado,14,El Poblado,urbana,5,lenguaje,422.0,59.0,2,2,12,83,4,95,True
+2017,305001004668,col gimn los pinares,privado,14,El Poblado,urbana,5,matematicas,419.0,79.0,5,5,19,71,10,90,True
+2017,305001004668,col gimn los pinares,privado,14,El Poblado,urbana,9,lenguaje,415.0,43.0,0,5,38,57,5,95,True
+2017,305001004668,col gimn los pinares,privado,14,El Poblado,urbana,9,matematicas,483.0,66.0,0,5,5,91,5,96,True
+2017,305001004731,col ateneo horizontes,privado,12,La América,urbana,5,lenguaje,318.0,79.0,24,29,24,24,53,48,False
+2017,305001004731,col ateneo horizontes,privado,12,La América,urbana,5,matematicas,309.0,71.0,33,33,19,14,66,33,False
+2017,305001004731,col ateneo horizontes,privado,12,La América,urbana,9,lenguaje,322.0,48.0,0,46,46,9,46,55,False
+2017,305001004731,col ateneo horizontes,privado,12,La América,urbana,9,matematicas,336.0,65.0,9,55,27,9,64,36,False
+2017,305001004811,col divino salvador,privado,9,Buenos Aires,urbana,5,lenguaje,357.0,64.0,9,17,41,34,26,75,False
+2017,305001004811,col divino salvador,privado,9,Buenos Aires,urbana,5,matematicas,340.0,83.0,24,25,25,25,49,50,False
+2017,305001004811,col divino salvador,privado,9,Buenos Aires,urbana,9,lenguaje,354.0,54.0,2,23,61,14,25,75,False
+2017,305001004811,col divino salvador,privado,9,Buenos Aires,urbana,9,matematicas,358.0,79.0,2,50,23,25,52,48,False
+2017,305001004820,col agustiniano de san nicolas,privado,4,Aranjuez,urbana,5,lenguaje,329.0,67.0,11,29,38,23,40,61,False
+2017,305001004820,col agustiniano de san nicolas,privado,4,Aranjuez,urbana,5,matematicas,309.0,59.0,36,38,17,10,74,27,False
+2017,305001004820,col agustiniano de san nicolas,privado,4,Aranjuez,urbana,9,lenguaje,364.0,50.0,2,11,72,15,13,87,False
+2017,305001004820,col agustiniano de san nicolas,privado,4,Aranjuez,urbana,9,matematicas,336.0,61.0,13,45,30,11,58,41,False
+2017,305001004854,inst educ alvernia,oficial,4,Aranjuez,urbana,5,lenguaje,309.0,55.0,8,51,34,7,59,41,False
+2017,305001004854,inst educ alvernia,oficial,4,Aranjuez,urbana,5,matematicas,291.0,54.0,40,39,17,5,79,22,False
+2017,305001004854,inst educ alvernia,oficial,4,Aranjuez,urbana,9,lenguaje,355.0,58.0,2,24,59,15,26,74,False
+2017,305001004854,inst educ alvernia,oficial,4,Aranjuez,urbana,9,matematicas,311.0,56.0,17,58,24,2,75,26,False
+2017,305001004871,col pablo vi,contratacion,3,Manrique,urbana,5,lenguaje,322.0,62.0,9,39,38,13,48,51,False
+2017,305001004871,col pablo vi,contratacion,3,Manrique,urbana,5,matematicas,304.0,61.0,34,40,14,13,74,27,False
+2017,305001004871,col pablo vi,contratacion,3,Manrique,urbana,9,lenguaje,333.0,59.0,7,27,57,9,34,66,False
+2017,305001004871,col pablo vi,contratacion,3,Manrique,urbana,9,matematicas,320.0,70.0,18,51,22,9,69,31,False
+2017,305001004901,col san juan bosco,privado,16,Belén,urbana,5,lenguaje,386.0,60.0,0,14,29,57,14,86,False
+2017,305001004901,col san juan bosco,privado,16,Belén,urbana,5,matematicas,363.0,68.0,8,29,24,39,37,63,False
+2017,305001004901,col san juan bosco,privado,16,Belén,urbana,9,lenguaje,389.0,62.0,2,5,59,34,7,93,False
+2017,305001004901,col san juan bosco,privado,16,Belén,urbana,9,matematicas,360.0,77.0,7,34,39,20,41,59,False
+2017,305001004943,col nuestra senora del rosario de chiquinquira,privado,9,Buenos Aires,urbana,5,lenguaje,362.0,67.0,0,30,32,38,30,70,False
+2017,305001004943,col nuestra senora del rosario de chiquinquira,privado,9,Buenos Aires,urbana,5,matematicas,340.0,63.0,16,32,30,22,48,52,False
+2017,305001004943,col nuestra senora del rosario de chiquinquira,privado,9,Buenos Aires,urbana,9,lenguaje,393.0,50.0,0,5,56,39,5,95,False
+2017,305001004943,col nuestra senora del rosario de chiquinquira,privado,9,Buenos Aires,urbana,9,matematicas,392.0,62.0,2,14,58,27,16,85,False
+2017,305001004986,col de la inmaculada,privado,16,Belén,urbana,5,lenguaje,388.0,61.0,1,7,41,51,8,92,False
+2017,305001004986,col de la inmaculada,privado,16,Belén,urbana,5,matematicas,352.0,64.0,12,32,21,34,44,55,False
+2017,305001004986,col de la inmaculada,privado,16,Belén,urbana,9,lenguaje,389.0,51.0,0,8,60,32,8,92,False
+2017,305001004986,col de la inmaculada,privado,16,Belén,urbana,9,matematicas,379.0,58.0,0,28,48,24,28,72,False
+2017,305001004994,col santa teresita,privado,12,La América,urbana,5,lenguaje,361.0,50.0,0,13,53,34,13,87,False
+2017,305001004994,col santa teresita,privado,12,La América,urbana,5,matematicas,315.0,54.0,28,25,41,6,53,47,False
+2017,305001004994,col santa teresita,privado,12,La América,urbana,9,lenguaje,354.0,54.0,0,19,69,13,19,82,False
+2017,305001004994,col santa teresita,privado,12,La América,urbana,9,matematicas,329.0,53.0,13,50,31,6,63,37,False
+2017,305001005036,col san jose de las vegas,privado,14,El Poblado,urbana,5,lenguaje,412.0,56.0,0,8,21,71,8,92,True
+2017,305001005036,col san jose de las vegas,privado,14,El Poblado,urbana,5,matematicas,398.0,64.0,4,8,33,56,12,89,True
+2017,305001005036,col san jose de las vegas,privado,14,El Poblado,urbana,9,lenguaje,426.0,45.0,0,1,41,58,1,99,True
+2017,305001005036,col san jose de las vegas,privado,14,El Poblado,urbana,9,matematicas,433.0,63.0,0,8,37,55,8,92,True
+2017,305001005109,col la anunciacion,privado,9,Buenos Aires,urbana,5,lenguaje,344.0,64.0,3,34,34,29,37,63,False
+2017,305001005109,col la anunciacion,privado,9,Buenos Aires,urbana,5,matematicas,309.0,61.0,29,37,23,11,66,34,False
+2017,305001005109,col la anunciacion,privado,9,Buenos Aires,urbana,9,lenguaje,378.0,59.0,0,16,57,28,16,85,False
+2017,305001005109,col la anunciacion,privado,9,Buenos Aires,urbana,9,matematicas,374.0,66.0,1,32,36,30,33,66,False
+2017,305001005125,col madre antonia cerini,privado,14,El Poblado,urbana,5,lenguaje,312.0,56.0,8,46,31,15,54,46,False
+2017,305001005125,col madre antonia cerini,privado,14,El Poblado,urbana,5,matematicas,261.0,47.0,69,23,8,0,92,8,False
+2017,305001005125,col madre antonia cerini,privado,14,El Poblado,urbana,9,lenguaje,340.0,51.0,0,25,69,6,25,75,False
+2017,305001005125,col madre antonia cerini,privado,14,El Poblado,urbana,9,matematicas,293.0,68.0,31,44,19,6,75,25,False
+2017,305001005150,esc normal superior antioqueña,privado,9,Buenos Aires,urbana,5,lenguaje,377.0,59.0,0,18,39,43,18,82,False
+2017,305001005150,esc normal superior antioqueña,privado,9,Buenos Aires,urbana,5,matematicas,324.0,70.0,25,36,21,18,61,39,False
+2017,305001005150,esc normal superior antioqueña,privado,9,Buenos Aires,urbana,9,lenguaje,376.0,50.0,0,14,60,27,14,87,False
+2017,305001005150,esc normal superior antioqueña,privado,9,Buenos Aires,urbana,9,matematicas,336.0,70.0,8,54,31,8,62,39,False
+2017,305001005176,col bethlemitas,privado,11,Laureles-Estadio,urbana,5,lenguaje,384.0,55.0,2,9,38,52,11,90,False
+2017,305001005176,col bethlemitas,privado,11,Laureles-Estadio,urbana,5,matematicas,365.0,69.0,7,21,32,39,28,71,False
+2017,305001005176,col bethlemitas,privado,11,Laureles-Estadio,urbana,9,lenguaje,405.0,44.0,0,2,51,48,2,99,True
+2017,305001005176,col bethlemitas,privado,11,Laureles-Estadio,urbana,9,matematicas,413.0,70.0,0,13,48,39,13,87,True
+2017,305001005184,sem menor de la arquidiocesis de medellin,privado,9,Buenos Aires,urbana,9,lenguaje,362.0,64.0,0,24,60,16,24,76,False
+2017,305001005184,sem menor de la arquidiocesis de medellin,privado,9,Buenos Aires,urbana,9,matematicas,360.0,65.0,0,52,28,20,52,48,False
+2017,305001005214,col maria auxiliadora,privado,10,La Candelaria,urbana,5,lenguaje,358.0,63.0,5,18,41,36,23,77,False
+2017,305001005214,col maria auxiliadora,privado,10,La Candelaria,urbana,5,matematicas,352.0,69.0,13,27,32,29,40,61,False
+2017,305001005214,col maria auxiliadora,privado,10,La Candelaria,urbana,9,lenguaje,387.0,56.0,0,7,64,29,7,93,False
+2017,305001005214,col maria auxiliadora,privado,10,La Candelaria,urbana,9,matematicas,388.0,67.0,0,25,46,29,25,75,False
+2017,305001005257,col teresiano nstra sra de la candelaria,privado,12,La América,urbana,5,lenguaje,342.0,69.0,12,20,39,29,32,68,False
+2017,305001005257,col teresiano nstra sra de la candelaria,privado,12,La América,urbana,5,matematicas,312.0,56.0,31,35,20,14,66,34,False
+2017,305001005257,col teresiano nstra sra de la candelaria,privado,12,La América,urbana,9,lenguaje,372.0,65.0,3,23,55,19,26,74,False
+2017,305001005257,col teresiano nstra sra de la candelaria,privado,12,La América,urbana,9,matematicas,342.0,59.0,3,48,39,10,51,49,False
+2017,305001005265,col latino,contratacion,14,El Poblado,urbana,5,lenguaje,362.0,63.0,0,30,30,40,30,70,False
+2017,305001005265,col latino,contratacion,14,El Poblado,urbana,5,matematicas,438.0,73.0,0,0,30,70,0,100,True
+2017,305001005265,col latino,contratacion,14,El Poblado,urbana,9,lenguaje,323.0,58.0,5,40,45,10,45,55,False
+2017,305001005265,col latino,contratacion,14,El Poblado,urbana,9,matematicas,363.0,54.0,5,35,45,15,40,60,False
+2017,305001005541,col nuestra madre de las mercedes,privado,13,San Javier,urbana,5,lenguaje,402.0,60.0,0,7,32,61,7,93,False
+2017,305001005541,col nuestra madre de las mercedes,privado,13,San Javier,urbana,5,matematicas,363.0,59.0,7,27,29,37,34,66,False
+2017,305001005541,col nuestra madre de las mercedes,privado,13,San Javier,urbana,9,lenguaje,372.0,45.0,0,8,79,13,8,92,False
+2017,305001005541,col nuestra madre de las mercedes,privado,13,San Javier,urbana,9,matematicas,378.0,53.0,0,25,50,25,25,75,False
+2017,305001005567,col corazonista,privado,12,La América,urbana,5,lenguaje,388.0,73.0,2,15,31,51,17,82,False
+2017,305001005567,col corazonista,privado,12,La América,urbana,5,matematicas,382.0,72.0,7,24,20,50,31,70,False
+2017,305001005567,col corazonista,privado,12,La América,urbana,9,lenguaje,404.0,52.0,0,7,49,44,7,93,True
+2017,305001005567,col corazonista,privado,12,La América,urbana,9,matematicas,412.0,71.0,1,14,46,39,15,85,True
+2017,305001005621,col barbara micarelli,privado,7,Robledo,urbana,5,lenguaje,361.0,69.0,7,14,38,41,21,79,False
+2017,305001005621,col barbara micarelli,privado,7,Robledo,urbana,5,matematicas,334.0,64.0,21,36,19,24,57,43,False
+2017,305001005621,col barbara micarelli,privado,7,Robledo,urbana,9,lenguaje,372.0,60.0,0,14,71,14,14,85,False
+2017,305001005621,col barbara micarelli,privado,7,Robledo,urbana,9,matematicas,360.0,73.0,0,50,32,18,50,50,False
+2017,305001005893,col el hogar de su niño,contratacion,13,San Javier,urbana,5,lenguaje,360.0,74.0,7,21,36,36,28,72,False
+2017,305001005893,col el hogar de su niño,contratacion,13,San Javier,urbana,5,matematicas,354.0,74.0,14,29,21,36,43,57,False
+2017,305001005893,col el hogar de su niño,contratacion,13,San Javier,urbana,9,lenguaje,347.0,45.0,0,40,40,20,40,60,False
+2017,305001005893,col el hogar de su niño,contratacion,13,San Javier,urbana,9,matematicas,314.0,62.0,0,80,10,10,80,20,False
+2017,305001005907,col emilia riquelme,privado,4,Aranjuez,urbana,5,lenguaje,356.0,58.0,0,35,24,41,35,65,False
+2017,305001005907,col emilia riquelme,privado,4,Aranjuez,urbana,5,matematicas,313.0,61.0,28,37,17,17,65,34,False
+2017,305001005907,col emilia riquelme,privado,4,Aranjuez,urbana,9,lenguaje,365.0,66.0,0,30,48,22,30,70,False
+2017,305001005907,col emilia riquelme,privado,4,Aranjuez,urbana,9,matematicas,337.0,60.0,0,63,30,7,63,37,False
+2017,305001005991,gimn los cedros,privado,14,El Poblado,urbana,5,lenguaje,413.0,62.0,0,10,20,70,10,90,True
+2017,305001005991,gimn los cedros,privado,14,El Poblado,urbana,5,matematicas,395.0,76.0,0,10,60,30,10,90,True
+2017,305001005991,gimn los cedros,privado,14,El Poblado,urbana,9,lenguaje,363.0,59.0,0,20,60,20,20,80,False
+2017,305001005991,gimn los cedros,privado,14,El Poblado,urbana,9,matematicas,356.0,87.0,10,35,30,25,45,55,False
+2017,305001006440,esc popular eucaristica zoraida trujillo,privado,6,Doce de Octubre,urbana,5,lenguaje,335.0,58.0,8,31,46,15,39,61,False
+2017,305001006440,esc popular eucaristica zoraida trujillo,privado,6,Doce de Octubre,urbana,5,matematicas,325.0,44.0,8,54,31,8,62,39,False
+2017,305001006458,esc popular eucaristica camilo c. restrepo,privado,15,Guayabal,urbana,5,lenguaje,298.0,71.0,24,43,19,14,67,33,False
+2017,305001006458,esc popular eucaristica camilo c. restrepo,privado,15,Guayabal,urbana,5,matematicas,263.0,51.0,57,38,5,0,95,5,False
+2017,305001006458,esc popular eucaristica camilo c. restrepo,privado,15,Guayabal,urbana,9,lenguaje,314.0,51.0,0,38,63,0,38,63,False
+2017,305001006458,esc popular eucaristica camilo c. restrepo,privado,15,Guayabal,urbana,9,matematicas,294.0,79.0,31,63,0,6,94,6,False
+2017,305001006784,col de la compania de maria,privado,14,El Poblado,urbana,5,lenguaje,398.0,68.0,2,9,26,64,11,90,False
+2017,305001006784,col de la compania de maria,privado,14,El Poblado,urbana,5,matematicas,388.0,63.0,4,18,22,56,22,78,True
+2017,305001006784,col de la compania de maria,privado,14,El Poblado,urbana,9,lenguaje,417.0,51.0,0,2,48,50,2,98,True
+2017,305001006784,col de la compania de maria,privado,14,El Poblado,urbana,9,matematicas,452.0,61.0,0,3,27,70,3,97,True
+2017,305001006831,inst musical diego echavarria,privado,14,El Poblado,urbana,5,lenguaje,393.0,51.0,0,7,29,64,7,93,False
+2017,305001006831,inst musical diego echavarria,privado,14,El Poblado,urbana,5,matematicas,344.0,38.0,0,36,57,7,36,64,False
+2017,305001006831,inst musical diego echavarria,privado,14,El Poblado,urbana,9,lenguaje,386.0,55.0,0,7,53,40,7,93,False
+2017,305001006831,inst musical diego echavarria,privado,14,El Poblado,urbana,9,matematicas,383.0,70.0,0,27,47,27,27,74,False
+2017,305001007306,col san francisco javier,privado,16,Belén,urbana,5,lenguaje,366.0,49.0,0,12,46,42,12,88,False
+2017,305001007306,col san francisco javier,privado,16,Belén,urbana,5,matematicas,335.0,58.0,8,46,19,27,54,46,False
+2017,305001007306,col san francisco javier,privado,16,Belén,urbana,9,lenguaje,359.0,44.0,0,10,77,13,10,90,False
+2017,305001007306,col san francisco javier,privado,16,Belén,urbana,9,matematicas,353.0,63.0,3,39,48,10,42,58,False
+2017,305001007586,col campestre la colina,privado,14,El Poblado,urbana,5,lenguaje,382.0,66.0,2,16,31,51,18,82,False
+2017,305001007586,col campestre la colina,privado,14,El Poblado,urbana,5,matematicas,397.0,88.0,8,18,18,55,26,73,True
+2017,305001007586,col campestre la colina,privado,14,El Poblado,urbana,9,lenguaje,401.0,49.0,0,9,46,46,9,92,True
+2017,305001007586,col campestre la colina,privado,14,El Poblado,urbana,9,matematicas,450.0,55.0,0,0,36,64,0,100,True
+2017,305001007594,inst educ santa juana de lestonac,oficial,6,Doce de Octubre,urbana,5,lenguaje,367.0,61.0,3,19,39,39,22,78,False
+2017,305001007594,inst educ santa juana de lestonac,oficial,6,Doce de Octubre,urbana,5,matematicas,333.0,60.0,19,35,26,21,54,47,False
+2017,305001007594,inst educ santa juana de lestonac,oficial,6,Doce de Octubre,urbana,9,lenguaje,372.0,55.0,0,18,59,23,18,82,False
+2017,305001007594,inst educ santa juana de lestonac,oficial,6,Doce de Octubre,urbana,9,matematicas,326.0,52.0,6,59,31,4,65,35,False
+2017,305001007969,col nuestra senora de la providencia,privado,14,El Poblado,urbana,5,lenguaje,361.0,32.0,0,13,75,13,13,88,False
+2017,305001007969,col nuestra senora de la providencia,privado,14,El Poblado,urbana,5,matematicas,327.0,75.0,13,63,13,13,76,26,False
+2017,305001007969,col nuestra senora de la providencia,privado,14,El Poblado,urbana,9,lenguaje,312.0,71.0,18,46,27,9,64,36,False
+2017,305001007969,col nuestra senora de la providencia,privado,14,El Poblado,urbana,9,matematicas,323.0,73.0,9,64,18,9,73,27,False
+2017,305001009848,i.e. guadalupano la salle,privado,9,Buenos Aires,urbana,5,lenguaje,296.0,40.0,7,59,33,0,66,33,False
+2017,305001009848,i.e. guadalupano la salle,privado,9,Buenos Aires,urbana,5,matematicas,271.0,47.0,67,22,7,4,89,11,False
+2017,305001009848,i.e. guadalupano la salle,privado,9,Buenos Aires,urbana,9,lenguaje,360.0,53.0,3,17,66,14,20,80,False
+2017,305001009848,i.e. guadalupano la salle,privado,9,Buenos Aires,urbana,9,matematicas,344.0,68.0,7,52,35,7,59,42,False
+2017,305001010358,col adventista simon bolivar,privado,4,Aranjuez,urbana,5,lenguaje,325.0,50.0,4,38,46,13,42,59,False
+2017,305001010358,col adventista simon bolivar,privado,4,Aranjuez,urbana,5,matematicas,331.0,56.0,21,25,38,17,46,55,False
+2017,305001010358,col adventista simon bolivar,privado,4,Aranjuez,urbana,9,lenguaje,325.0,65.0,4,43,46,7,47,53,False
+2017,305001010358,col adventista simon bolivar,privado,4,Aranjuez,urbana,9,matematicas,329.0,57.0,11,50,36,4,61,40,False
+2017,305001010781,col montessori,privado,14,El Poblado,urbana,5,lenguaje,425.0,59.0,0,1,25,74,1,99,True
+2017,305001010781,col montessori,privado,14,El Poblado,urbana,5,matematicas,419.0,61.0,1,8,16,75,9,91,True
+2017,305001010781,col montessori,privado,14,El Poblado,urbana,9,lenguaje,436.0,39.0,0,0,31,69,0,100,True
+2017,305001010781,col montessori,privado,14,El Poblado,urbana,9,matematicas,496.0,50.0,0,0,6,94,0,100,True
+2017,305001011516,colegio santa bertilla boscardin,privado,7,Robledo,urbana,5,lenguaje,351.0,67.0,5,29,27,40,34,67,False
+2017,305001011516,colegio santa bertilla boscardin,privado,7,Robledo,urbana,5,matematicas,337.0,63.0,16,38,22,24,54,46,False
+2017,305001011516,colegio santa bertilla boscardin,privado,7,Robledo,urbana,9,lenguaje,363.0,56.0,0,19,58,23,19,81,False
+2017,305001011516,colegio santa bertilla boscardin,privado,7,Robledo,urbana,9,matematicas,355.0,70.0,8,41,33,19,49,52,False
+2017,305001011583,col san lucas,privado,14,El Poblado,urbana,9,lenguaje,344.0,60.0,4,25,57,14,29,71,False
+2017,305001011583,col san lucas,privado,14,El Poblado,urbana,9,matematicas,324.0,84.0,11,61,18,11,72,29,False
+2017,305001011761,inst ferrini - sede robledo,contratacion,7,Robledo,urbana,5,lenguaje,323.0,73.0,12,42,27,19,54,46,False
+2017,305001011761,inst ferrini - sede robledo,contratacion,7,Robledo,urbana,5,matematicas,303.0,69.0,40,33,15,13,73,28,False
+2017,305001011761,inst ferrini - sede robledo,contratacion,7,Robledo,urbana,9,lenguaje,356.0,63.0,4,24,54,18,28,72,False
+2017,305001011761,inst ferrini - sede robledo,contratacion,7,Robledo,urbana,9,matematicas,323.0,79.0,18,46,28,8,64,36,False
+2017,305001011770,inst vicarial jesus maestro,privado,3,Manrique,urbana,5,lenguaje,312.0,67.0,15,46,21,18,61,39,False
+2017,305001011770,inst vicarial jesus maestro,privado,3,Manrique,urbana,5,matematicas,283.0,60.0,58,27,9,6,85,15,False
+2017,305001011770,inst vicarial jesus maestro,privado,3,Manrique,urbana,9,lenguaje,336.0,53.0,0,44,38,19,44,57,False
+2017,305001011770,inst vicarial jesus maestro,privado,3,Manrique,urbana,9,matematicas,346.0,67.0,0,50,25,25,50,50,False
+2017,305001011877,esc jose gregorio hernandez,privado,5,Castilla,urbana,5,lenguaje,316.0,69.0,13,45,19,23,58,42,False
+2017,305001011877,esc jose gregorio hernandez,privado,5,Castilla,urbana,5,matematicas,277.0,59.0,57,28,11,4,85,15,False
+2017,305001012156,centro educativo mi dulce hogar,contratacion,3,Manrique,urbana,5,lenguaje,268.0,47.0,24,63,10,2,87,12,False
+2017,305001012156,centro educativo mi dulce hogar,contratacion,3,Manrique,urbana,5,matematicas,290.0,52.0,42,42,10,7,84,17,False
+2017,305001012181,col san juan eudes,contratacion,7,Robledo,urbana,5,lenguaje,309.0,71.0,19,37,24,20,56,44,False
+2017,305001012181,col san juan eudes,contratacion,7,Robledo,urbana,5,matematicas,290.0,63.0,50,23,17,10,73,27,False
+2017,305001012181,col san juan eudes,contratacion,7,Robledo,urbana,9,lenguaje,316.0,63.0,11,40,44,6,51,50,False
+2017,305001012181,col san juan eudes,contratacion,7,Robledo,urbana,9,matematicas,302.0,59.0,17,59,20,4,76,24,False
+2017,305001012857,colegio vid obra de la congregacion mariana,privado,7,Robledo,urbana,5,lenguaje,347.0,62.0,6,25,39,30,31,69,False
+2017,305001012857,colegio vid obra de la congregacion mariana,privado,7,Robledo,urbana,5,matematicas,327.0,64.0,22,37,22,20,59,42,False
+2017,305001012857,colegio vid obra de la congregacion mariana,privado,7,Robledo,urbana,9,lenguaje,344.0,58.0,2,27,59,13,29,72,False
+2017,305001012857,colegio vid obra de la congregacion mariana,privado,7,Robledo,urbana,9,matematicas,356.0,70.0,5,41,38,16,46,54,False
+2017,305001013195,col manzanares,privado,14,El Poblado,urbana,5,lenguaje,324.0,56.0,14,14,57,14,28,71,False
+2017,305001013195,col manzanares,privado,14,El Poblado,urbana,5,matematicas,362.0,72.0,0,43,29,29,43,58,False
+2017,305001013195,col manzanares,privado,14,El Poblado,urbana,9,lenguaje,325.0,75.0,5,55,30,10,60,40,False
+2017,305001013195,col manzanares,privado,14,El Poblado,urbana,9,matematicas,335.0,69.0,5,55,30,10,60,40,False
+2017,305001013691,col alfred binet,privado,9,Buenos Aires,urbana,5,lenguaje,335.0,59.0,0,45,41,14,45,55,False
+2017,305001013691,col alfred binet,privado,9,Buenos Aires,urbana,5,matematicas,305.0,57.0,35,38,17,10,73,27,False
+2017,305001013691,col alfred binet,privado,9,Buenos Aires,urbana,9,lenguaje,387.0,51.0,0,10,40,50,10,90,False
+2017,305001013691,col alfred binet,privado,9,Buenos Aires,urbana,9,matematicas,377.0,61.0,0,40,40,20,40,60,False
+2017,305001013730,col pestalozzi,privado,16,Belén,urbana,5,lenguaje,313.0,46.0,10,40,50,0,50,50,False
+2017,305001013730,col pestalozzi,privado,16,Belén,urbana,5,matematicas,304.0,57.0,30,30,30,10,60,40,False
+2017,305001013730,col pestalozzi,privado,16,Belén,urbana,9,lenguaje,339.0,53.0,0,27,73,0,27,73,False
+2017,305001013730,col pestalozzi,privado,16,Belén,urbana,9,matematicas,329.0,93.0,27,36,18,18,63,36,False
+2017,305001013829,inst parra paris,privado,12,La América,urbana,9,lenguaje,323.0,37.0,0,20,80,0,20,80,False
+2017,305001013829,inst parra paris,privado,12,La América,urbana,9,matematicas,294.0,49.0,20,60,20,0,80,20,False
+2017,305001014248,col parroquial san judas tadeo,privado,5,Castilla,urbana,5,lenguaje,320.0,57.0,6,50,27,18,56,45,False
+2017,305001014248,col parroquial san judas tadeo,privado,5,Castilla,urbana,5,matematicas,319.0,57.0,24,38,24,15,62,39,False
+2017,305001014248,col parroquial san judas tadeo,privado,5,Castilla,urbana,9,lenguaje,359.0,60.0,6,17,56,22,23,78,False
+2017,305001014248,col parroquial san judas tadeo,privado,5,Castilla,urbana,9,matematicas,369.0,62.0,0,33,56,11,33,67,False
+2017,305001014256,col bautista de castilla,privado,5,Castilla,urbana,5,lenguaje,325.0,41.0,0,33,56,11,33,67,False
+2017,305001014256,col bautista de castilla,privado,5,Castilla,urbana,5,matematicas,301.0,55.0,22,33,44,0,55,44,False
+2017,305001014256,col bautista de castilla,privado,5,Castilla,urbana,9,lenguaje,324.0,54.0,0,63,38,0,63,38,False
+2017,305001014256,col bautista de castilla,privado,5,Castilla,urbana,9,matematicas,283.0,43.0,13,75,13,0,88,13,False
+2017,305001014264,col hispano,privado,11,Laureles-Estadio,urbana,9,lenguaje,311.0,78.0,10,40,40,10,50,50,False
+2017,305001014264,col hispano,privado,11,Laureles-Estadio,urbana,9,matematicas,259.0,60.0,40,50,10,0,90,10,False
+2017,305001015287,inst educ la candelaria,oficial,1,Popular,urbana,5,lenguaje,293.0,59.0,17,54,21,8,71,29,False
+2017,305001015287,inst educ la candelaria,oficial,1,Popular,urbana,5,matematicas,277.0,56.0,57,30,8,5,87,13,False
+2017,305001015287,inst educ la candelaria,oficial,1,Popular,urbana,9,lenguaje,332.0,57.0,7,31,55,7,38,62,False
+2017,305001015287,inst educ la candelaria,oficial,1,Popular,urbana,9,matematicas,305.0,60.0,27,49,22,3,76,25,False
+2017,305001015686,inst educ maestro arenas betancur,oficial,5,Castilla,urbana,5,lenguaje,291.0,62.0,19,54,22,5,73,27,False
+2017,305001015686,inst educ maestro arenas betancur,oficial,5,Castilla,urbana,5,matematicas,292.0,57.0,42,41,10,7,83,17,False
+2017,305001015686,inst educ maestro arenas betancur,oficial,5,Castilla,urbana,9,lenguaje,301.0,54.0,15,46,36,3,61,39,False
+2017,305001015686,inst educ maestro arenas betancur,oficial,5,Castilla,urbana,9,matematicas,308.0,72.0,30,33,33,3,63,36,False
+2017,305001015716,col parroquial ntra señora del buen consejo,privado,5,Castilla,urbana,5,lenguaje,354.0,60.0,4,25,39,32,29,71,False
+2017,305001015716,col parroquial ntra señora del buen consejo,privado,5,Castilla,urbana,5,matematicas,342.0,66.0,20,23,30,27,43,57,False
+2017,305001015716,col parroquial ntra señora del buen consejo,privado,5,Castilla,urbana,9,lenguaje,359.0,53.0,2,12,75,12,14,87,False
+2017,305001015716,col parroquial ntra señora del buen consejo,privado,5,Castilla,urbana,9,matematicas,345.0,57.0,8,43,39,10,51,49,False
+2017,305001015775,cent educ integ el pacto,privado,6,Doce de Octubre,urbana,5,lenguaje,352.0,72.0,17,8,50,25,25,75,False
+2017,305001015775,cent educ integ el pacto,privado,6,Doce de Octubre,urbana,5,matematicas,334.0,76.0,33,8,17,42,41,59,False
+2017,305001016003,col madrid campestre,privado,7,Robledo,urbana,5,lenguaje,344.0,91.0,12,35,18,35,47,53,False
+2017,305001016003,col madrid campestre,privado,7,Robledo,urbana,5,matematicas,336.0,76.0,24,18,29,29,42,58,False
+2017,305001016003,col madrid campestre,privado,7,Robledo,urbana,9,lenguaje,351.0,61.0,7,20,60,13,27,73,False
+2017,305001016003,col madrid campestre,privado,7,Robledo,urbana,9,matematicas,344.0,86.0,13,47,20,20,60,40,False
+2017,305001016089,cent educ autonomo,privado,5,Castilla,urbana,5,lenguaje,340.0,50.0,4,21,58,17,25,75,False
+2017,305001016089,cent educ autonomo,privado,5,Castilla,urbana,5,matematicas,305.0,62.0,29,29,29,13,58,42,False
+2017,305001016089,cent educ autonomo,privado,5,Castilla,urbana,9,lenguaje,364.0,55.0,0,17,67,17,17,84,False
+2017,305001016089,cent educ autonomo,privado,5,Castilla,urbana,9,matematicas,333.0,68.0,4,58,25,13,62,38,False
+2017,305001016101,colegio euskadi,privado,14,El Poblado,urbana,5,lenguaje,350.0,71.0,9,27,27,36,36,63,False
+2017,305001016101,colegio euskadi,privado,14,El Poblado,urbana,5,matematicas,345.0,69.0,18,18,46,18,36,64,False
+2017,305001016101,colegio euskadi,privado,14,El Poblado,urbana,9,lenguaje,323.0,48.0,0,56,44,0,56,44,False
+2017,305001016101,colegio euskadi,privado,14,El Poblado,urbana,9,matematicas,312.0,56.0,11,56,33,0,67,33,False
+2017,305001016127,esc popular eucaristica arzobispo tulio botero salazar,privado,9,Buenos Aires,urbana,5,lenguaje,332.0,65.0,10,25,42,22,35,64,False
+2017,305001016127,esc popular eucaristica arzobispo tulio botero salazar,privado,9,Buenos Aires,urbana,5,matematicas,298.0,79.0,42,25,17,15,67,32,False
+2017,305001016275,col guillermo taborda restrepo,privado,7,Robledo,urbana,5,lenguaje,365.0,69.0,6,18,35,41,24,76,False
+2017,305001016275,col guillermo taborda restrepo,privado,7,Robledo,urbana,5,matematicas,330.0,63.0,18,35,29,18,53,47,False
+2017,305001016275,col guillermo taborda restrepo,privado,7,Robledo,urbana,9,lenguaje,340.0,48.0,0,31,63,6,31,69,False
+2017,305001016275,col guillermo taborda restrepo,privado,7,Robledo,urbana,9,matematicas,320.0,66.0,31,25,38,6,56,44,False
+2017,305001016542,inst educ el triunfo santa teresa,oficial,6,Doce de Octubre,urbana,5,lenguaje,298.0,57.0,16,50,27,7,66,34,False
+2017,305001016542,inst educ el triunfo santa teresa,oficial,6,Doce de Octubre,urbana,5,matematicas,281.0,55.0,48,37,9,6,85,15,False
+2017,305001016542,inst educ el triunfo santa teresa,oficial,6,Doce de Octubre,urbana,9,lenguaje,306.0,67.0,13,39,44,5,52,49,False
+2017,305001016542,inst educ el triunfo santa teresa,oficial,6,Doce de Octubre,urbana,9,matematicas,294.0,55.0,27,59,13,1,86,14,False
+2017,305001016861,institucion educativa pedagogico integral,contratacion,16,Belén,urbana,9,lenguaje,279.0,92.0,50,0,33,17,50,50,False
+2017,305001016861,institucion educativa pedagogico integral,contratacion,16,Belén,urbana,9,matematicas,291.0,49.0,33,50,17,0,83,17,False
+2017,305001016984,esc popular eucaristica julio c. hernandez,contratacion,1,Popular,urbana,5,lenguaje,303.0,45.0,8,56,29,6,64,35,False
+2017,305001016984,esc popular eucaristica julio c. hernandez,contratacion,1,Popular,urbana,5,matematicas,292.0,44.0,35,52,8,4,87,12,False
+2017,305001016984,esc popular eucaristica julio c. hernandez,contratacion,1,Popular,urbana,9,lenguaje,333.0,62.0,11,21,63,5,32,68,False
+2017,305001016984,esc popular eucaristica julio c. hernandez,contratacion,1,Popular,urbana,9,matematicas,326.0,43.0,5,74,16,5,79,21,False
+2017,305001017298,col arenys del mar,contratacion,13,San Javier,urbana,5,lenguaje,305.0,59.0,8,57,22,14,65,36,False
+2017,305001017298,col arenys del mar,contratacion,13,San Javier,urbana,5,matematicas,304.0,64.0,35,41,14,11,76,25,False
+2017,305001017298,col arenys del mar,contratacion,13,San Javier,urbana,9,lenguaje,329.0,42.0,0,44,52,4,44,56,False
+2017,305001017298,col arenys del mar,contratacion,13,San Javier,urbana,9,matematicas,317.0,46.0,4,64,32,0,68,32,False
+2017,305001017590,col padre manyanet,privado,16,Belén,urbana,5,lenguaje,389.0,58.0,0,12,32,56,12,88,False
+2017,305001017590,col padre manyanet,privado,16,Belén,urbana,5,matematicas,347.0,73.0,19,22,29,30,41,59,False
+2017,305001017590,col padre manyanet,privado,16,Belén,urbana,9,lenguaje,384.0,50.0,1,7,63,29,8,92,False
+2017,305001017590,col padre manyanet,privado,16,Belén,urbana,9,matematicas,395.0,67.0,1,17,51,31,18,82,False
+2017,305001017719,col graciela vásquez cano,privado,7,Robledo,urbana,5,lenguaje,333.0,50.0,7,21,66,7,28,73,False
+2017,305001017719,col graciela vásquez cano,privado,7,Robledo,urbana,5,matematicas,309.0,61.0,31,24,35,10,55,45,False
+2017,305001017719,col graciela vásquez cano,privado,7,Robledo,urbana,9,lenguaje,362.0,57.0,0,11,68,21,11,89,False
+2017,305001017719,col graciela vásquez cano,privado,7,Robledo,urbana,9,matematicas,396.0,58.0,0,16,53,32,16,85,True
+2017,305001018022,inst educ fe y alegria luis amigo,oficial,4,Aranjuez,urbana,5,lenguaje,288.0,53.0,16,57,24,4,73,28,False
+2017,305001018022,inst educ fe y alegria luis amigo,oficial,4,Aranjuez,urbana,5,matematicas,252.0,49.0,73,26,2,0,99,2,False
+2017,305001018022,inst educ fe y alegria luis amigo,oficial,4,Aranjuez,urbana,9,lenguaje,306.0,57.0,13,44,43,0,57,43,False
+2017,305001018022,inst educ fe y alegria luis amigo,oficial,4,Aranjuez,urbana,9,matematicas,271.0,55.0,39,50,11,0,89,11,False
+2017,305001018286,col san gabriel de la dolorosa,privado,15,Guayabal,urbana,5,lenguaje,370.0,52.0,0,7,67,27,7,94,False
+2017,305001018286,col san gabriel de la dolorosa,privado,15,Guayabal,urbana,5,matematicas,340.0,43.0,7,33,40,20,40,60,False
+2017,305001018286,col san gabriel de la dolorosa,privado,15,Guayabal,urbana,9,lenguaje,334.0,49.0,0,27,67,7,27,74,False
+2017,305001018286,col san gabriel de la dolorosa,privado,15,Guayabal,urbana,9,matematicas,351.0,77.0,13,33,33,20,46,53,False
+2017,305001018421,cent educ jesus amigo,contratacion,6,Doce de Octubre,urbana,5,lenguaje,317.0,64.0,14,34,38,14,48,52,False
+2017,305001018421,cent educ jesus amigo,contratacion,6,Doce de Octubre,urbana,5,matematicas,296.0,56.0,39,37,16,8,76,24,False
+2017,305001018421,cent educ jesus amigo,contratacion,6,Doce de Octubre,urbana,9,lenguaje,334.0,60.0,5,29,52,14,34,66,False
+2017,305001018421,cent educ jesus amigo,contratacion,6,Doce de Octubre,urbana,9,matematicas,289.0,55.0,29,48,24,0,77,24,False
+2017,305001018839,inst educ madre laura,oficial,9,Buenos Aires,urbana,5,lenguaje,325.0,70.0,9,40,26,25,49,51,False
+2017,305001018839,inst educ madre laura,oficial,9,Buenos Aires,urbana,5,matematicas,300.0,63.0,45,29,11,15,74,26,False
+2017,305001018839,inst educ madre laura,oficial,9,Buenos Aires,urbana,9,lenguaje,334.0,55.0,1,33,60,6,34,66,False
+2017,305001018839,inst educ madre laura,oficial,9,Buenos Aires,urbana,9,matematicas,315.0,59.0,10,66,18,6,76,24,False
+2017,305001019169,inst pedagogico alfa,privado,5,Castilla,urbana,5,lenguaje,310.0,57.0,8,50,33,8,58,41,False
+2017,305001019169,inst pedagogico alfa,privado,5,Castilla,urbana,5,matematicas,346.0,61.0,17,29,25,29,46,54,False
+2017,305001019509,esc hermana alcira castro osorio,contratacion,1,Popular,urbana,5,lenguaje,316.0,32.0,0,60,37,3,60,40,False
+2017,305001019509,esc hermana alcira castro osorio,contratacion,1,Popular,urbana,5,matematicas,319.0,34.0,6,67,24,3,73,27,False
+2017,305001019541,col nino jesus,contratacion,3,Manrique,urbana,5,lenguaje,310.0,54.0,12,46,35,8,58,43,False
+2017,305001019541,col nino jesus,contratacion,3,Manrique,urbana,5,matematicas,308.0,60.0,32,39,20,9,71,29,False
+2017,305001019541,col nino jesus,contratacion,3,Manrique,urbana,9,lenguaje,311.0,50.0,7,48,41,3,55,44,False
+2017,305001019541,col nino jesus,contratacion,3,Manrique,urbana,9,matematicas,298.0,46.0,16,72,10,2,88,12,False
+2017,305001019614,cent educ el principito feliz,privado,10,La Candelaria,urbana,5,lenguaje,334.0,69.0,8,42,25,25,50,50,False
+2017,305001019614,cent educ el principito feliz,privado,10,La Candelaria,urbana,5,matematicas,339.0,76.0,25,33,8,33,58,41,False
+2017,305001019690,inst educ arzobispo tulio botero salazar,oficial,9,Buenos Aires,urbana,5,lenguaje,296.0,55.0,15,52,26,6,67,32,False
+2017,305001019690,inst educ arzobispo tulio botero salazar,oficial,9,Buenos Aires,urbana,5,matematicas,284.0,62.0,51,31,10,7,82,17,False
+2017,305001019690,inst educ arzobispo tulio botero salazar,oficial,9,Buenos Aires,urbana,9,lenguaje,311.0,57.0,10,46,39,5,56,44,False
+2017,305001019690,inst educ arzobispo tulio botero salazar,oficial,9,Buenos Aires,urbana,9,matematicas,298.0,64.0,23,57,18,3,80,21,False
+2017,305001019819,col sapiencia,privado,7,Robledo,urbana,5,lenguaje,374.0,74.0,5,14,41,41,19,82,False
+2017,305001019819,col sapiencia,privado,7,Robledo,urbana,5,matematicas,376.0,63.0,5,23,18,55,28,73,False
+2017,305001019827,col panamericano colombo sueco,privado,7,Robledo,urbana,5,lenguaje,366.0,59.0,1,24,36,40,25,76,False
+2017,305001019827,col panamericano colombo sueco,privado,7,Robledo,urbana,5,matematicas,345.0,75.0,16,25,33,26,41,59,False
+2017,305001019827,col panamericano colombo sueco,privado,7,Robledo,urbana,9,lenguaje,370.0,65.0,2,14,59,26,16,85,False
+2017,305001019827,col panamericano colombo sueco,privado,7,Robledo,urbana,9,matematicas,356.0,68.0,6,31,49,14,37,63,False
+2017,305001019975,cent educ integ bucarelly,privado,60,San Cristóbal,rural,5,lenguaje,338.0,71.0,9,33,27,30,42,57,False
+2017,305001019975,cent educ integ bucarelly,privado,60,San Cristóbal,rural,5,matematicas,352.0,78.0,15,33,15,36,48,51,False
+2017,305001019975,cent educ integ bucarelly,privado,60,San Cristóbal,rural,9,lenguaje,338.0,57.0,3,33,53,10,36,63,False
+2017,305001019975,cent educ integ bucarelly,privado,60,San Cristóbal,rural,9,matematicas,320.0,83.0,20,47,27,7,67,34,False
+2017,305001020094,col emaus,contratacion,1,Popular,urbana,5,lenguaje,327.0,69.0,8,41,31,20,49,51,False
+2017,305001020094,col emaus,contratacion,1,Popular,urbana,5,matematicas,303.0,68.0,41,30,17,13,71,30,False
+2017,305001020094,col emaus,contratacion,1,Popular,urbana,9,lenguaje,363.0,62.0,2,19,60,18,21,78,False
+2017,305001020094,col emaus,contratacion,1,Popular,urbana,9,matematicas,320.0,71.0,19,55,18,7,74,25,False
+2017,305001020337,col caminos abiertos,privado,13,San Javier,urbana,5,lenguaje,351.0,90.0,13,25,25,38,38,63,False
+2017,305001020337,col caminos abiertos,privado,13,San Javier,urbana,5,matematicas,307.0,85.0,50,13,25,13,63,38,False
+2017,305001021228,cent educ los pioneros,privado,16,Belén,urbana,5,lenguaje,300.0,72.0,14,43,29,14,57,43,False
+2017,305001021228,cent educ los pioneros,privado,16,Belén,urbana,5,matematicas,339.0,90.0,29,43,0,29,72,29,False
+2017,305001021244,col antares,privado,10,La Candelaria,urbana,5,lenguaje,306.0,59.0,13,53,27,7,66,34,False
+2017,305001021244,col antares,privado,10,La Candelaria,urbana,5,matematicas,272.0,37.0,60,33,7,0,93,7,False
+2017,305001021244,col antares,privado,10,La Candelaria,urbana,9,lenguaje,341.0,34.0,0,20,80,0,20,80,False
+2017,305001021244,col antares,privado,10,La Candelaria,urbana,9,matematicas,314.0,72.0,13,60,20,7,73,27,False
+2017,305001021261,col gente unida jovenes por la paz - moravia,contratacion,4,Aranjuez,urbana,5,lenguaje,337.0,48.0,0,32,53,15,32,68,False
+2017,305001021261,col gente unida jovenes por la paz - moravia,contratacion,4,Aranjuez,urbana,5,matematicas,305.0,59.0,35,32,24,9,67,33,False
+2017,305001021392,cent educ san antonio de padua,privado,6,Doce de Octubre,urbana,5,lenguaje,297.0,50.0,13,53,33,0,66,33,False
+2017,305001021392,cent educ san antonio de padua,privado,6,Doce de Octubre,urbana,5,matematicas,271.0,30.0,67,33,0,0,100,0,False
+2017,305001021520,cent educ la campiña,privado,7,Robledo,urbana,5,lenguaje,356.0,62.0,9,9,46,36,18,82,False
+2017,305001021520,cent educ la campiña,privado,7,Robledo,urbana,5,matematicas,350.0,63.0,18,9,36,36,27,72,False
+2017,305001021821,col gente unida jovenes por la paz-santo domingo,contratacion,1,Popular,urbana,5,lenguaje,277.0,58.0,29,45,27,0,74,27,False
+2017,305001021821,col gente unida jovenes por la paz-santo domingo,contratacion,1,Popular,urbana,5,matematicas,265.0,57.0,53,41,4,2,94,6,False
+2017,305001021821,col gente unida jovenes por la paz-santo domingo,contratacion,1,Popular,urbana,9,lenguaje,328.0,58.0,0,39,55,7,39,62,False
+2017,305001021821,col gente unida jovenes por la paz-santo domingo,contratacion,1,Popular,urbana,9,matematicas,286.0,46.0,19,71,10,0,90,10,False
+2017,305001021881,col milit general pedro nel ospina,privado,10,La Candelaria,urbana,5,lenguaje,315.0,66.0,13,42,24,21,55,45,False
+2017,305001021881,col milit general pedro nel ospina,privado,10,La Candelaria,urbana,5,matematicas,325.0,68.0,26,21,37,16,47,53,False
+2017,305001021881,col milit general pedro nel ospina,privado,10,La Candelaria,urbana,9,lenguaje,308.0,59.0,11,50,36,4,61,40,False
+2017,305001021881,col milit general pedro nel ospina,privado,10,La Candelaria,urbana,9,matematicas,301.0,57.0,21,54,25,0,75,25,False
+2017,305001022089,cent integl momentos felices,privado,4,Aranjuez,urbana,5,lenguaje,369.0,46.0,0,17,17,67,17,84,False
+2017,305001022089,cent integl momentos felices,privado,4,Aranjuez,urbana,5,matematicas,444.0,66.0,0,0,17,83,0,100,True
+2017,305001022135,col coop cacique bitagui,contratacion,1,Popular,urbana,5,lenguaje,328.0,70.0,12,36,27,25,48,52,False
+2017,305001022135,col coop cacique bitagui,contratacion,1,Popular,urbana,5,matematicas,360.0,70.0,19,9,34,39,28,73,False
+2017,305001022135,col coop cacique bitagui,contratacion,1,Popular,urbana,9,lenguaje,292.0,48.0,10,62,24,5,72,29,False
+2017,305001022135,col coop cacique bitagui,contratacion,1,Popular,urbana,9,matematicas,356.0,49.0,0,48,38,14,48,52,False
+2017,305001022232,inst educ barrio olaya herrera,oficial,7,Robledo,urbana,5,lenguaje,282.0,50.0,18,56,20,6,74,26,False
+2017,305001022232,inst educ barrio olaya herrera,oficial,7,Robledo,urbana,5,matematicas,267.0,50.0,62,31,2,5,93,7,False
+2017,305001022232,inst educ barrio olaya herrera,oficial,7,Robledo,urbana,9,lenguaje,266.0,64.0,30,45,24,0,75,24,False
+2017,305001022232,inst educ barrio olaya herrera,oficial,7,Robledo,urbana,9,matematicas,257.0,49.0,51,44,4,1,95,5,False
+2017,305001022291,col el señor col the lord college,privado,14,El Poblado,urbana,9,lenguaje,357.0,44.0,0,17,83,0,17,83,False
+2017,305001022291,col el señor col the lord college,privado,14,El Poblado,urbana,9,matematicas,272.0,79.0,33,50,17,0,83,17,False
+2017,305001022453,cent pedag la magia de aprender,contratacion,3,Manrique,urbana,5,lenguaje,378.0,46.0,0,12,38,50,12,88,False
+2017,305001022453,cent pedag la magia de aprender,contratacion,3,Manrique,urbana,5,matematicas,434.0,49.0,0,0,12,88,0,100,True
+2017,305001022461,col gente unida jovenes por la paz - luz de oriente,contratacion,3,Manrique,urbana,5,lenguaje,302.0,55.0,16,45,30,10,61,40,False
+2017,305001022461,col gente unida jovenes por la paz - luz de oriente,contratacion,3,Manrique,urbana,5,matematicas,268.0,75.0,65,24,5,6,89,11,False
+2017,305001022461,col gente unida jovenes por la paz - luz de oriente,contratacion,3,Manrique,urbana,9,lenguaje,307.0,60.0,6,53,34,6,59,40,False
+2017,305001022461,col gente unida jovenes por la paz - luz de oriente,contratacion,3,Manrique,urbana,9,matematicas,296.0,66.0,22,61,13,5,83,18,False
+2017,305001022470,col lujan,privado,11,Laureles-Estadio,urbana,9,lenguaje,315.0,68.0,0,50,38,13,50,51,False
+2017,305001022470,col lujan,privado,11,Laureles-Estadio,urbana,9,matematicas,284.0,56.0,25,50,25,0,75,25,False
+2017,305001022496,institución educativa pequeña maria,contratacion,1,Popular,urbana,5,lenguaje,398.0,52.0,0,7,33,60,7,93,False
+2017,305001022496,institución educativa pequeña maria,contratacion,1,Popular,urbana,5,matematicas,432.0,62.0,0,7,13,80,7,93,True
+2017,305001022496,institución educativa pequeña maria,contratacion,1,Popular,urbana,9,lenguaje,391.0,45.0,0,0,85,15,0,100,False
+2017,305001022496,institución educativa pequeña maria,contratacion,1,Popular,urbana,9,matematicas,351.0,58.0,0,54,39,8,54,47,False
+2017,305001022518,col combos comunidad educativa de base,contratacion,10,La Candelaria,urbana,5,lenguaje,259.0,51.0,46,46,9,0,92,9,False
+2017,305001022518,col combos comunidad educativa de base,contratacion,10,La Candelaria,urbana,5,matematicas,243.0,46.0,82,18,0,0,100,0,False
+2017,305001022534,col gente unida jovenes por la paz - sede villa cafe,contratacion,16,Belén,urbana,5,lenguaje,351.0,59.0,0,29,38,33,29,71,False
+2017,305001022534,col gente unida jovenes por la paz - sede villa cafe,contratacion,16,Belén,urbana,5,matematicas,347.0,62.0,10,33,33,24,43,57,False
+2017,305001022569,col fundadores en administracion (ac),contratacion,13,San Javier,urbana,5,lenguaje,326.0,58.0,5,35,45,15,40,60,False
+2017,305001022569,col fundadores en administracion (ac),contratacion,13,San Javier,urbana,5,matematicas,311.0,54.0,25,45,15,15,70,30,False
+2017,305001022569,col fundadores en administracion (ac),contratacion,13,San Javier,urbana,9,lenguaje,338.0,56.0,3,27,60,11,30,71,False
+2017,305001022569,col fundadores en administracion (ac),contratacion,13,San Javier,urbana,9,matematicas,310.0,57.0,16,54,30,0,70,30,False
+2017,305001022640,inst educ el bosque,oficial,4,Aranjuez,urbana,5,lenguaje,286.0,56.0,20,55,20,6,75,26,False
+2017,305001022640,inst educ el bosque,oficial,4,Aranjuez,urbana,5,matematicas,262.0,55.0,64,25,9,1,89,10,False
+2017,305001022640,inst educ el bosque,oficial,4,Aranjuez,urbana,9,lenguaje,320.0,50.0,4,47,43,6,51,49,False
+2017,305001022640,inst educ el bosque,oficial,4,Aranjuez,urbana,9,matematicas,296.0,59.0,21,66,9,4,87,13,False
+2017,305001024125,cent educ momo,privado,5,Castilla,urbana,5,lenguaje,317.0,50.0,8,42,42,8,50,50,False
+2017,305001024125,cent educ momo,privado,5,Castilla,urbana,5,matematicas,337.0,60.0,17,33,25,25,50,50,False
+2017,305001024229,corporacion cier,contratacion,60,San Cristóbal,rural,9,lenguaje,268.0,63.0,38,35,28,0,73,28,False
+2017,305001024229,corporacion cier,contratacion,60,San Cristóbal,rural,9,matematicas,235.0,50.0,62,38,0,0,100,0,False
+2017,305001024236,centro educativo hogar jesús redentor,contratacion,6,Doce de Octubre,urbana,5,lenguaje,327.0,60.0,11,31,42,16,42,58,False
+2017,305001024236,centro educativo hogar jesús redentor,contratacion,6,Doce de Octubre,urbana,5,matematicas,318.0,68.0,30,30,24,17,60,41,False
+2017,305001024393,cent educ paraisos de color,privado,4,Aranjuez,urbana,5,lenguaje,404.0,57.0,0,7,20,73,7,93,False
+2017,305001024393,cent educ paraisos de color,privado,4,Aranjuez,urbana,5,matematicas,411.0,64.0,0,13,20,67,13,87,True
+2017,305001024419,col antares,privado,7,Robledo,urbana,5,lenguaje,284.0,78.0,23,50,15,12,73,27,False
+2017,305001024419,col antares,privado,7,Robledo,urbana,5,matematicas,252.0,56.0,69,19,12,0,88,12,False
+2017,305001024419,col antares,privado,7,Robledo,urbana,9,lenguaje,315.0,67.0,12,38,43,7,50,50,False
+2017,305001024419,col antares,privado,7,Robledo,urbana,9,matematicas,277.0,65.0,38,48,12,2,86,14,False
+2017,305001024569,col ciencia y vida,privado,10,La Candelaria,urbana,5,lenguaje,344.0,65.0,4,28,48,20,32,68,False
+2017,305001024569,col ciencia y vida,privado,10,La Candelaria,urbana,5,matematicas,320.0,62.0,28,28,32,12,56,44,False
+2017,305001024569,col ciencia y vida,privado,10,La Candelaria,urbana,9,lenguaje,337.0,66.0,7,30,48,15,37,63,False
+2017,305001024569,col ciencia y vida,privado,10,La Candelaria,urbana,9,matematicas,309.0,83.0,33,37,22,7,70,29,False
+2017,305001025118,cent educ sol y luna,privado,4,Aranjuez,urbana,5,lenguaje,395.0,23.0,0,0,35,65,0,100,False
+2017,305001025118,cent educ sol y luna,privado,4,Aranjuez,urbana,5,matematicas,382.0,63.0,9,9,13,70,18,83,False
+2017,305001025185,col basico camino de paz,contratacion,8,Villa Hermosa,urbana,5,lenguaje,305.0,61.0,10,57,19,14,67,33,False
+2017,305001025185,col basico camino de paz,contratacion,8,Villa Hermosa,urbana,5,matematicas,300.0,84.0,55,17,10,17,72,27,False
+2017,305001025185,col basico camino de paz,contratacion,8,Villa Hermosa,urbana,9,lenguaje,312.0,63.0,9,53,31,7,62,38,False
+2017,305001025185,col basico camino de paz,contratacion,8,Villa Hermosa,urbana,9,matematicas,286.0,66.0,33,50,12,5,83,17,False
+2017,305001025487,cent educ caicedo,privado,8,Villa Hermosa,urbana,5,lenguaje,373.0,57.0,0,18,36,46,18,82,False
+2017,305001025487,cent educ caicedo,privado,8,Villa Hermosa,urbana,5,matematicas,328.0,69.0,18,27,27,27,45,54,False
+2017,305001025592,colegio empresarial,contratacion,80,San Antonio de Prado,rural,5,lenguaje,345.0,68.0,8,27,35,31,35,66,False
+2017,305001025592,colegio empresarial,contratacion,80,San Antonio de Prado,rural,5,matematicas,331.0,75.0,27,26,26,21,53,47,False
+2017,305001025592,colegio empresarial,contratacion,80,San Antonio de Prado,rural,9,lenguaje,370.0,56.0,1,13,66,21,14,87,False
+2017,305001025592,colegio empresarial,contratacion,80,San Antonio de Prado,rural,9,matematicas,352.0,68.0,5,45,37,13,50,50,False
+2017,305001025606,cibercolegio ucn,contratacion,50,Palmitas,rural,5,lenguaje,365.0,66.0,6,19,36,38,25,74,False
+2017,305001025606,cibercolegio ucn,contratacion,50,Palmitas,rural,5,matematicas,342.0,67.0,17,32,21,30,49,51,False
+2017,305001025606,cibercolegio ucn,contratacion,50,Palmitas,rural,9,lenguaje,355.0,56.0,5,11,73,11,16,84,False
+2017,305001025606,cibercolegio ucn,contratacion,50,Palmitas,rural,9,matematicas,341.0,86.0,11,46,27,16,57,43,False
+2017,305001025622,cent educ nuevo amanecer,contratacion,3,Manrique,urbana,5,lenguaje,390.0,47.0,0,2,48,50,2,98,False
+2017,305001025622,cent educ nuevo amanecer,contratacion,3,Manrique,urbana,5,matematicas,417.0,52.0,0,2,23,75,2,98,True
+2017,305001025711,cent educ revivir,privado,2,Santa Cruz,urbana,5,lenguaje,323.0,65.0,18,14,59,9,32,68,False
+2017,305001025711,cent educ revivir,privado,2,Santa Cruz,urbana,5,matematicas,332.0,43.0,14,27,50,9,41,59,False
+2017,305001025711,cent educ revivir,privado,2,Santa Cruz,urbana,9,lenguaje,317.0,41.0,0,63,38,0,63,38,False
+2017,305001025711,cent educ revivir,privado,2,Santa Cruz,urbana,9,matematicas,264.0,53.0,38,63,0,0,101,0,False
+2017,305001025819,col cent fraternal cristiano,privado,10,La Candelaria,urbana,5,lenguaje,353.0,54.0,0,14,57,29,14,86,False
+2017,305001025819,col cent fraternal cristiano,privado,10,La Candelaria,urbana,5,matematicas,315.0,48.0,29,43,14,14,72,28,False
+2017,305001025819,col cent fraternal cristiano,privado,10,La Candelaria,urbana,9,lenguaje,357.0,65.0,0,27,60,13,27,73,False
+2017,305001025819,col cent fraternal cristiano,privado,10,La Candelaria,urbana,9,matematicas,344.0,68.0,13,40,33,13,53,46,False
+2017,305001025886,c.e. mi segundo hogar,privado,6,Doce de Octubre,urbana,5,lenguaje,301.0,47.0,11,52,33,4,63,37,False
+2017,305001025886,c.e. mi segundo hogar,privado,6,Doce de Octubre,urbana,5,matematicas,288.0,56.0,52,27,13,7,79,20,False
+2017,305001026335,colegio básico santa maria de la cruz,contratacion,3,Manrique,urbana,5,lenguaje,308.0,67.0,12,41,35,12,53,47,False
+2017,305001026335,colegio básico santa maria de la cruz,contratacion,3,Manrique,urbana,5,matematicas,299.0,44.0,41,29,29,0,70,29,False
+2017,305001026343,colegio luis amigo y ferrer,contratacion,7,Robledo,urbana,5,lenguaje,270.0,51.0,37,42,21,0,79,21,False
+2017,305001026343,colegio luis amigo y ferrer,contratacion,7,Robledo,urbana,5,matematicas,239.0,66.0,68,21,11,0,89,11,False
+2017,305001026343,colegio luis amigo y ferrer,contratacion,7,Robledo,urbana,9,lenguaje,240.0,50.0,57,33,10,0,90,10,True
+2017,305001026343,colegio luis amigo y ferrer,contratacion,7,Robledo,urbana,9,matematicas,227.0,39.0,71,29,0,0,100,0,False
+2017,405001013912,esc popular eucaristica santa angela,contratacion,60,San Cristóbal,rural,5,lenguaje,291.0,69.0,27,46,18,9,73,27,False
+2017,405001013912,esc popular eucaristica santa angela,contratacion,60,San Cristóbal,rural,5,matematicas,283.0,54.0,46,36,9,9,82,18,False
+2017,405001016946,col coop san antonio de prado (ac),contratacion,80,San Antonio de Prado,rural,5,lenguaje,324.0,66.0,7,46,27,20,53,47,False
+2017,405001016946,col coop san antonio de prado (ac),contratacion,80,San Antonio de Prado,rural,5,matematicas,319.0,69.0,33,27,20,20,60,40,False
+2017,405001016946,col coop san antonio de prado (ac),contratacion,80,San Antonio de Prado,rural,9,lenguaje,359.0,58.0,0,21,62,18,21,80,False
+2017,405001016946,col coop san antonio de prado (ac),contratacion,80,San Antonio de Prado,rural,9,matematicas,364.0,66.0,9,32,35,24,41,59,False
