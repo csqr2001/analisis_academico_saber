@@ -15,7 +15,7 @@
 
 - Carpeta `src/` con los cinco pasos del ACA 3, ficha del modelo, tiempos por modelo, equipo de ejecución y `src/verificar_repositorio.py`.
 - Paso 5, `src/05_friedman_niveles_estabilidad.py`: prueba de Friedman con post hoc de Nemenyi y diagrama de diferencia crítica, niveles de 5.° y 9.°, error por subgrupo y estabilidad por semilla. No modifica los resultados de los demás pasos.
-- Tablero interactivo en `dashboard/Tablero_Saber_Medellin.pbix`, con sus datos en Excel.
+- Tablero interactivo de siete páginas en `dashboard/Tablero_Saber_Medellin.pbix`, con su guía, el código de construcción y la verificación de 123 cifras.
 - `LICENSE` nombra a los cuatro integrantes del equipo.
 - Decisiones 15 a 21 en la bitácora.
 

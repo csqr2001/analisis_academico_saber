@@ -1,0 +1,124 @@
+﻿origen_word,indicador,valor_datos,valor_word,coincide
+Tabla 6,Registros,1378.0,1378.0,True
+Tabla 13,Colegios,370.0,370.0,True
+Tabla 11,lenguaje 5.° n,360.0,360.0,True
+Tabla 11,lenguaje 5.° Media,319.05833333333334,319.1,True
+Tabla 11,lenguaje 5.° DE,34.29585253923217,34.3,True
+Tabla 11,lenguaje 5.° Mín.,259.0,259.0,True
+Tabla 11,lenguaje 5.° Q1,293.0,293.0,True
+Tabla 11,lenguaje 5.° Mediana,312.0,312.0,True
+Tabla 11,lenguaje 5.° Q3,338.25,338.2,True
+Tabla 11,lenguaje 5.° Máx.,444.0,444.0,True
+Tabla 11,matemáticas 5.° n,360.0,360.0,True
+Tabla 11,matemáticas 5.° Media,298.15833333333336,298.2,True
+Tabla 11,matemáticas 5.° DE,39.62167800192241,39.6,True
+Tabla 11,matemáticas 5.° Mín.,227.0,227.0,True
+Tabla 11,matemáticas 5.° Q1,269.75,269.8,True
+Tabla 11,matemáticas 5.° Mediana,291.0,291.0,True
+Tabla 11,matemáticas 5.° Q3,315.25,315.2,True
+Tabla 11,matemáticas 5.° Máx.,444.0,444.0,True
+Tabla 11,lenguaje 9.° n,329.0,329.0,True
+Tabla 11,lenguaje 9.° Media,328.51063829787233,328.5,True
+Tabla 11,lenguaje 9.° DE,31.746529134557903,31.7,True
+Tabla 11,lenguaje 9.° Mín.,240.0,240.0,True
+Tabla 11,lenguaje 9.° Q1,308.0,308.0,True
+Tabla 11,lenguaje 9.° Mediana,323.0,323.0,True
+Tabla 11,lenguaje 9.° Q3,345.0,345.0,True
+Tabla 11,lenguaje 9.° Máx.,436.0,436.0,True
+Tabla 11,matemáticas 9.° n,329.0,329.0,True
+Tabla 11,matemáticas 9.° Media,311.629179331307,311.6,True
+Tabla 11,matemáticas 9.° DE,41.13892139188708,41.1,True
+Tabla 11,matemáticas 9.° Mín.,227.0,227.0,True
+Tabla 11,matemáticas 9.° Q1,285.0,285.0,True
+Tabla 11,matemáticas 9.° Mediana,301.0,301.0,True
+Tabla 11,matemáticas 9.° Q3,329.0,329.0,True
+Tabla 11,matemáticas 9.° Máx.,496.0,496.0,True
+Tabla 12,lenguaje 5.° insuficiente,11.963888888888889,12.0,True
+Tabla 12,lenguaje 5.° minimo,40.375,40.4,True
+Tabla 12,lenguaje 5.° satisfactorio,30.15,30.2,True
+Tabla 12,lenguaje 5.° avanzado,17.67222222222222,17.7,True
+Tabla 12,matemáticas 5.° insuficiente,43.76111111111111,43.8,True
+Tabla 12,matemáticas 5.° minimo,28.25,28.2,True
+Tabla 12,matemáticas 5.° satisfactorio,15.441666666666666,15.4,True
+Tabla 12,matemáticas 5.° avanzado,12.655555555555555,12.7,True
+Tabla 12,lenguaje 9.° insuficiente,7.325227963525836,7.3,True
+Tabla 12,lenguaje 9.° minimo,34.735562310030396,34.7,True
+Tabla 12,lenguaje 9.° satisfactorio,48.20668693009119,48.2,True
+Tabla 12,lenguaje 9.° avanzado,9.924012158054712,9.9,True
+Tabla 12,matemáticas 9.° insuficiente,20.832826747720365,20.8,True
+Tabla 12,matemáticas 9.° minimo,50.44984802431611,50.4,True
+Tabla 12,matemáticas 9.° satisfactorio,21.069908814589667,21.1,True
+Tabla 12,matemáticas 9.° avanzado,7.756838905775076,7.8,True
+Tabla 13,Colegios oficial urbana,195.0,195.0,True
+Tabla 13,Colegios oficial rural,33.0,33.0,True
+Tabla 13,Colegios privado urbana,103.0,103.0,True
+Tabla 13,Colegios privado rural,2.0,2.0,True
+Tabla 13,Colegios contratacion urbana,32.0,32.0,True
+Tabla 13,Colegios contratacion rural,5.0,5.0,True
+Tabla 16,Mediana lenguaje 5.° oficial,302.0,302.0,True
+Tabla 16,Mediana lenguaje 5.° contratacion,324.0,324.0,True
+Tabla 16,Mediana lenguaje 5.° privado,353.0,353.0,True
+Tabla 16,Mediana matemáticas 5.° oficial,279.0,279.0,True
+Tabla 16,Mediana matemáticas 5.° contratacion,304.0,304.0,True
+Tabla 16,Mediana matemáticas 5.° privado,335.0,335.0,True
+Tabla 16,Mediana lenguaje 9.° oficial,315.0,315.0,True
+Tabla 16,Mediana lenguaje 9.° contratacion,333.0,333.0,True
+Tabla 16,Mediana lenguaje 9.° privado,359.0,359.0,True
+Tabla 16,Mediana matemáticas 9.° oficial,292.0,292.0,True
+Tabla 16,Mediana matemáticas 9.° contratacion,320.0,320.0,True
+Tabla 16,Mediana matemáticas 9.° privado,345.0,345.0,True
+Tabla 29,Brecha privado - oficial 5.°,51.30012514525788,51.3,True
+Tabla 29,Brecha privado - oficial 9.°,45.502732826063664,45.5,True
+Tabla 29,"Urbana - rural, todos",16.8125,16.81,True
+Tabla 29,"Urbana - rural, solo oficiales",4.7153846153846075,4.72,True
+Tabla 29,5.°: privado frente a oficial: diferencia_puntos,51.30012514525788,51.3,True
+Tabla 29,5.°: privado frente a oficial: IC95_inf,44.31898855814785,44.32,True
+Tabla 29,5.°: privado frente a oficial: IC95_sup,58.291696835612775,58.29,True
+Tabla 29,9.°: privado frente a oficial: diferencia_puntos,45.502732826063664,45.5,True
+Tabla 29,9.°: privado frente a oficial: IC95_inf,38.49366359447006,38.49,True
+Tabla 29,9.°: privado frente a oficial: IC95_sup,52.56182349158716,52.56,True
+Tabla 29,"Urbana frente a rural, todos los colegios: diferencia_puntos",16.8125,16.81,True
+Tabla 29,"Urbana frente a rural, todos los colegios: IC95_inf",9.00302083333333,9.0,True
+Tabla 29,"Urbana frente a rural, todos los colegios: IC95_sup",24.46335227272724,24.46,True
+Tabla 29,"Urbana frente a rural, solo oficiales: diferencia_puntos",4.715384615384608,4.72,True
+Tabla 29,"Urbana frente a rural, solo oficiales: IC95_inf",-1.911655011655,-1.91,True
+Tabla 29,"Urbana frente a rural, solo oficiales: IC95_sup",11.098199300699294,11.1,True
+Figura 7,Lenguaje El Poblado,370.375,370.4,True
+Figura 7,Lenguaje Laureles-Estadio,369.6,369.6,True
+Figura 7,Lenguaje Altavista,298.3333333333333,298.3,True
+Figura 7,Lenguaje Villa Hermosa,301.0,301.0,True
+Figura 7,Lenguaje San Cristóbal,301.25,301.2,True
+Figura 6,% bajos lenguaje 5.° oficial,62.69469026548673,62.7,True
+Figura 6,% bajos lenguaje 5.° privado,30.31313131313131,30.3,True
+Figura 6,% bajos lenguaje 5.° contratacion,47.77142857142857,47.8,True
+Figura 6,% bajos lenguaje 9.° oficial,49.857142857142854,49.9,True
+Figura 6,% bajos lenguaje 9.° privado,23.046511627906977,23.0,True
+Figura 6,% bajos lenguaje 9.° contratacion,39.88461538461539,39.9,True
+Apartado 11.3,% bajos matemáticas 5.°,72.0111111111111,72.0,True
+Apartado 11.3,% a menos de 25 puntos,73.29462989840349,73.3,True
+Apartado 10.3,Percentil 90 del error absoluto,40.375717399864584,40.0,True
+Tabla 24,Línea base (media del grado) RMSE_mean,32.9507,32.95,True
+Tabla 24,Línea base (media del grado) MAE_mean,26.0916,26.09,True
+Tabla 24,Línea base (media del grado) R2_mean,-0.0086,-0.009,True
+Tabla 24,Regresión lineal múltiple RMSE_mean,24.9238,24.92,True
+Tabla 24,Regresión lineal múltiple MAE_mean,19.2824,19.28,True
+Tabla 24,Regresión lineal múltiple R2_mean,0.4138,0.414,True
+Tabla 24,Bosque aleatorio RMSE_mean,24.708,24.71,True
+Tabla 24,Bosque aleatorio MAE_mean,19.1656,19.17,True
+Tabla 24,Bosque aleatorio R2_mean,0.4235,0.424,True
+Tabla 24,LightGBM RMSE_mean,24.5956,24.6,True
+Tabla 24,LightGBM MAE_mean,19.0826,19.08,True
+Tabla 24,LightGBM R2_mean,0.4281,0.428,True
+Tabla 24,Red neuronal MLP RMSE_mean,25.1041,25.1,True
+Tabla 24,Red neuronal MLP MAE_mean,19.3817,19.38,True
+Tabla 24,Red neuronal MLP R2_mean,0.4021,0.402,True
+Tabla 28,LightGBM RMSE IC inferior,22.5689751386077,22.57,True
+Tabla 28,LightGBM RMSE IC superior,26.62230312415127,26.62,True
+Tabla 26,Sin sector,4.6583928118016695,4.66,True
+Tabla 26,Sin comuna,0.9369134050172282,0.94,True
+Tabla 26,Sin grado,0.5200602626993437,0.52,True
+Tabla 26,Sin zona,0.0,0.0,True
+Tabla 26,Sin variables creadas,0.4020985705997206,0.4,True
+Figura 17,Permutación sector,9.152108821637931,9.15,True
+Figura 17,Permutación comuna,3.138783666295237,3.14,True
+Figura 17,Permutación grado,1.0342059768923757,1.03,True

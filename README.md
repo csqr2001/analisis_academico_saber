@@ -39,7 +39,7 @@ Los cuatro modelos superan a la línea base, pero entre ellos no hay diferencias
 ├── docs/               bitácora de decisiones, diccionario de datos y registro del ETL
 │   ├── entorno_aca2/          librerías del entorno de Colab del ACA 2
 │   └── registros_ejecucion/   registro y tiempos de la ejecución original del 16/12/2026
-├── dashboard/          tablero de Power BI (.pbix) y el Excel que lo alimenta
+├── dashboard/          tablero de Power BI (.pbix), su guía y los archivos con los que se construyó
 ├── notebooks/          los tres cuadernos, ejecutados y con resultados visibles
 ├── src/                cinco pasos del ACA 3, módulo común y verificación
 ├── models/             modelo final y su ficha
@@ -48,7 +48,7 @@ Los cuatro modelos superan a la línea base, pero entre ellos no hay diferencias
     ├── experimentos/   registro de entrenamientos de los pasos 1 y 3
     ├── tables/         tablas del ACA 3
     ├── figures/        figuras del ACA 3
-    ├── tablero/        tablas para Power BI
+    ├── tablero/        indicadores del paso 4
     └── tiempos/        duración y equipo de la última ejecución de cada paso
 ```
 
@@ -95,7 +95,7 @@ pip install -r requirements.txt
 | Paso 1 | `src/01_modelado_optuna.py` | Base limpia | `results/experimentos/paso1_comparacion.csv`, `results/metricas_por_particion.csv`, `results/predicciones_oof.csv`, `results/optuna_trials.csv` |
 | Paso 2 | `src/02_pruebas_estadisticas.py` | Paso 1 | Tablas estadísticas y figuras 9, 11 y 12 |
 | Paso 3 | `src/03_modelo_final_shap_ablacion.py` | Pasos 1 y 2 | `results/experimentos/paso3_ablacion_y_modelo_final.csv`, ablación, SHAP y `models/modelo_final_lgbm.joblib` |
-| Paso 4 | `src/04_tablero.py` | Pasos 2 y 3 | `results/tablero/`, que alimenta el tablero de Power BI |
+| Paso 4 | `src/04_tablero.py` | Pasos 2 y 3 | `results/tablero/`, con los indicadores de la tabla 30 |
 | Paso 5 | `src/05_friedman_niveles_estabilidad.py` | Pasos 1 y 2 | Friedman con Nemenyi, niveles de 5.° y 9.°, error por subgrupo y estabilidad por semilla |
 
 Para correr los cinco pasos y la revisión final: `bash run_all.sh`. El cuaderno `notebooks/ACA3_Saber59_Medellin.ipynb` ejecuta los mismos cinco pasos y muestra todos los resultados; se puede abrir desde la raíz o desde `notebooks/`.
@@ -163,7 +163,7 @@ La numeración es la del documento del ACA 3. «Celda [n]» es el número de eje
 
 **Otras tablas de apoyo del apartado 10.3:** `results/tables/error_y_niveles.csv` y `results/tables/matriz_bandas_9.csv`, generadas por `src/02_pruebas_estadisticas.py`.
 
-**Tablero de Power BI.** `dashboard/Tablero_Saber_Medellin.pbix` se abre con Power BI Desktop. Tiene filtros de grado, área, sector, zona y comuna, cuatro indicadores y cinco gráficas. Los datos van incluidos en el archivo; vienen de `dashboard/Datos_tablero_PowerBI.xlsx`, que prepara `src/preparar_datos_powerbi.py` después del paso 4. Al elegir matemáticas, la gráfica de puntaje real y predicho y el indicador de aciertos quedan vacíos, porque el modelo solo se entrenó con lenguaje. La gráfica de SHAP describe el modelo completo y no cambia con los filtros.
+**Tablero de Power BI.** `dashboard/Tablero_Saber_Medellin.pbix` se abre con Power BI Desktop. Tiene siete páginas: Resumen, Grados y áreas, Sector y zona, Comunas, Instituciones, Modelo predictivo y Notas. Lleva dentro una copia exacta de la base limpia y de siete tablas de `results/tables/`, así que no necesita otros archivos. La guía de uso y la definición de cada medida están en `dashboard/Guia_tablero.pdf`. En `dashboard/auxiliares/` están el código con el que se construyó (`construir_tablero.py` y `modelo.py`), el proyecto en archivos de texto (`proyecto_pbip.zip`) y la verificación: `dashboard/auxiliares/verificacion_cifras.csv` compara 123 cifras del tablero con las del documento y todas coinciden.
 
 **Análisis complementarios.** Los genera `src/05_friedman_niveles_estabilidad.py`:
 
@@ -198,7 +198,7 @@ La numeración es la del documento del ACA 3. «Celda [n]» es el número de eje
 | Figura 15 | Dependencia SHAP | `src/03_modelo_final_shap_ablacion.py` | `results/figures/figura_shap_dependencia.png` |
 | Figura 16 | SHAP en tres casos individuales | `src/03_modelo_final_shap_ablacion.py` | `results/figures/figura_shap_casos.png` |
 | Figura 17 | SHAP y permutación | `src/03_modelo_final_shap_ablacion.py` | `results/figures/figura_shap_vs_permutacion.png` |
-| Figura 18 | Tablero exploratorio en Power BI | Captura de `dashboard/Tablero_Saber_Medellin.pbix` | `dashboard/Captura_tablero.png` |
+| Figura 18 | Tablero exploratorio en Power BI | Capturas de `dashboard/Tablero_Saber_Medellin.pbix` | `dashboard/Captura_tablero.png` y `dashboard/Captura_modelo.png` |
 | Figura 19 | Diagrama de diferencia crítica de Nemenyi | `src/05_friedman_niveles_estabilidad.py` | `results/figures/figura_diferencia_critica.png` |
 | Figura 20 | Puntajes de 5.° y 9.° frente a los cortes de nivel | `src/05_friedman_niveles_estabilidad.py` | `results/figures/figura_error_niveles_5_y_9.png` |
 

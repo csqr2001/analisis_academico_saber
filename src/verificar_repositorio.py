@@ -232,8 +232,8 @@ abl = pd.read_csv(TAB / "ablacion.csv", index_col=0)
 revisar("La ablación parte del mismo LightGBM de la comparación",
         np.isclose(abl.RMSE_medio["Modelo completo"], resumen.RMSE_mean["LightGBM"], atol=1e-4))
 
-revisar("Están el tablero de Power BI y sus datos",
-        all((RAIZ / "dashboard" / f).exists() for f in ("Tablero_Saber_Medellin.pbix", "Datos_tablero_PowerBI.xlsx")))
+revisar("Están el tablero de Power BI, su guía y su verificación",
+        all((RAIZ / "dashboard" / f).exists() for f in ("Tablero_Saber_Medellin.pbix", "Guia_tablero.pdf", "auxiliares/verificacion_cifras.csv")))
 fr = pd.read_csv(TAB / "friedman_nemenyi.csv").iloc[0]
 rangos = pd.read_csv(RES / "metricas_por_particion.csv").pivot(index=["repeticion", "particion"], columns="modelo", values="RMSE")
 rangos = rangos.rank(axis=1).mean()
