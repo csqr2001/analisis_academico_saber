@@ -1,0 +1,6 @@
+modelo,RMSE_mean,RMSE_std,MAE_mean,MAE_std,R2_mean,R2_std,rango_medio,mejora_vs_base_%,particiones_que_gana_a_base
+Línea base (media del grado),32.9507,3.7606,26.0916,2.7297,-0.0086,0.0466,5.0,0.0,0
+Regresión lineal múltiple,24.9238,2.8552,19.2824,2.0807,0.4138,0.1077,2.82,24.3604,50
+Bosque aleatorio,24.708,2.6417,19.1656,1.9749,0.4235,0.1043,2.36,25.0153,50
+LightGBM,24.5956,2.7851,19.0826,2.0901,0.4281,0.1094,2.22,25.3563,50
+Red neuronal MLP,25.1041,2.874,19.3817,2.1976,0.4021,0.1284,2.6,23.8131,50

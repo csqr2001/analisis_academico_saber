@@ -1,0 +1,4 @@
+Tiempos medidos en la ejecución original del 16/12/2026 (segundos)
+paso1_total=629.4
+paso3_ablacion=8.0
+paso3_optuna_y_modelo_final=8.9

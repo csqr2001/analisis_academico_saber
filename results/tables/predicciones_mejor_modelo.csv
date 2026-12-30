@@ -1,0 +1,690 @@
+codigo_dane,establecimiento_educativo,grado,sector_educativo,nombre_comuna,zona,puntaje_promedio,pred,residuo
+105001000001,inst educ jose maria velaz,5,oficial,Santa Cruz,urbana,312.0,298.55822928024884,13.441770719751162
+105001000001,inst educ jose maria velaz,9,oficial,Santa Cruz,urbana,310.0,308.0450753762731,1.9549246237269244
+105001000043,inst educ barrio santa cruz,5,oficial,Santa Cruz,urbana,286.0,300.00722955045,-14.007229550450006
+105001000043,inst educ barrio santa cruz,9,oficial,Santa Cruz,urbana,290.0,309.5012228216083,-19.50122282160828
+105001000132,inst educ jose maria bernal,5,oficial,Belén,urbana,315.0,309.49919216880227,5.500807831197733
+105001000132,inst educ jose maria bernal,9,oficial,Belén,urbana,351.0,320.1564336546823,30.843566345317697
+105001000141,inst educ camilo torres restrepo,5,oficial,Aranjuez,urbana,311.0,307.1793307818403,3.8206692181597077
+105001000141,inst educ camilo torres restrepo,9,oficial,Aranjuez,urbana,317.0,322.1022296244382,-5.102229624438223
+105001000167,col la pastora-en administracion (ac),5,contratacion,Popular,urbana,330.0,326.17392945342453,3.8260705465754654
+105001000175,inst educ gabriel restrepo moreno,5,oficial,Manrique,urbana,304.0,298.53070518327155,5.46929481672845
+105001000175,inst educ gabriel restrepo moreno,9,oficial,Manrique,urbana,287.0,308.1105754187773,-21.110575418777273
+105001000205,inst educ san agustin,5,oficial,Aranjuez,urbana,269.0,309.15566555321755,-40.155665553217545
+105001000205,inst educ san agustin,9,oficial,Aranjuez,urbana,323.0,322.18796107905223,0.8120389209477707
+105001000256,inst educ hector abad gomez,5,oficial,La Candelaria,urbana,299.0,308.145589544436,-9.145589544436007
+105001000256,inst educ hector abad gomez,9,oficial,La Candelaria,urbana,313.0,320.5431408452276,-7.543140845227583
+105001000353,inst educ juan de la cruz posada,5,oficial,Villa Hermosa,urbana,318.0,296.94882678724707,21.05117321275293
+105001000353,inst educ juan de la cruz posada,9,oficial,Villa Hermosa,urbana,325.0,306.351998984161,18.648001015838986
+105001000396,inst educ jose acevedo y gomez,5,oficial,Guayabal,urbana,299.0,312.64730134317017,-13.64730134317017
+105001000396,inst educ jose acevedo y gomez,9,oficial,Guayabal,urbana,302.0,323.61716927965364,-21.617169279653638
+105001000418,inst educ la milagrosa,5,oficial,Buenos Aires,urbana,330.0,309.4343604581744,20.56563954182559
+105001000418,inst educ la milagrosa,9,oficial,Buenos Aires,urbana,291.0,321.70593117243845,-30.705931172438454
+105001000485,inst educ la salle de campoamor,5,oficial,Guayabal,urbana,317.0,313.52914983104904,3.4708501689509603
+105001000485,inst educ la salle de campoamor,9,oficial,Guayabal,urbana,336.0,321.7113221669909,14.288677833009103
+105001000493,inst educ ramon giraldo ceballos,5,oficial,Belén,urbana,288.0,313.4345197489191,-25.434519748919115
+105001000493,inst educ ramon giraldo ceballos,9,oficial,Belén,urbana,305.0,323.06683494853786,-18.06683494853786
+105001000566,inst educ caracas,5,oficial,Villa Hermosa,urbana,309.0,298.5215186587954,10.4784813412046
+105001000566,inst educ caracas,9,oficial,Villa Hermosa,urbana,299.0,308.0791514594406,-9.079151459440595
+105001000621,inst educ escuela normal superior de medellin,5,oficial,Villa Hermosa,urbana,303.0,297.0521701478642,5.947829852135783
+105001000621,inst educ escuela normal superior de medellin,9,oficial,Villa Hermosa,urbana,345.0,304.5762848674775,40.42371513252249
+105001000795,inst educ alfredo cock arango,5,oficial,Doce de Octubre,urbana,316.0,303.56602589263565,12.43397410736435
+105001000795,inst educ alfredo cock arango,9,oficial,Doce de Octubre,urbana,309.0,311.77209407558587,-2.772094075585869
+105001000809,inst educ perpetuo socorro,5,oficial,San Javier,urbana,296.0,295.1578095031626,0.8421904968374179
+105001000809,inst educ perpetuo socorro,9,oficial,San Javier,urbana,318.0,305.1361691062508,12.863830893749196
+105001000841,inst educ jesus maria - el rosal,5,oficial,Castilla,urbana,359.0,309.85116721416404,49.148832785835964
+105001000841,inst educ jesus maria - el rosal,9,oficial,Castilla,urbana,359.0,325.6561348632978,33.34386513670222
+105001000868,inst educ republica de venezuela,5,oficial,Belén,urbana,292.0,313.0830852345928,-21.083085234592772
+105001000868,inst educ republica de venezuela,9,oficial,Belén,urbana,327.0,322.6345562674561,4.365443732543895
+105001000876,i.e. javiera londoño-sevilla,5,oficial,Aranjuez,urbana,309.0,308.29762350105517,0.7023764989448296
+105001000876,i.e. javiera londoño-sevilla,9,oficial,Aranjuez,urbana,336.0,321.76945523487024,14.230544765129764
+105001000931,inst educ diego echavarria misas,5,oficial,Castilla,urbana,322.0,305.8573587294187,16.142641270581294
+105001000931,inst educ diego echavarria misas,9,oficial,Castilla,urbana,335.0,323.22731419054725,11.772685809452753
+105001000981,inst educ gilberto alzate avendaño,5,oficial,Aranjuez,urbana,290.0,309.99565466477196,-19.995654664771962
+105001000981,inst educ gilberto alzate avendaño,9,oficial,Aranjuez,urbana,317.0,322.6414491011194,-5.641449101119406
+105001000990,inst educ gonzalo restrepo jaramillo,5,oficial,Buenos Aires,urbana,321.0,310.1295143004443,10.870485699555672
+105001000990,inst educ gonzalo restrepo jaramillo,9,oficial,Buenos Aires,urbana,316.0,320.83463684557603,-4.8346368455760285
+105001001023,inst educ antonio ricaurte,5,oficial,Belén,urbana,295.0,311.6553145383684,-16.655314538368373
+105001001023,inst educ antonio ricaurte,9,oficial,Belén,urbana,309.0,323.39167826083997,-14.391678260839967
+105001001121,inst educ jose roberto vasquez,5,oficial,Manrique,urbana,283.0,295.15634543778464,-12.156345437784637
+105001001121,inst educ jose roberto vasquez,9,oficial,Manrique,urbana,314.0,303.7224855768495,10.277514423150478
+105001001155,inst educ san juan bautista de la salle,5,oficial,Manrique,urbana,309.0,295.95053600511784,13.04946399488216
+105001001155,inst educ san juan bautista de la salle,9,oficial,Manrique,urbana,305.0,305.0934935716167,-0.09349357161670468
+105001001163,inst educ la asuncion,5,oficial,Santa Cruz,urbana,328.0,302.29760181623885,25.702398183761147
+105001001163,inst educ la asuncion,9,oficial,Santa Cruz,urbana,348.0,311.1100300853351,36.8899699146649
+105001001198,inst educ aures,5,oficial,Robledo,urbana,285.0,309.0662402725351,-24.066240272535083
+105001001198,inst educ aures,9,oficial,Robledo,urbana,306.0,319.44458230916615,-13.444582309166151
+105001001236,i.e. montecarlo guillermo gaviria correa,5,oficial,Manrique,urbana,283.0,298.3927952661242,-15.39279526612421
+105001001236,i.e. montecarlo guillermo gaviria correa,9,oficial,Manrique,urbana,286.0,309.72178239130335,-23.72178239130335
+105001001252,inst educ cristobal colon,5,oficial,La América,urbana,308.0,309.61555249036667,-1.6155524903666674
+105001001252,inst educ cristobal colon,9,oficial,La América,urbana,325.0,317.77053719008927,7.2294628099107285
+105001001279,inst educ ciro mendia,5,oficial,Santa Cruz,urbana,303.0,301.06657538687114,1.9334246131288637
+105001001279,inst educ ciro mendia,9,oficial,Santa Cruz,urbana,289.0,310.31593142400806,-21.315931424008056
+105001001317,inst educ madre maria mazarello,5,oficial,Buenos Aires,urbana,350.0,308.9516460475197,41.048353952480284
+105001001317,inst educ madre maria mazarello,9,oficial,Buenos Aires,urbana,362.0,320.16168542170453,41.83831457829547
+105001001368,inst educ alvaro marin velasco,5,oficial,Manrique,urbana,342.0,297.20852015641987,44.791479843580134
+105001001368,inst educ alvaro marin velasco,9,oficial,Manrique,urbana,318.0,307.71960514036675,10.280394859633248
+105001001473,inst educ manuela beltran,5,oficial,Manrique,urbana,282.0,296.210872639874,-14.210872639874026
+105001001473,inst educ manuela beltran,9,oficial,Manrique,urbana,298.0,306.45674437069886,-8.456744370698857
+105001001490,inst educ lola gonzalez,5,oficial,La América,urbana,337.0,309.7375400714308,27.26245992856923
+105001001490,inst educ lola gonzalez,9,oficial,La América,urbana,319.0,319.634621902761,-0.6346219027610118
+105001001562,inst educ javiera londoño,5,oficial,La Candelaria,urbana,325.0,309.06364874506704,15.936351254932958
+105001001562,inst educ javiera londoño,9,oficial,La Candelaria,urbana,351.0,320.89984356145516,30.100156438544843
+105001001635,inst educ yermo y parres,5,oficial,Belén,urbana,329.0,308.98617105845324,20.013828941546763
+105001001635,inst educ yermo y parres,9,oficial,Belén,urbana,337.0,319.8488462752874,17.15115372471257
+105001001651,inst educ jose celestino mutis,5,oficial,Villa Hermosa,urbana,310.0,297.45575379502714,12.544246204972865
+105001001651,inst educ jose celestino mutis,9,oficial,Villa Hermosa,urbana,320.0,306.5626380852825,13.437361914717485
+105001001660,inst educ jose antonio galan,5,oficial,Manrique,urbana,291.0,297.90504834884933,-6.905048348849334
+105001001660,inst educ jose antonio galan,9,oficial,Manrique,urbana,317.0,307.20868387096016,9.791316129039842
+105001001716,inst educ santa catalina de siena,5,oficial,El Poblado,urbana,295.0,328.492700077504,-33.492700077504026
+105001001716,inst educ santa catalina de siena,9,oficial,El Poblado,urbana,304.0,335.5259698477397,-31.525969847739702
+105001001791,inst educ monseñor gerardo valencia cano,5,oficial,Robledo,urbana,331.0,307.96373913798817,23.03626086201183
+105001001791,inst educ monseñor gerardo valencia cano,9,oficial,Robledo,urbana,338.0,318.8481319404988,19.151868059501226
+105001001805,inst educ fe y alegria popular nro. 1,5,oficial,Popular,urbana,279.0,296.33148468461667,-17.33148468461667
+105001001805,inst educ fe y alegria popular nro. 1,9,oficial,Popular,urbana,273.0,309.8979279119957,-36.89792791199568
+105001001848,inst educ sor juana ines de la cruz,5,oficial,Castilla,urbana,344.0,307.84256945745153,36.15743054254847
+105001001848,inst educ sor juana ines de la cruz,9,oficial,Castilla,urbana,342.0,323.7988861326392,18.20111386736079
+105001001881,i.e. carlos vieco ortiz,5,oficial,San Javier,urbana,316.0,293.36925541604717,22.630744583952833
+105001001881,i.e. carlos vieco ortiz,9,oficial,San Javier,urbana,344.0,303.0822532858065,40.91774671419353
+105001002003,inst educ san roberto belarmino,5,oficial,Belén,urbana,281.0,312.3861980827349,-31.386198082734893
+105001002003,inst educ san roberto belarmino,9,oficial,Belén,urbana,322.0,323.05058371568475,-1.050583715684752
+105001002011,inst educ federico ozanam,5,oficial,Buenos Aires,urbana,306.0,308.8542563982511,-2.8542563982510956
+105001002011,inst educ federico ozanam,9,oficial,Buenos Aires,urbana,316.0,319.68024965055986,-3.6802496505598583
+105001002020,inst educ rafael uribe uribe,5,oficial,La América,urbana,326.0,312.2819788615525,13.718021138447511
+105001002020,inst educ rafael uribe uribe,9,oficial,La América,urbana,327.0,320.89628859072087,6.1037114092791285
+105001002038,inst educ jose eusebio caro,5,oficial,Aranjuez,urbana,292.0,309.5392632531256,-17.539263253125625
+105001002038,inst educ jose eusebio caro,9,oficial,Aranjuez,urbana,327.0,322.08874691103017,4.911253088969829
+105001002071,i.e. benjamin herrera,5,oficial,Guayabal,urbana,292.0,314.7278278197033,-22.727827819703293
+105001002071,i.e. benjamin herrera,9,oficial,Guayabal,urbana,305.0,323.327736867418,-18.327736867418025
+105001002101,inst educ juan de dios cock,5,oficial,Aranjuez,urbana,286.0,310.79586278163566,-24.795862781635662
+105001002101,inst educ juan de dios cock,9,oficial,Aranjuez,urbana,318.0,322.46748597165845,-4.467485971658448
+105001002119,i.e. marco fidel suarez,5,oficial,Laureles-Estadio,urbana,320.0,326.67018174238825,-6.670181742388252
+105001002119,i.e. marco fidel suarez,9,oficial,Laureles-Estadio,urbana,321.0,333.40115832580403,-12.401158325804033
+105001002135,inst educ ramon munera lopera,5,oficial,Manrique,urbana,279.0,297.6569044806712,-18.656904480671187
+105001002135,inst educ ramon munera lopera,9,oficial,Manrique,urbana,323.0,306.23717988685587,16.76282011314413
+105001002305,inst educ mariscal robledo,5,oficial,Robledo,urbana,311.0,305.60374364648817,5.396256353511831
+105001002305,inst educ mariscal robledo,9,oficial,Robledo,urbana,327.0,318.3416765606983,8.658323439301682
+105001002348,inst educ fe y alegria santo domingo savio,5,oficial,Popular,urbana,268.0,296.02758993825694,-28.027589938256938
+105001002348,inst educ fe y alegria santo domingo savio,9,oficial,Popular,urbana,282.0,306.77327866010893,-24.77327866010893
+105001002356,inst educ gabriel garcia marquez,5,oficial,Villa Hermosa,urbana,283.0,299.1396728241285,-16.139672824128525
+105001002356,inst educ gabriel garcia marquez,9,oficial,Villa Hermosa,urbana,303.0,308.86814926929253,-5.86814926929253
+105001002461,inst educ lucrecio jaramillo velez,5,oficial,Laureles-Estadio,urbana,338.0,325.0176587163147,12.982341283685287
+105001002461,inst educ lucrecio jaramillo velez,9,oficial,Laureles-Estadio,urbana,358.0,332.32449567170295,25.675504328297052
+105001002470,inst educ san vicente de paul,5,oficial,Robledo,urbana,323.0,304.44327710059883,18.556722899401166
+105001002470,inst educ san vicente de paul,9,oficial,Robledo,urbana,333.0,317.1059185644573,15.894081435542716
+105001002488,inst educ pedro luis villa,5,oficial,Manrique,urbana,292.0,294.8808817164776,-2.8808817164775746
+105001002488,inst educ pedro luis villa,9,oficial,Manrique,urbana,313.0,303.90966483927906,9.09033516072094
+105001002496,inst educ cristo rey,5,oficial,Guayabal,urbana,361.0,310.61415223177687,50.38584776822313
+105001002496,inst educ cristo rey,9,oficial,Guayabal,urbana,319.0,321.7014095090034,-2.7014095090033834
+105001002526,inst educ samuel barrientos restrepo,5,oficial,La América,urbana,320.0,311.29213795057166,8.707862049428343
+105001002526,inst educ samuel barrientos restrepo,9,oficial,La América,urbana,322.0,319.0591325820774,2.940867417922618
+105001002780,inst educ san francisco de asis,5,oficial,Villa Hermosa,urbana,291.0,299.2927841375435,-8.292784137543492
+105001002780,inst educ san francisco de asis,9,oficial,Villa Hermosa,urbana,309.0,309.45369656926056,-0.4536965692605577
+105001002798,inst educ mater dei,5,oficial,Laureles-Estadio,urbana,341.0,324.3961389662059,16.60386103379409
+105001002798,inst educ mater dei,9,oficial,Laureles-Estadio,urbana,357.0,331.49482617606907,25.50517382393093
+105001002895,inst educ francisco antonio zea,5,oficial,La América,urbana,317.0,309.5119908806911,7.488009119308913
+105001002895,inst educ francisco antonio zea,9,oficial,La América,urbana,334.0,319.3446421468433,14.655357853156715
+105001002976,inst educ la piedad,5,oficial,La América,urbana,293.0,311.0671646529256,-18.067164652925612
+105001002976,inst educ la piedad,9,oficial,La América,urbana,309.0,319.9158187517086,-10.915818751708628
+105001003123,i.e. fatima nutibara,5,oficial,Belén,urbana,362.0,309.4959478117246,52.50405218827541
+105001003123,i.e. fatima nutibara,9,oficial,Belén,urbana,343.0,321.4190579434367,21.580942056563288
+105001003131,inst educ republica de honduras,5,oficial,Santa Cruz,urbana,276.0,300.49651892134443,-24.496518921344432
+105001003131,inst educ republica de honduras,9,oficial,Santa Cruz,urbana,302.0,308.2764147764625,-6.276414776462502
+105001003221,institucion educativa manuel jose cayzedo,5,oficial,Buenos Aires,urbana,308.0,308.8016237295602,-0.8016237295602195
+105001003221,institucion educativa manuel jose cayzedo,9,oficial,Buenos Aires,urbana,308.0,318.99802721207857,-10.998027212078568
+105001003271,inst educ octavio harry - jacqueline kennedy,5,oficial,Belén,urbana,288.0,312.7696564593499,-24.769656459349903
+105001003271,inst educ octavio harry - jacqueline kennedy,9,oficial,Belén,urbana,350.0,321.8929978014056,28.107002198594387
+105001003280,inst educ maria montessori,5,oficial,Castilla,urbana,282.0,309.09219619298574,-27.09219619298574
+105001003280,inst educ maria montessori,9,oficial,Castilla,urbana,306.0,324.9301623416321,-18.930162341632126
+105001003298,inst educ lorenza villegas de santos,5,oficial,Aranjuez,urbana,337.0,308.7369760583801,28.263023941619906
+105001003298,inst educ lorenza villegas de santos,9,oficial,Aranjuez,urbana,339.0,320.7213108077778,18.278689192222203
+105001003387,inst educ santa rosa de lima,5,oficial,La América,urbana,291.0,313.2154496436843,-22.21544964368428
+105001003387,inst educ santa rosa de lima,9,oficial,La América,urbana,289.0,321.96192842864986,-32.961928428649856
+105001003425,inst educ jose maria bravo marquez,5,oficial,Aranjuez,urbana,305.0,308.62326107893415,-3.6232610789341493
+105001003425,inst educ jose maria bravo marquez,9,oficial,Aranjuez,urbana,317.0,322.9752780228877,-5.975278022887721
+105001003441,ins tec industrial pascual bravo,9,oficial,Robledo,urbana,344.0,314.14682268327203,29.853177316727965
+105001003450,inst educ rosalia suarez,5,oficial,Belén,urbana,355.0,309.77547714524525,45.22452285475475
+105001003450,inst educ rosalia suarez,9,oficial,Belén,urbana,338.0,323.44024553904023,14.559754460959766
+105001004472,inst educ la presentacion,5,oficial,Guayabal,urbana,358.0,309.74921890023904,48.25078109976096
+105001004472,inst educ la presentacion,9,oficial,Guayabal,urbana,361.0,321.1279228997332,39.87207710026678
+105001004791,inst educ santo angel,5,oficial,Guayabal,urbana,355.0,306.91085078141464,48.08914921858536
+105001004791,inst educ santo angel,9,oficial,Guayabal,urbana,365.0,317.82747677963687,47.17252322036313
+105001005291,inst educ campo valdes,5,oficial,Aranjuez,urbana,302.0,307.47147339108767,-5.47147339108767
+105001005291,inst educ campo valdes,9,oficial,Aranjuez,urbana,325.0,321.6024556632442,3.3975443367558
+105001005339,inst educ monseñor francisco cristobal toro,5,oficial,Aranjuez,urbana,306.0,309.0630122505878,-3.0630122505878035
+105001005339,inst educ monseñor francisco cristobal toro,9,oficial,Aranjuez,urbana,316.0,321.85545792804055,-5.8554579280405505
+105001005347,inst educ tulio ospina,5,oficial,La Candelaria,urbana,315.0,306.3518649178095,8.648135082190493
+105001005347,inst educ tulio ospina,9,oficial,La Candelaria,urbana,340.0,321.54444937822825,18.45555062177175
+105001005380,i.e. manuel uribe ángel,5,oficial,Santa Cruz,urbana,277.0,300.9611975390393,-23.96119753903929
+105001005380,i.e. manuel uribe ángel,9,oficial,Santa Cruz,urbana,281.0,310.8464069930995,-29.846406993099492
+105001005410,inst educ juan de dios carvajal,5,oficial,Villa Hermosa,urbana,304.0,302.35803188290254,1.6419681170974627
+105001005410,inst educ juan de dios carvajal,9,oficial,Villa Hermosa,urbana,297.0,312.229107548512,-15.22910754851199
+105001005495,inst educ republica de uruguay,5,oficial,Castilla,urbana,319.0,308.3299464354046,10.670053564595378
+105001005495,inst educ republica de uruguay,9,oficial,Castilla,urbana,314.0,325.6638366231216,-11.663836623121597
+105001005525,inst educ enrique olaya herrera,5,oficial,Manrique,urbana,312.0,297.62042881251494,14.379571187485055
+105001005525,inst educ enrique olaya herrera,9,oficial,Manrique,urbana,306.0,308.44501184826623,-2.4450118482662333
+105001005878,inst educ francisco miranda,5,oficial,Aranjuez,urbana,295.0,305.63683623529903,-10.636836235299029
+105001005878,inst educ francisco miranda,9,oficial,Aranjuez,urbana,325.0,318.46070852688,6.539291473119988
+105001006068,inst educ dinamarca,5,oficial,Castilla,urbana,293.0,309.67046477805366,-16.670464778053656
+105001006068,inst educ dinamarca,9,oficial,Castilla,urbana,331.0,323.52682512584613,7.4731748741538695
+105001006092,inst educ julio cesar garcia,5,oficial,Castilla,urbana,321.0,309.30484744906323,11.695152550936768
+105001006092,inst educ julio cesar garcia,9,oficial,Castilla,urbana,325.0,321.99222249407495,3.0077775059250484
+105001006181,inst educ pedro octavio amado,5,oficial,Belén,urbana,288.0,312.6368078004623,-24.636807800462293
+105001006181,inst educ pedro octavio amado,9,oficial,Belén,urbana,302.0,322.6143226716089,-20.614322671608875
+105001006246,inst educ jorge robledo,5,oficial,Robledo,urbana,300.0,307.4812299765329,-7.481229976532916
+105001006246,inst educ jorge robledo,9,oficial,Robledo,urbana,317.0,318.5985171413603,-1.5985171413602757
+105001006483,inst educ rodrigo correa palacio,5,oficial,Castilla,urbana,309.0,309.3347512672341,-0.33475126723408266
+105001006483,inst educ rodrigo correa palacio,9,oficial,Castilla,urbana,337.0,324.27683829694234,12.723161703057656
+105001006556,inst educ juan xxiii,5,oficial,San Javier,urbana,315.0,299.05440435862675,15.945595641373245
+105001006556,inst educ juan xxiii,9,oficial,San Javier,urbana,310.0,310.2076340001661,-0.20763400016608102
+105001006718,inst educ asia ignaciana,5,oficial,Santa Cruz,urbana,300.0,299.27218002911843,0.7278199708815691
+105001006718,inst educ asia ignaciana,9,oficial,Santa Cruz,urbana,343.0,308.9161621061145,34.083837893885516
+105001006980,inst educ concejo de medellin,5,oficial,La América,urbana,322.0,311.19395318380083,10.80604681619917
+105001006980,inst educ concejo de medellin,9,oficial,La América,urbana,341.0,319.0846205551312,21.91537944486879
+105001007111,inst educ sebastian de belalcazar,5,oficial,Castilla,urbana,293.0,311.4049567902924,-18.404956790292374
+105001007111,inst educ sebastian de belalcazar,9,oficial,Castilla,urbana,321.0,324.21966772952953,-3.219667729529533
+105001007188,inst educ benedikta zur nieden,5,oficial,La América,urbana,323.0,309.76357276891133,13.236427231088669
+105001007188,inst educ benedikta zur nieden,9,oficial,La América,urbana,320.0,318.77299392065197,1.2270060793480297
+105001007218,inst educ maria de los angeles cano marquez,5,oficial,Popular,urbana,295.0,297.25648252906365,-2.2564825290636463
+105001007218,inst educ maria de los angeles cano marquez,9,oficial,Popular,urbana,319.0,306.61273257714635,12.387267422853654
+105001007421,inst educ octavio calderon mejia,5,oficial,Guayabal,urbana,311.0,313.0536339356514,-2.053633935651419
+105001007421,inst educ octavio calderon mejia,9,oficial,Guayabal,urbana,326.0,322.78743683201344,3.212563167986559
+105001007439,inst educ pedro claver aguirre,5,oficial,Castilla,urbana,272.0,310.19346811762335,-38.193468117623354
+105001007439,inst educ pedro claver aguirre,9,oficial,Castilla,urbana,308.0,323.31487376049097,-15.314873760490968
+105001007889,inst educ juvenil nuevo futuro,5,oficial,Doce de Octubre,urbana,302.0,299.40608575981713,2.593914240182869
+105001007889,inst educ juvenil nuevo futuro,9,oficial,Doce de Octubre,urbana,316.0,307.7264481494627,8.273551850537274
+105001007919,col sagrada familia aldea pablo vi,5,contratacion,Popular,urbana,318.0,320.27094450369304,-2.2709445036930447
+105001007919,col sagrada familia aldea pablo vi,9,contratacion,Popular,urbana,352.0,325.1825319470033,26.817468052996674
+105001007978,inst educ pablo neruda,5,oficial,Santa Cruz,urbana,302.0,299.49448123863584,2.505518761364158
+105001007978,inst educ pablo neruda,9,oficial,Santa Cruz,urbana,271.0,309.04449320352717,-38.04449320352717
+105001008150,inst educ el diamante,5,oficial,Robledo,urbana,304.0,307.0543338294707,-3.0543338294706928
+105001008150,inst educ el diamante,9,oficial,Robledo,urbana,325.0,317.4758316897255,7.52416831027449
+105001008249,inst educ bello horizonte,5,oficial,Robledo,urbana,285.0,307.549573085051,-22.54957308505101
+105001008249,inst educ bello horizonte,9,oficial,Robledo,urbana,307.0,318.9702012799035,-11.970201279903506
+105001008389,inst educ loreto-gabriela gomez carvajal,5,oficial,Buenos Aires,urbana,302.0,307.9481849816471,-5.948184981647103
+105001008389,inst educ loreto-gabriela gomez carvajal,9,oficial,Buenos Aires,urbana,296.0,320.1341047239197,-24.134104723919677
+105001008486,i.e. capilla del rosario,5,oficial,Belén,urbana,283.0,312.71178781562156,-29.711787815621562
+105001008486,i.e. capilla del rosario,9,oficial,Belén,urbana,297.0,321.41288516845043,-24.41288516845043
+105001009652,inst educ san lorenzo de aburra,5,oficial,Manrique,urbana,310.0,297.12489252786594,12.875107472134061
+105001009652,inst educ san lorenzo de aburra,9,oficial,Manrique,urbana,314.0,308.14822930838244,5.85177069161756
+105001009695,inst educ san juan bosco,5,oficial,Aranjuez,urbana,336.0,308.22123238773827,27.77876761226173
+105001009695,inst educ san juan bosco,9,oficial,Aranjuez,urbana,353.0,321.5510755310323,31.448924468967675
+105001009709,inst educ felix henao botero,5,oficial,Villa Hermosa,urbana,272.0,297.71877860019475,-25.718778600194753
+105001009709,inst educ felix henao botero,9,oficial,Villa Hermosa,urbana,289.0,309.0575456652422,-20.057545665242174
+105001009865,inst educ hernan toro agudelo,5,oficial,Manrique,urbana,302.0,296.79957758865896,5.200422411341037
+105001009865,inst educ hernan toro agudelo,9,oficial,Manrique,urbana,309.0,306.7981308149475,2.2018691850524874
+105001010111,inst educ maestro fernando botero,5,oficial,Doce de Octubre,urbana,303.0,300.0772803297701,2.922719670229924
+105001010111,inst educ maestro fernando botero,9,oficial,Doce de Octubre,urbana,296.0,309.3851097090389,-13.385109709038886
+105001010367,inst educ santos angeles custodios,5,oficial,Guayabal,urbana,314.0,308.24946287993185,5.750537120068145
+105001010367,inst educ santos angeles custodios,9,oficial,Guayabal,urbana,322.0,319.33338398294677,2.6666160170532294
+105001010448,inst educ la esperanza,5,oficial,Doce de Octubre,urbana,306.0,301.2977063453396,4.702293654660423
+105001010448,inst educ la esperanza,9,oficial,Doce de Octubre,urbana,323.0,308.8192901869546,14.180709813045382
+105001010588,inst educ fe y alegria la cima,5,oficial,Manrique,urbana,299.0,297.0250111153315,1.9749888846685053
+105001010588,inst educ fe y alegria la cima,9,oficial,Manrique,urbana,317.0,306.68364343628656,10.316356563713441
+105001010855,inst educ ana de castrillon,5,oficial,La Candelaria,urbana,288.0,305.8800819104582,-17.880081910458216
+105001010855,inst educ ana de castrillon,9,oficial,La Candelaria,urbana,317.0,319.2020125702885,-2.2020125702885025
+105001010928,cent educal don bosco,5,privado,Castilla,urbana,341.0,341.26428209357954,-0.26428209357953847
+105001010928,cent educal don bosco,9,privado,Castilla,urbana,360.0,348.3526736481439,11.647326351856123
+105001011011,inst educ tomas carrasquilla no. 2,5,oficial,Robledo,urbana,327.0,305.62430438923064,21.375695610769355
+105001011011,inst educ tomas carrasquilla no. 2,9,oficial,Robledo,urbana,320.0,317.35946297066255,2.6405370293374517
+105001011061,inst educ jose asuncion silva,5,oficial,Castilla,urbana,301.0,310.33737326495446,-9.337373264954465
+105001011061,inst educ jose asuncion silva,9,oficial,Castilla,urbana,310.0,323.4280650088262,-13.428065008826195
+105001011070,inst educ merceditas gomez martinez,5,oficial,Buenos Aires,urbana,289.0,308.0993269553662,-19.099326955366223
+105001011070,inst educ merceditas gomez martinez,9,oficial,Buenos Aires,urbana,314.0,318.0622627122913,-4.062262712291272
+105001011088,inst educ ciudadela las americas,5,oficial,Doce de Octubre,urbana,312.0,303.24674433389566,8.753255666104337
+105001011088,inst educ ciudadela las americas,9,oficial,Doce de Octubre,urbana,288.0,311.21730191454924,-23.21730191454924
+105001011363,inst educ doce de octubre,5,oficial,Doce de Octubre,urbana,314.0,303.371065813533,10.628934186467006
+105001011363,inst educ doce de octubre,9,oficial,Doce de Octubre,urbana,310.0,310.5954221604513,-0.5954221604512782
+105001011461,inst educ fe y alegria aures,5,oficial,Robledo,urbana,296.0,305.7572272058462,-9.75722720584622
+105001011461,inst educ fe y alegria aures,9,oficial,Robledo,urbana,339.0,318.384973620418,20.61502637958199
+105001011606,inst educ horacio muñoz suescun,5,oficial,Belén,urbana,312.0,311.0837830183808,0.9162169816191863
+105001011606,inst educ horacio muñoz suescun,9,oficial,Belén,urbana,317.0,322.8104135439701,-5.810413543970128
+105001011631,inst educ asamblea departamental,5,oficial,Buenos Aires,urbana,329.0,308.76300204371415,20.236997956285848
+105001011631,inst educ asamblea departamental,9,oficial,Buenos Aires,urbana,316.0,318.9604227152579,-2.9604227152578915
+105001011690,inst educ federico carrasquilla,5,oficial,Popular,urbana,284.0,295.49485374208405,-11.494853742084047
+105001011690,inst educ federico carrasquilla,9,oficial,Popular,urbana,320.0,305.2130200724524,14.786979927547577
+105001011711,inst educ fe y alegria villa de la candelaria,5,oficial,Robledo,urbana,307.0,308.5836313075047,-1.5836313075046746
+105001011711,inst educ fe y alegria villa de la candelaria,9,oficial,Robledo,urbana,325.0,319.8325199766926,5.167480023307405
+105001011886,inst educ america,5,oficial,La América,urbana,279.0,312.7105954170545,-33.71059541705449
+105001011886,inst educ america,9,oficial,La América,urbana,309.0,319.9102071751643,-10.910207175164317
+105001012076,escuela universidad nacional,5,oficial,Robledo,urbana,342.0,312.5973302859392,29.402669714060778
+105001012092,inst educ barrio santander,5,oficial,Doce de Octubre,urbana,293.0,301.4579623004422,-8.457962300442205
+105001012092,inst educ barrio santander,9,oficial,Doce de Octubre,urbana,303.0,310.45132023804626,-7.451320238046264
+105001012106,inst educ juan maria cespedes,5,oficial,Belén,urbana,334.0,311.2551179044733,22.74488209552669
+105001012106,inst educ juan maria cespedes,9,oficial,Belén,urbana,337.0,321.2146923184162,15.785307681583788
+105001012165,inst educ guadalupe,5,oficial,Popular,urbana,281.0,298.5976516858997,-17.597651685899677
+105001012165,inst educ guadalupe,9,oficial,Popular,urbana,279.0,309.49317554424726,-30.493175544247265
+105001012581,inst educ reino de belgica,5,oficial,Manrique,urbana,276.0,296.42076152213747,-20.420761522137468
+105001012581,inst educ reino de belgica,9,oficial,Manrique,urbana,290.0,306.6325543976508,-16.63255439765078
+105001012696,inst educ alfonso lopez pumarejo,5,oficial,La Candelaria,urbana,291.0,311.0633203411382,-20.063320341138194
+105001012696,inst educ alfonso lopez pumarejo,9,oficial,La Candelaria,urbana,318.0,323.21196411379094,-5.211964113790941
+105001012700,inst educ san pablo,5,oficial,Popular,urbana,279.0,296.674083571888,-17.67408357188799
+105001012700,inst educ san pablo,9,oficial,Popular,urbana,304.0,308.0328355183336,-4.032835518333627
+105001013013,institucion educativa el picachito,5,oficial,Doce de Octubre,urbana,291.0,299.71596579037674,-8.715965790376742
+105001013013,institucion educativa el picachito,9,oficial,Doce de Octubre,urbana,314.0,306.97269928502334,7.027300714976661
+105001013072,inst educ maestro pedro nel gomez,5,oficial,Castilla,urbana,310.0,308.15093558608265,1.8490644139173469
+105001013072,inst educ maestro pedro nel gomez,9,oficial,Castilla,urbana,322.0,322.1933607669104,-0.19336076691041626
+105001013145,inst educ santa teresa,5,oficial,Santa Cruz,urbana,340.0,299.16040675311785,40.839593246882146
+105001013145,inst educ santa teresa,9,oficial,Santa Cruz,urbana,330.0,309.9315820904879,20.068417909512107
+105001013340,inst educ inem jose felix de restrepo,5,oficial,El Poblado,urbana,332.0,323.5809578744108,8.419042125589215
+105001013340,inst educ inem jose felix de restrepo,9,oficial,El Poblado,urbana,342.0,329.8026829191991,12.197317080800872
+105001013439,inst educ felix de bedout moreno,5,oficial,Castilla,urbana,295.0,313.4037372735149,-18.403737273514878
+105001013439,inst educ felix de bedout moreno,9,oficial,Castilla,urbana,332.0,327.8040181938342,4.195981806165776
+105001013447,inst educ jose horacio betancur,5,oficial,San Cristóbal,rural,293.0,297.2923386260257,-4.292338626025696
+105001013447,inst educ jose horacio betancur,9,oficial,San Cristóbal,rural,305.0,310.5680802242644,-5.568080224264406
+105001013633,inst educ loma hermosa,5,oficial,San Cristóbal,rural,291.0,299.4675501363019,-8.467550136301895
+105001014052,inst educ nuevo horizonte,5,oficial,Popular,urbana,272.0,295.49724262817153,-23.497242628171534
+105001014052,inst educ nuevo horizonte,9,oficial,Popular,urbana,304.0,305.64461912708805,-1.644619127088049
+105001014397,inst educ luis lopez de mesa,5,oficial,Robledo,urbana,309.0,306.7111189412816,2.2888810587184025
+105001014397,inst educ luis lopez de mesa,9,oficial,Robledo,urbana,310.0,318.5885917210192,-8.588591721019213
+105001014851,inst educ jesus rey,5,oficial,Robledo,urbana,326.0,307.554916652316,18.445083347683976
+105001014851,inst educ jesus rey,9,oficial,Robledo,urbana,343.0,318.53664629639627,24.46335370360373
+105001015091,inst educ fe y alegria granizal,5,oficial,Popular,urbana,271.0,295.9353724722014,-24.93537247220138
+105001015091,inst educ fe y alegria granizal,9,oficial,Popular,urbana,298.0,308.11563846023637,-10.115638460236369
+105001015148,inst educ camilo mora carrasquilla,5,oficial,Robledo,urbana,298.0,309.03511021167924,-11.035110211679239
+105001015148,inst educ camilo mora carrasquilla,9,oficial,Robledo,urbana,278.0,320.0025619167639,-42.00256191676391
+105001015172,inst educ eduardo santos,5,oficial,San Javier,urbana,278.0,298.78160781396844,-20.781607813968435
+105001015172,inst educ eduardo santos,9,oficial,San Javier,urbana,306.0,307.19504447731236,-1.195044477312365
+105001015211,inst educ la libertad,5,oficial,Villa Hermosa,urbana,272.0,299.8800216149215,-27.880021614921475
+105001015211,inst educ la libertad,9,oficial,Villa Hermosa,urbana,263.0,309.43441705539,-46.434417055389986
+105001015831,inst educ vallejuelos,5,oficial,Robledo,urbana,262.0,309.4589220943486,-47.45892209434862
+105001015831,inst educ vallejuelos,9,oficial,Robledo,urbana,302.0,319.78990429858675,-17.789904298586748
+105001016420,inst educ tricentenario,5,oficial,Castilla,urbana,299.0,309.9148495360597,-10.914849536059705
+105001016420,inst educ tricentenario,9,oficial,Castilla,urbana,309.0,322.9271595567905,-13.927159556790514
+105001017132,inst educ fe y alegria san jose,5,oficial,Robledo,urbana,287.0,305.7043387877378,-18.70433878773781
+105001017132,inst educ fe y alegria san jose,9,oficial,Robledo,urbana,308.0,316.9770149494875,-8.977014949487511
+105001017876,inst educ francisco luis hernandez betancur,5,oficial,Aranjuez,urbana,308.0,308.7772357994083,-0.7772357994082881
+105001017876,inst educ francisco luis hernandez betancur,9,oficial,Aranjuez,urbana,297.0,325.17944867873206,-28.179448678732058
+105001017965,inst educ manuel jose gomez s,5,oficial,Castilla,urbana,311.0,310.7178421547038,0.28215784529618304
+105001017965,inst educ manuel jose gomez s,9,oficial,Castilla,urbana,326.0,322.2962378394603,3.703762160539725
+105001018759,inst educ fe y alegria el limonar,5,oficial,San Antonio de Prado,rural,273.0,309.7239777918377,-36.72397779183768
+105001018759,inst educ fe y alegria el limonar,9,oficial,San Antonio de Prado,rural,300.0,323.86408049361773,-23.864080493617735
+105001019011,i.e. stella velez londoño,5,oficial,San Javier,urbana,269.0,298.8797710322763,-29.879771032276324
+105001019011,i.e. stella velez londoño,9,oficial,San Javier,urbana,302.0,308.9734045372364,-6.973404537236377
+105001019062,inst educ alfonso mora naranjo,5,oficial,Aranjuez,urbana,312.0,303.5664434968009,8.4335565031991
+105001019062,inst educ alfonso mora naranjo,9,oficial,Aranjuez,urbana,297.0,317.7468186119539,-20.746818611953927
+105001019089,inst educ vida para todos,5,oficial,Villa Hermosa,urbana,274.0,299.5620257505192,-25.562025750519183
+105001019089,inst educ vida para todos,9,oficial,Villa Hermosa,urbana,289.0,309.25154584868704,-20.251545848687044
+105001019143,i.e. jorge eliecer gaitan,5,oficial,Doce de Octubre,urbana,310.0,300.5214586639182,9.478541336081776
+105001019143,i.e. jorge eliecer gaitan,9,oficial,Doce de Octubre,urbana,315.0,309.59452269793985,5.405477302060149
+105001019194,inst educ el pedregal,5,oficial,Doce de Octubre,urbana,293.0,298.11331242052466,-5.1133124205246645
+105001019194,inst educ el pedregal,9,oficial,Doce de Octubre,urbana,335.0,306.2225684893577,28.777431510642316
+105001019305,inst educ la avanzada,5,oficial,Popular,urbana,277.0,297.1750840706003,-20.175084070600292
+105001019305,inst educ la avanzada,9,oficial,Popular,urbana,312.0,306.7144525509514,5.285547449048579
+105001019330,inst educ barrio santa margarita,5,oficial,Robledo,urbana,301.0,304.7406216600431,-3.7406216600430753
+105001019330,inst educ barrio santa margarita,9,oficial,Robledo,urbana,332.0,315.50399357637775,16.496006423622248
+105001019429,inst educ luis carlos galan sarmiento,5,oficial,Villa Hermosa,urbana,320.0,299.68095449799824,20.319045502001757
+105001019429,inst educ luis carlos galan sarmiento,9,oficial,Villa Hermosa,urbana,305.0,308.77610891414906,-3.776108914149063
+105001019453,inst educ villa del socorro,5,oficial,Santa Cruz,urbana,287.0,301.3229579335137,-14.322957933513692
+105001019453,inst educ villa del socorro,9,oficial,Santa Cruz,urbana,315.0,310.2671072069871,4.7328927930129225
+105001019534,inst educ rodrigo lara bonilla,5,oficial,Manrique,urbana,277.0,296.86407744715314,-19.864077447153136
+105001019534,inst educ rodrigo lara bonilla,9,oficial,Manrique,urbana,281.0,306.7867836848606,-25.78678368486061
+105001019674,inst educ miraflores - luis eduardo valencia garcia,5,oficial,Buenos Aires,urbana,307.0,312.21292657018876,-5.212926570188756
+105001019674,inst educ miraflores - luis eduardo valencia garcia,9,oficial,Buenos Aires,urbana,333.0,322.93135537836565,10.068644621634348
+105001019798,inst educ alfonso lopez,5,oficial,Castilla,urbana,313.0,310.9955301152565,2.0044698847435143
+105001019798,inst educ alfonso lopez,9,oficial,Castilla,urbana,327.0,326.4617377513258,0.5382622486741866
+105001019925,inst educ alcaldia de medellin,5,oficial,Belén,urbana,292.0,311.37635081391875,-19.376350813918748
+105001019925,inst educ alcaldia de medellin,9,oficial,Belén,urbana,325.0,320.6806096534652,4.319390346534817
+105001020028,inst educ el salvador,5,oficial,La Candelaria,urbana,310.0,308.50848874922497,1.4915112507750337
+105001020028,inst educ el salvador,9,oficial,La Candelaria,urbana,312.0,320.2554874269469,-8.2554874269469
+105001020052,inst educ rafael garcia herreros,5,oficial,Robledo,urbana,315.0,307.2030416931269,7.79695830687308
+105001020052,inst educ rafael garcia herreros,9,oficial,Robledo,urbana,315.0,319.99817759539667,-4.998177595396669
+105001020273,inst educ ciudad don bosco,5,oficial,Robledo,urbana,320.0,305.29175339171195,14.70824660828805
+105001020273,inst educ ciudad don bosco,9,oficial,Robledo,urbana,325.0,316.4184744888104,8.581525511189625
+105001021199,inst educ la independencia,5,oficial,San Javier,urbana,279.0,299.2251330640957,-20.2251330640957
+105001021199,inst educ la independencia,9,oficial,San Javier,urbana,308.0,310.01859187746015,-2.0185918774601532
+105001021547,inst educ villa flora,5,oficial,Robledo,urbana,333.0,305.51417516330076,27.485824836699237
+105001021547,inst educ villa flora,9,oficial,Robledo,urbana,333.0,317.2371524594257,15.762847540574285
+105001021636,inst educ kennedy,5,oficial,Doce de Octubre,urbana,286.0,301.45881715661915,-15.458817156619148
+105001021636,inst educ kennedy,9,oficial,Doce de Octubre,urbana,302.0,309.95466872992375,-7.954668729923753
+105001021873,inst educ sol de oriente,5,oficial,Villa Hermosa,urbana,309.0,297.0749673702693,11.925032629730708
+105001021873,inst educ sol de oriente,9,oficial,Villa Hermosa,urbana,297.0,306.0032327168313,-9.003232716831292
+105001022101,inst educ las nieves,5,oficial,Manrique,urbana,305.0,297.8841945758696,7.115805424130372
+105001022101,inst educ las nieves,9,oficial,Manrique,urbana,303.0,307.07920067265525,-4.079200672655247
+105001023965,inst educ finca la mesa,5,oficial,Santa Cruz,urbana,287.0,302.39358577224147,-15.393585772241465
+105001023965,inst educ finca la mesa,9,oficial,Santa Cruz,urbana,310.0,311.07731907976455,-1.0773190797645498
+105001024073,inst educ casd,5,oficial,Doce de Octubre,urbana,312.0,300.4637418027957,11.53625819720429
+105001024073,inst educ casd,9,oficial,Doce de Octubre,urbana,302.0,307.0611553888571,-5.061155388857117
+105001025763,inst educ debora arango perez,5,oficial,Altavista,rural,304.0,298.2156369157427,5.784363084257279
+105001025763,inst educ debora arango perez,9,oficial,Altavista,rural,285.0,308.47463727865363,-23.47463727865363
+105001025771,inst educ joaquin vallejo arbelaez,5,oficial,Villa Hermosa,urbana,285.0,299.74199197867216,-14.74199197867216
+105001025771,inst educ joaquin vallejo arbelaez,9,oficial,Villa Hermosa,urbana,303.0,307.54984833103526,-4.549848331035264
+105001025780,inst educ pbro antonio jose bernal londoño sj,5,oficial,Castilla,urbana,287.0,312.8204103426634,-25.820410342663422
+105001025780,inst educ pbro antonio jose bernal londoño sj,9,oficial,Castilla,urbana,305.0,325.1645097928029,-20.164509792802903
+105001025798,inst educ angela restrepo moreno,5,oficial,San Antonio de Prado,rural,304.0,307.4655901511198,-3.465590151119784
+105001025798,inst educ angela restrepo moreno,9,oficial,San Antonio de Prado,rural,331.0,320.69839891455763,10.301601085442371
+105001025844,inst educ antonio derka - santo domingo,5,oficial,Popular,urbana,283.0,296.68710948138505,-13.68710948138505
+105001025844,inst educ antonio derka - santo domingo,9,oficial,Popular,urbana,291.0,307.55698547024326,-16.556985470243262
+105001025984,i.e. colegio loyola para la ciencia y la innovación,9,oficial,Castilla,urbana,386.0,319.36522653498815,66.63477346501185
+105001025992,i.e. la huerta,5,oficial,San Cristóbal,rural,285.0,299.928307720455,-14.928307720454995
+105001025992,i.e. la huerta,9,oficial,San Cristóbal,rural,331.0,309.70407012429007,21.29592987570993
+105001026000,inst educ ciudadela nuevo occidente,5,oficial,San Cristóbal,rural,276.0,299.5448365988646,-23.544836598864606
+105001026000,inst educ ciudadela nuevo occidente,9,oficial,San Cristóbal,rural,310.0,309.7977444821986,0.2022555178014045
+105001026131,i.e. el pinal,5,oficial,Villa Hermosa,urbana,296.0,298.92059662856775,-2.9205966285677505
+105001026131,i.e. el pinal,9,oficial,Villa Hermosa,urbana,309.0,308.29568563356463,0.7043143664353693
+105001026352,inst educ el corazón,5,oficial,San Javier,urbana,269.0,303.1439482628159,-34.14394826281591
+105001026352,inst educ el corazón,9,oficial,San Javier,urbana,274.0,313.6772330042013,-39.6772330042013
+105001026361,inst educ jesus maria valle,5,oficial,Doce de Octubre,urbana,295.0,301.8580352254386,-6.858035225438584
+105001026361,inst educ jesus maria valle,9,oficial,Doce de Octubre,urbana,309.0,309.44597876778613,-0.44597876778613
+105001026514,inst educ san benito,5,oficial,La Candelaria,urbana,288.0,306.1724244040417,-18.172424404041692
+105001026514,inst educ san benito,9,oficial,La Candelaria,urbana,344.0,317.9820934854881,26.01790651451188
+105001026573,ie lusitania- paz de colombia,5,oficial,San Cristóbal,rural,280.0,298.2123769619876,-18.212376961987616
+105001026573,ie lusitania- paz de colombia,9,oficial,San Cristóbal,rural,306.0,308.9564153555481,-2.9564153555480743
+105001026581,inst educ la sierra,5,oficial,Villa Hermosa,urbana,268.0,300.61380014515055,-32.61380014515055
+105001026581,inst educ la sierra,9,oficial,Villa Hermosa,urbana,276.0,310.87593427714074,-34.87593427714074
+105001026603,inst educ altavista,5,oficial,Altavista,rural,278.0,302.32301231714047,-24.323012317140467
+105001026603,inst educ altavista,9,oficial,Altavista,rural,288.0,310.68759949719686,-22.687599497196857
+105001026654,inst educ el playon,5,oficial,Santa Cruz,urbana,289.0,297.4278400124846,-8.42784001248458
+105001026654,inst educ el playon,9,oficial,Santa Cruz,urbana,303.0,307.4343542415244,-4.434354241524375
+105001026662,inst educ la pastora,5,oficial,Buenos Aires,urbana,276.0,310.71476748019643,-34.71476748019643
+105001026662,inst educ la pastora,9,oficial,Buenos Aires,urbana,287.0,320.56829881807727,-33.56829881807727
+105001026671,inst educ san nicolas,5,oficial,Popular,urbana,312.0,296.33942920159456,15.660570798405445
+105001026671,inst educ san nicolas,9,oficial,Popular,urbana,323.0,308.56836021361505,14.431639786384949
+105001026689,inst educ blanquizal,5,oficial,San Javier,urbana,271.0,298.90754029193755,-27.90754029193755
+105001026689,inst educ blanquizal,9,oficial,San Javier,urbana,295.0,310.33640921421596,-15.336409214215962
+105001026697,inst educ fundadores,5,oficial,San Javier,urbana,278.0,300.042348901815,-22.04234890181499
+105001026697,inst educ fundadores,9,oficial,San Javier,urbana,287.0,310.7871518471428,-23.78715184714281
+105001026701,inst educ vida y paz,5,oficial,Doce de Octubre,urbana,290.0,299.6033550692124,-9.603355069212398
+105001026701,inst educ vida y paz,9,oficial,Doce de Octubre,urbana,273.0,307.503023482745,-34.50302348274499
+105001026719,lic rodrigo arenas betancur en administracion (ac),5,oficial,Robledo,urbana,275.0,305.40400751171535,-30.40400751171535
+105001026719,lic rodrigo arenas betancur en administracion (ac),9,oficial,Robledo,urbana,298.0,317.3283416448578,-19.3283416448578
+205001001389,c.e. media luna,5,oficial,Santa Elena,rural,316.0,305.7904844589913,10.209515541008727
+205001001672,inst educ monseñor victor wiedemann,5,oficial,San Antonio de Prado,rural,321.0,304.02917093437566,16.970829065624343
+205001001672,inst educ monseñor victor wiedemann,9,oficial,San Antonio de Prado,rural,319.0,316.8200054000589,2.1799945999410966
+205001001966,cent educ la aldea,5,oficial,Palmitas,rural,331.0,299.4115474069595,31.588452593040472
+205001002199,inst educ carlos alberto calderon,5,oficial,San Cristóbal,rural,271.0,298.7067821197403,-27.706782119740296
+205001002199,inst educ carlos alberto calderon,9,oficial,San Cristóbal,rural,287.0,309.2035175457578,-22.20351754575779
+205001002768,cent educ el salado,5,oficial,San Antonio de Prado,rural,289.0,309.125465422412,-20.12546542241199
+205001006119,cent educ juan andres patino,5,oficial,Santa Elena,rural,307.0,308.1764697957791,-1.1764697957790986
+205001006224,cent educ permanente mazo,5,oficial,Santa Elena,rural,295.0,311.84407282599904,-16.844072825999035
+205001006232,inst educ san cristobal,5,oficial,San Cristóbal,rural,297.0,295.0059600909889,1.9940399090111214
+205001006232,inst educ san cristobal,9,oficial,San Cristóbal,rural,317.0,304.95884956570205,12.041150434297947
+205001006526,inst educ marina orth,5,oficial,Altavista,rural,309.0,298.0603898361795,10.939610163820475
+205001006526,inst educ marina orth,9,oficial,Altavista,rural,275.0,307.34592175605894,-32.34592175605894
+205001007735,inst educ hector rogelio montoya,5,oficial,Palmitas,rural,296.0,309.5148128906973,-13.514812890697328
+205001007735,inst educ hector rogelio montoya,9,oficial,Palmitas,rural,313.0,319.5015055376849,-6.5015055376849205
+205001009797,inst educ manuel j. betancur,5,oficial,San Antonio de Prado,rural,323.0,305.4102566472026,17.589743352797427
+205001009797,inst educ manuel j. betancur,9,oficial,San Antonio de Prado,rural,332.0,317.4410759345942,14.55892406540579
+205001009916,cent educ el manzanillo,5,oficial,Altavista,rural,292.0,301.48650317607024,-9.486503176070244
+205001010264,i.e. presbitero juan j. escobar,5,oficial,San Cristóbal,rural,303.0,297.66121485594607,5.338785144053929
+205001010264,i.e. presbitero juan j. escobar,9,oficial,San Cristóbal,rural,297.0,309.14367572690156,-12.143675726901563
+205001010281,inst educ alfonso upegui orozco,5,oficial,San Cristóbal,rural,317.0,299.1378427286964,17.8621572713036
+205001010281,inst educ alfonso upegui orozco,9,oficial,San Cristóbal,rural,333.0,308.21283801135644,24.78716198864356
+205001011031,inst educ santa elena,5,oficial,Santa Elena,rural,342.0,302.21422686788645,39.78577313211355
+205001011031,inst educ santa elena,9,oficial,Santa Elena,rural,349.0,314.2667120064362,34.733287993563806
+205001012534,inst educ san antonio de prado,5,oficial,San Antonio de Prado,rural,302.0,308.2875315027311,-6.287531502731099
+205001012534,inst educ san antonio de prado,9,oficial,San Antonio de Prado,rural,342.0,321.03955149245263,20.96044850754737
+205001014308,cent educ las playas,5,oficial,San Cristóbal,rural,334.0,298.31433315389137,35.68566684610863
+205001018745,inst educ el limonar,5,oficial,San Antonio de Prado,rural,312.0,306.87340417517106,5.126595824828939
+205001018745,inst educ el limonar,9,oficial,San Antonio de Prado,rural,307.0,321.1399469265898,-14.1399469265898
+205001019318,inst educ san jose obrero,5,oficial,San Antonio de Prado,rural,311.0,303.52520797156444,7.474792028435559
+205001019318,inst educ san jose obrero,9,oficial,San Antonio de Prado,rural,327.0,313.43210209029974,13.567897909700264
+205001019989,cent educ travesias el morro,5,oficial,San Cristóbal,rural,298.0,297.64136965283706,0.3586303471629435
+205001021452,cent educ pedregal alto,5,oficial,San Cristóbal,rural,264.0,303.0674243541757,-39.06742435417573
+205001026624,inst educ compartir,5,oficial,San Antonio de Prado,rural,303.0,306.48394125643046,-3.4839412564304553
+205001026624,inst educ compartir,9,oficial,San Antonio de Prado,rural,339.0,319.49594414385956,19.50405585614044
+205001026632,inst educ corvide,5,oficial,San Antonio de Prado,rural,307.0,309.9108707577772,-2.910870757777218
+205001026632,inst educ corvide,9,oficial,San Antonio de Prado,rural,303.0,322.4193091105465,-19.41930911054652
+205001026641,inst educ pradito,5,oficial,San Antonio de Prado,rural,310.0,310.08626765882855,-0.0862676588285467
+205001026641,inst educ pradito,9,oficial,San Antonio de Prado,rural,294.0,324.3214373562144,-30.321437356214403
+305001000000,cent educ sagrado nino,5,privado,Buenos Aires,urbana,344.0,348.7299325405772,-4.729932540577181
+305001000077,el nuevo col the new school,5,privado,El Poblado,urbana,362.0,375.6302951291577,-13.630295129157673
+305001000077,el nuevo col the new school,9,privado,El Poblado,urbana,336.0,375.96150020875723,-39.96150020875723
+305001000093,i.e. prados verdes,5,privado,La Candelaria,urbana,379.0,340.3650349717764,38.634965028223576
+305001000093,i.e. prados verdes,9,privado,La Candelaria,urbana,344.0,346.9229541993514,-2.922954199351409
+305001000450,col de maria,5,privado,Aranjuez,urbana,330.0,346.0237765442372,-16.023776544237194
+305001000450,col de maria,9,privado,Aranjuez,urbana,348.0,350.2995710418833,-2.2995710418833255
+305001003491,col calasanz femenino,5,privado,Laureles-Estadio,urbana,369.0,375.8498851515321,-6.849885151532078
+305001003491,col calasanz femenino,9,privado,Laureles-Estadio,urbana,376.0,376.95570373736075,-0.95570373736075
+305001003505,col santa clara de asis,5,privado,La América,urbana,374.0,350.0811743774436,23.918825622556426
+305001003505,col santa clara de asis,9,privado,La América,urbana,342.0,356.0521840430694,-14.052184043069417
+305001003513,inst colombo venezolano,5,privado,La América,urbana,352.0,349.4852366596863,2.5147633403137206
+305001003513,inst colombo venezolano,9,privado,La América,urbana,348.0,355.0713784618149,-7.071378461814902
+305001003599,colegio san jose de la salle,5,privado,El Poblado,urbana,368.0,370.53048530857507,-2.5304853085750665
+305001003599,colegio san jose de la salle,9,privado,El Poblado,urbana,369.0,370.605202736772,-1.6052027367720143
+305001003629,inst pedag claret,5,privado,Aranjuez,urbana,367.0,346.6317022284918,20.368297771508196
+305001003629,inst pedag claret,9,privado,Aranjuez,urbana,350.0,351.9653539750797,-1.9653539750797222
+305001003696,lic san rafael,5,privado,Belén,urbana,338.0,349.53950933742146,-11.539509337421464
+305001003696,lic san rafael,9,privado,Belén,urbana,355.0,355.19702111393394,-0.19702111393394262
+305001003734,inst san carlos,5,privado,Belén,urbana,362.0,351.2700422529501,10.729957747049923
+305001003734,inst san carlos,9,privado,Belén,urbana,353.0,358.56131234656726,-5.561312346567263
+305001003769,col marymount,5,privado,El Poblado,urbana,444.0,371.15969201239585,72.84030798760415
+305001003769,col marymount,9,privado,El Poblado,urbana,431.0,371.57859836353686,59.421401636463145
+305001003785,col milit jose maria cordoba,5,privado,La Candelaria,urbana,329.0,346.9527291833757,-17.95272918337571
+305001003785,col milit jose maria cordoba,9,privado,La Candelaria,urbana,306.0,353.2438436383211,-47.243843638321096
+305001003793,inst salesiano pedro justo berrio,5,privado,Belén,urbana,344.0,353.2338013883069,-9.233801388306915
+305001003793,inst salesiano pedro justo berrio,9,privado,Belén,urbana,346.0,358.97809776102866,-12.978097761028664
+305001003904,inst antioquia,5,privado,La Candelaria,urbana,332.0,337.58342133333537,-5.583421333335366
+305001003947,cent educal conquistadores,5,privado,Altavista,rural,324.0,334.7761571395581,-10.776157139558109
+305001003947,cent educal conquistadores,9,privado,Altavista,rural,330.0,340.05668583766504,-10.056685837665043
+305001003955,comunidad colegio jesus maria,5,privado,Laureles-Estadio,urbana,433.0,374.2119405073753,58.78805949262471
+305001003955,comunidad colegio jesus maria,9,privado,Laureles-Estadio,urbana,423.0,375.82755757463866,47.17244242536134
+305001003963,lic salazar y herrera,5,privado,La América,urbana,370.0,349.7409254760238,20.25907452397621
+305001003963,lic salazar y herrera,9,privado,La América,urbana,356.0,355.1072130122667,0.8927869877333023
+305001004161,col de la presentacion - medellin,5,privado,La América,urbana,339.0,353.63523282508925,-14.635232825089247
+305001004161,col de la presentacion - medellin,9,privado,La América,urbana,368.0,358.2542260854708,9.745773914529195
+305001004200,col calasanz,5,privado,La América,urbana,390.0,350.1559903371405,39.84400966285949
+305001004200,col calasanz,9,privado,La América,urbana,398.0,354.1868276702145,43.813172329785516
+305001004218,col nuestra senora de lourdes,5,contratacion,Aranjuez,urbana,336.0,318.71510395417647,17.28489604582353
+305001004218,col nuestra senora de lourdes,9,contratacion,Aranjuez,urbana,351.0,326.1260545727617,24.87394542723831
+305001004293,colegio de la universidad pontificia bolivariana,5,privado,Laureles-Estadio,urbana,348.0,378.5515749718643,-30.551574971864284
+305001004293,colegio de la universidad pontificia bolivariana,9,privado,Laureles-Estadio,urbana,372.0,379.02901638551816,-7.029016385518162
+305001004315,col santa maria del rosario,5,privado,El Poblado,urbana,370.0,371.7326304385053,-1.7326304385052822
+305001004315,col santa maria del rosario,9,privado,El Poblado,urbana,377.0,372.3039926202096,4.696007379790387
+305001004404,col eucaristico de la milagrosa,5,privado,Buenos Aires,urbana,356.0,346.7947309388125,9.205269061187494
+305001004404,col eucaristico de la milagrosa,9,privado,Buenos Aires,urbana,360.0,353.7751132696934,6.224886730306594
+305001004455,col salesiano el sufragio,5,privado,La Candelaria,urbana,340.0,345.3109078791449,-5.3109078791449065
+305001004455,col salesiano el sufragio,9,privado,La Candelaria,urbana,356.0,351.11303805630206,4.886961943697941
+305001004498,col san ignacio de loyola,5,privado,Laureles-Estadio,urbana,395.0,377.7561077675579,17.24389223244208
+305001004498,col san ignacio de loyola,9,privado,Laureles-Estadio,urbana,418.0,379.8831807781105,38.1168192218895
+305001004501,col sagrados corazones,5,privado,Robledo,urbana,359.0,343.2015203319599,15.798479668040102
+305001004501,col sagrados corazones,9,privado,Robledo,urbana,382.0,347.97875152985137,34.021248470148635
+305001004528,col maria reina del carmelo,5,contratacion,Manrique,urbana,327.0,320.45679599014795,6.543204009852047
+305001004528,col maria reina del carmelo,9,contratacion,Manrique,urbana,344.0,324.277926653804,19.722073346195998
+305001004544,inst tomas carrasquilla,5,contratacion,Buenos Aires,urbana,358.0,317.1413808521811,40.8586191478189
+305001004544,inst tomas carrasquilla,9,contratacion,Buenos Aires,urbana,326.0,324.3453162676064,1.6546837323936074
+305001004579,col palermo de san jose,5,privado,El Poblado,urbana,369.0,364.55583113213095,4.4441688678690525
+305001004579,col palermo de san jose,9,privado,El Poblado,urbana,394.0,364.2999114318457,29.700088568154285
+305001004633,inst jorge robledo,5,privado,Laureles-Estadio,urbana,395.0,376.7085110244131,18.2914889755869
+305001004633,inst jorge robledo,9,privado,Laureles-Estadio,urbana,413.0,377.93359912998534,35.06640087001466
+305001004668,col gimn los pinares,5,privado,El Poblado,urbana,422.0,368.3599204873253,53.640079512674674
+305001004668,col gimn los pinares,9,privado,El Poblado,urbana,415.0,369.0390801677464,45.96091983225358
+305001004731,col ateneo horizontes,5,privado,La América,urbana,318.0,356.36145758294697,-38.36145758294697
+305001004731,col ateneo horizontes,9,privado,La América,urbana,322.0,362.93315482962583,-40.933154829625835
+305001004811,col divino salvador,5,privado,Buenos Aires,urbana,357.0,350.74041388292756,6.259586117072445
+305001004811,col divino salvador,9,privado,Buenos Aires,urbana,354.0,356.4498348958136,-2.4498348958135807
+305001004820,col agustiniano de san nicolas,5,privado,Aranjuez,urbana,329.0,345.0117594079358,-16.011759407935813
+305001004820,col agustiniano de san nicolas,9,privado,Aranjuez,urbana,364.0,350.1077547798649,13.892245220135123
+305001004854,inst educ alvernia,5,oficial,Aranjuez,urbana,309.0,306.8093708804757,2.190629119524317
+305001004854,inst educ alvernia,9,oficial,Aranjuez,urbana,355.0,320.6258426677403,34.3741573322597
+305001004871,col pablo vi,5,contratacion,Manrique,urbana,322.0,320.3681732180676,1.631826781932375
+305001004871,col pablo vi,9,contratacion,Manrique,urbana,333.0,327.35580271073593,5.644197289264071
+305001004901,col san juan bosco,5,privado,Belén,urbana,386.0,346.39776634765394,39.60223365234606
+305001004901,col san juan bosco,9,privado,Belén,urbana,389.0,353.8737258610941,35.1262741389059
+305001004943,col nuestra senora del rosario de chiquinquira,5,privado,Buenos Aires,urbana,362.0,350.56885995259296,11.431140047407041
+305001004943,col nuestra senora del rosario de chiquinquira,9,privado,Buenos Aires,urbana,393.0,354.3408872976652,38.65911270233482
+305001004986,col de la inmaculada,5,privado,Belén,urbana,388.0,348.3823333951602,39.617666604839826
+305001004986,col de la inmaculada,9,privado,Belén,urbana,389.0,353.24381033438715,35.75618966561285
+305001004994,col santa teresita,5,privado,La América,urbana,361.0,347.47233932876713,13.527660671232866
+305001004994,col santa teresita,9,privado,La América,urbana,354.0,353.3236702354564,0.6763297645435955
+305001005036,col san jose de las vegas,5,privado,El Poblado,urbana,412.0,366.0763790661598,45.9236209338402
+305001005036,col san jose de las vegas,9,privado,El Poblado,urbana,426.0,365.32227220874427,60.677727791255734
+305001005109,col la anunciacion,5,privado,Buenos Aires,urbana,344.0,351.24022414630235,-7.240224146302353
+305001005109,col la anunciacion,9,privado,Buenos Aires,urbana,378.0,356.07709648759794,21.92290351240206
+305001005125,col madre antonia cerini,5,privado,El Poblado,urbana,312.0,375.7147815719648,-63.71478157196481
+305001005125,col madre antonia cerini,9,privado,El Poblado,urbana,340.0,375.10590774974025,-35.105907749740254
+305001005150,esc normal superior antioqueña,5,privado,Buenos Aires,urbana,377.0,348.2734887190416,28.72651128095839
+305001005150,esc normal superior antioqueña,9,privado,Buenos Aires,urbana,376.0,356.35904367953793,19.640956320462067
+305001005176,col bethlemitas,5,privado,Laureles-Estadio,urbana,384.0,377.30494718839196,6.695052811608036
+305001005176,col bethlemitas,9,privado,Laureles-Estadio,urbana,405.0,378.1341600613649,26.865839938635077
+305001005184,sem menor de la arquidiocesis de medellin,9,privado,Buenos Aires,urbana,362.0,348.2046894496849,13.795310550315094
+305001005214,col maria auxiliadora,5,privado,La Candelaria,urbana,358.0,340.9403150466079,17.059684953392093
+305001005214,col maria auxiliadora,9,privado,La Candelaria,urbana,387.0,346.28142949919663,40.71857050080337
+305001005257,col teresiano nstra sra de la candelaria,5,privado,La América,urbana,342.0,348.9697628451125,-6.969762845112484
+305001005257,col teresiano nstra sra de la candelaria,9,privado,La América,urbana,372.0,351.98546108605694,20.014538913943056
+305001005265,col latino,5,contratacion,El Poblado,urbana,362.0,337.33234977416976,24.667650225830243
+305001005265,col latino,9,contratacion,El Poblado,urbana,323.0,340.83990831044457,-17.83990831044457
+305001005541,col nuestra madre de las mercedes,5,privado,San Javier,urbana,402.0,329.34191926057684,72.65808073942316
+305001005541,col nuestra madre de las mercedes,9,privado,San Javier,urbana,372.0,335.4434471497996,36.556552850200376
+305001005567,col corazonista,5,privado,La América,urbana,388.0,347.6362820332999,40.36371796670011
+305001005567,col corazonista,9,privado,La América,urbana,404.0,352.9393413764871,51.06065862351289
+305001005621,col barbara micarelli,5,privado,Robledo,urbana,361.0,342.3772177147912,18.622782285208814
+305001005621,col barbara micarelli,9,privado,Robledo,urbana,372.0,346.5198505004163,25.480149499583717
+305001005893,col el hogar de su niño,5,contratacion,San Javier,urbana,360.0,316.4216414815981,43.5783585184019
+305001005893,col el hogar de su niño,9,contratacion,San Javier,urbana,347.0,321.92318841584563,25.07681158415437
+305001005907,col emilia riquelme,5,privado,Aranjuez,urbana,356.0,345.2541615503722,10.745838449627797
+305001005907,col emilia riquelme,9,privado,Aranjuez,urbana,365.0,352.6230084017348,12.376991598265192
+305001005991,gimn los cedros,5,privado,El Poblado,urbana,413.0,370.58067272066137,42.41932727933863
+305001005991,gimn los cedros,9,privado,El Poblado,urbana,363.0,371.27037449181597,-8.270374491815971
+305001006440,esc popular eucaristica zoraida trujillo,5,privado,Doce de Octubre,urbana,335.0,334.6406361800294,0.3593638199706106
+305001006458,esc popular eucaristica camilo c. restrepo,5,privado,Guayabal,urbana,298.0,349.101949420545,-51.101949420545
+305001006458,esc popular eucaristica camilo c. restrepo,9,privado,Guayabal,urbana,314.0,352.59245969346364,-38.59245969346364
+305001006784,col de la compania de maria,5,privado,El Poblado,urbana,398.0,368.54429786802274,29.45570213197726
+305001006784,col de la compania de maria,9,privado,El Poblado,urbana,417.0,369.1088770974162,47.89112290258379
+305001006831,inst musical diego echavarria,5,privado,El Poblado,urbana,393.0,364.6581636251302,28.341836374869786
+305001006831,inst musical diego echavarria,9,privado,El Poblado,urbana,386.0,363.63711571247785,22.36288428752215
+305001007306,col san francisco javier,5,privado,Belén,urbana,366.0,346.4359554276302,19.564044572369824
+305001007306,col san francisco javier,9,privado,Belén,urbana,359.0,351.96046667273777,7.039533327262234
+305001007586,col campestre la colina,5,privado,El Poblado,urbana,382.0,367.0465231671942,14.95347683280579
+305001007586,col campestre la colina,9,privado,El Poblado,urbana,401.0,367.05062186475953,33.949378135240465
+305001007594,inst educ santa juana de lestonac,5,oficial,Doce de Octubre,urbana,367.0,298.7729518661421,68.22704813385792
+305001007594,inst educ santa juana de lestonac,9,oficial,Doce de Octubre,urbana,372.0,307.31003677132946,64.68996322867054
+305001007969,col nuestra senora de la providencia,5,privado,El Poblado,urbana,361.0,375.1459923521009,-14.145992352100905
+305001007969,col nuestra senora de la providencia,9,privado,El Poblado,urbana,312.0,375.19100665199323,-63.191006651993234
+305001009848,i.e. guadalupano la salle,5,privado,Buenos Aires,urbana,296.0,352.5579911045879,-56.55799110458793
+305001009848,i.e. guadalupano la salle,9,privado,Buenos Aires,urbana,360.0,357.7505528426944,2.2494471573056103
+305001010358,col adventista simon bolivar,5,privado,Aranjuez,urbana,325.0,349.811610345306,-24.811610345306008
+305001010358,col adventista simon bolivar,9,privado,Aranjuez,urbana,325.0,353.95123662494836,-28.951236624948365
+305001010781,col montessori,5,privado,El Poblado,urbana,425.0,372.823226274418,52.176773725581995
+305001010781,col montessori,9,privado,El Poblado,urbana,436.0,371.9718500578027,64.02814994219727
+305001011516,colegio santa bertilla boscardin,5,privado,Robledo,urbana,351.0,344.67851578594446,6.321484214055545
+305001011516,colegio santa bertilla boscardin,9,privado,Robledo,urbana,363.0,348.8560727644073,14.143927235592685
+305001011583,col san lucas,9,privado,El Poblado,urbana,344.0,369.98302548084587,-25.983025480845868
+305001011761,inst ferrini - sede robledo,5,contratacion,Robledo,urbana,323.0,319.7794296080873,3.220570391912702
+305001011761,inst ferrini - sede robledo,9,contratacion,Robledo,urbana,356.0,325.96508475716007,30.03491524283993
+305001011770,inst vicarial jesus maestro,5,privado,Manrique,urbana,312.0,332.17737701051493,-20.17737701051493
+305001011770,inst vicarial jesus maestro,9,privado,Manrique,urbana,336.0,336.8682697623762,-0.868269762376201
+305001011877,esc jose gregorio hernandez,5,privado,Castilla,urbana,316.0,342.68074340706863,-26.680743407068633
+305001012156,centro educativo mi dulce hogar,5,contratacion,Manrique,urbana,268.0,324.1568540075628,-56.1568540075628
+305001012181,col san juan eudes,5,contratacion,Robledo,urbana,309.0,321.65681482104867,-12.65681482104867
+305001012181,col san juan eudes,9,contratacion,Robledo,urbana,316.0,328.77461304669924,-12.774613046699244
+305001012857,colegio vid obra de la congregacion mariana,5,privado,Robledo,urbana,347.0,343.98599699003336,3.0140030099666433
+305001012857,colegio vid obra de la congregacion mariana,9,privado,Robledo,urbana,344.0,349.294578051323,-5.294578051323015
+305001013195,col manzanares,5,privado,El Poblado,urbana,324.0,371.65621375293557,-47.65621375293557
+305001013195,col manzanares,9,privado,El Poblado,urbana,325.0,370.3481204375294,-45.34812043752942
+305001013691,col alfred binet,5,privado,Buenos Aires,urbana,335.0,348.277894633988,-13.277894633988012
+305001013691,col alfred binet,9,privado,Buenos Aires,urbana,387.0,354.10898194199376,32.89101805800624
+305001013730,col pestalozzi,5,privado,Belén,urbana,313.0,351.29889193848356,-38.298891938483564
+305001013730,col pestalozzi,9,privado,Belén,urbana,339.0,354.7347542669251,-15.734754266925108
+305001013829,inst parra paris,9,privado,La América,urbana,323.0,352.98663143496015,-29.986631434960145
+305001014248,col parroquial san judas tadeo,5,privado,Castilla,urbana,320.0,342.7559314001911,-22.755931400191116
+305001014248,col parroquial san judas tadeo,9,privado,Castilla,urbana,359.0,347.4259836319126,11.574016368087428
+305001014256,col bautista de castilla,5,privado,Castilla,urbana,325.0,342.7290324698944,-17.729032469894378
+305001014256,col bautista de castilla,9,privado,Castilla,urbana,324.0,350.141201987296,-26.14120198729597
+305001014264,col hispano,9,privado,Laureles-Estadio,urbana,311.0,371.21946559673745,-60.21946559673745
+305001015287,inst educ la candelaria,5,oficial,Popular,urbana,293.0,296.38475499234954,-3.384754992349542
+305001015287,inst educ la candelaria,9,oficial,Popular,urbana,332.0,306.9114039338457,25.08859606615431
+305001015686,inst educ maestro arenas betancur,5,oficial,Castilla,urbana,291.0,310.94414920322646,-19.94414920322646
+305001015686,inst educ maestro arenas betancur,9,oficial,Castilla,urbana,301.0,323.4296200386225,-22.429620038622488
+305001015716,col parroquial ntra señora del buen consejo,5,privado,Castilla,urbana,354.0,340.29394757984596,13.706052420154037
+305001015716,col parroquial ntra señora del buen consejo,9,privado,Castilla,urbana,359.0,347.17446560629304,11.82553439370696
+305001015775,cent educ integ el pacto,5,privado,Doce de Octubre,urbana,352.0,330.7004818335063,21.299518166493726
+305001016003,col madrid campestre,5,privado,Robledo,urbana,344.0,346.0690809780558,-2.0690809780558084
+305001016003,col madrid campestre,9,privado,Robledo,urbana,351.0,350.5102906716426,0.4897093283573781
+305001016089,cent educ autonomo,5,privado,Castilla,urbana,340.0,335.9510343026586,4.048965697341373
+305001016089,cent educ autonomo,9,privado,Castilla,urbana,364.0,344.5686432670076,19.431356732992413
+305001016101,colegio euskadi,5,privado,El Poblado,urbana,350.0,376.7540259231256,-26.754025923125596
+305001016101,colegio euskadi,9,privado,El Poblado,urbana,323.0,377.26683938741246,-54.26683938741246
+305001016127,esc popular eucaristica arzobispo tulio botero salazar,5,privado,Buenos Aires,urbana,332.0,345.35255570929223,-13.352555709292233
+305001016275,col guillermo taborda restrepo,5,privado,Robledo,urbana,365.0,346.80017724879815,18.19982275120185
+305001016275,col guillermo taborda restrepo,9,privado,Robledo,urbana,340.0,352.5863602299605,-12.586360229960519
+305001016542,inst educ el triunfo santa teresa,5,oficial,Doce de Octubre,urbana,298.0,301.98064168011405,-3.980641680114047
+305001016542,inst educ el triunfo santa teresa,9,oficial,Doce de Octubre,urbana,306.0,308.6069251552618,-2.60692515526182
+305001016861,institucion educativa pedagogico integral,9,contratacion,Belén,urbana,279.0,329.0625302688792,-50.062530268879186
+305001016984,esc popular eucaristica julio c. hernandez,5,contratacion,Popular,urbana,303.0,322.08831055139024,-19.088310551390236
+305001016984,esc popular eucaristica julio c. hernandez,9,contratacion,Popular,urbana,333.0,329.2523239639546,3.747676036045391
+305001017298,col arenys del mar,5,contratacion,San Javier,urbana,305.0,320.40663499208233,-15.406634992082331
+305001017298,col arenys del mar,9,contratacion,San Javier,urbana,329.0,326.3164665583111,2.683533441688894
+305001017590,col padre manyanet,5,privado,Belén,urbana,389.0,345.3652209394489,43.634779060551125
+305001017590,col padre manyanet,9,privado,Belén,urbana,384.0,351.17919801167034,32.82080198832966
+305001017719,col graciela vásquez cano,5,privado,Robledo,urbana,333.0,345.14203467559315,-12.142034675593152
+305001017719,col graciela vásquez cano,9,privado,Robledo,urbana,362.0,349.3402687552672,12.659731244732825
+305001018022,inst educ fe y alegria luis amigo,5,oficial,Aranjuez,urbana,288.0,307.3664632389105,-19.366463238910512
+305001018022,inst educ fe y alegria luis amigo,9,oficial,Aranjuez,urbana,306.0,323.09298639969376,-17.092986399693757
+305001018286,col san gabriel de la dolorosa,5,privado,Guayabal,urbana,370.0,338.88314890593495,31.116851094065055
+305001018286,col san gabriel de la dolorosa,9,privado,Guayabal,urbana,334.0,343.000942650713,-9.000942650713
+305001018421,cent educ jesus amigo,5,contratacion,Doce de Octubre,urbana,317.0,319.5751874068814,-2.575187406881412
+305001018421,cent educ jesus amigo,9,contratacion,Doce de Octubre,urbana,334.0,323.3211627908522,10.678837209147787
+305001018839,inst educ madre laura,5,oficial,Buenos Aires,urbana,325.0,309.8265547293258,15.173445270674222
+305001018839,inst educ madre laura,9,oficial,Buenos Aires,urbana,334.0,318.5845304047548,15.415469595245213
+305001019169,inst pedagogico alfa,5,privado,Castilla,urbana,310.0,338.5364548830652,-28.536454883065176
+305001019509,esc hermana alcira castro osorio,5,contratacion,Popular,urbana,316.0,322.09585633128023,-6.095856331280231
+305001019541,col nino jesus,5,contratacion,Manrique,urbana,310.0,321.35457406071816,-11.354574060718164
+305001019541,col nino jesus,9,contratacion,Manrique,urbana,311.0,327.2273737223694,-16.227373722369407
+305001019614,cent educ el principito feliz,5,privado,La Candelaria,urbana,334.0,345.373868933016,-11.373868933016013
+305001019690,inst educ arzobispo tulio botero salazar,5,oficial,Buenos Aires,urbana,296.0,310.39905450284766,-14.399054502847662
+305001019690,inst educ arzobispo tulio botero salazar,9,oficial,Buenos Aires,urbana,311.0,320.1667194992757,-9.1667194992757
+305001019819,col sapiencia,5,privado,Robledo,urbana,374.0,338.8511889659144,35.14881103408561
+305001019827,col panamericano colombo sueco,5,privado,Robledo,urbana,366.0,342.816954189196,23.183045810804003
+305001019827,col panamericano colombo sueco,9,privado,Robledo,urbana,370.0,348.4671264420314,21.532873557968628
+305001019975,cent educ integ bucarelly,5,privado,San Cristóbal,rural,338.0,337.34155509895584,0.6584449010441631
+305001019975,cent educ integ bucarelly,9,privado,San Cristóbal,rural,338.0,342.4456671848009,-4.445667184800925
+305001020094,col emaus,5,contratacion,Popular,urbana,327.0,322.71703949281743,4.282960507182565
+305001020094,col emaus,9,contratacion,Popular,urbana,363.0,329.4541571078405,33.5458428921595
+305001020337,col caminos abiertos,5,privado,San Javier,urbana,351.0,332.23770522609226,18.76229477390774
+305001021228,cent educ los pioneros,5,privado,Belén,urbana,300.0,349.6808578957879,-49.68085789578788
+305001021244,col antares,5,privado,La Candelaria,urbana,306.0,347.1874248834721,-41.18742488347209
+305001021244,col antares,9,privado,La Candelaria,urbana,341.0,351.4846324118923,-10.484632411892278
+305001021261,col gente unida jovenes por la paz - moravia,5,contratacion,Aranjuez,urbana,337.0,322.44139693279203,14.558603067207969
+305001021392,cent educ san antonio de padua,5,privado,Doce de Octubre,urbana,297.0,335.14227867147014,-38.14227867147014
+305001021520,cent educ la campiña,5,privado,Robledo,urbana,356.0,343.92153959364833,12.078460406351667
+305001021821,col gente unida jovenes por la paz-santo domingo,5,contratacion,Popular,urbana,277.0,326.1449591947416,-49.1449591947416
+305001021821,col gente unida jovenes por la paz-santo domingo,9,contratacion,Popular,urbana,328.0,332.07056700507576,-4.070567005075759
+305001021881,col milit general pedro nel ospina,5,privado,La Candelaria,urbana,315.0,344.29086574846895,-29.290865748468946
+305001021881,col milit general pedro nel ospina,9,privado,La Candelaria,urbana,308.0,350.1112570527211,-42.1112570527211
+305001022089,cent integl momentos felices,5,privado,Aranjuez,urbana,369.0,340.10158171531623,28.89841828468377
+305001022135,col coop cacique bitagui,5,contratacion,Popular,urbana,328.0,321.25325852060183,6.7467414793981675
+305001022135,col coop cacique bitagui,9,contratacion,Popular,urbana,292.0,329.53520305228994,-37.535203052289944
+305001022232,inst educ barrio olaya herrera,5,oficial,Robledo,urbana,282.0,308.00168142027303,-26.00168142027303
+305001022232,inst educ barrio olaya herrera,9,oficial,Robledo,urbana,266.0,319.7922317422118,-53.79223174221181
+305001022291,col el señor col the lord college,9,privado,El Poblado,urbana,357.0,357.02731104666117,-0.027311046661168348
+305001022453,cent pedag la magia de aprender,5,contratacion,Manrique,urbana,378.0,320.9567260886705,57.04327391132949
+305001022461,col gente unida jovenes por la paz - luz de oriente,5,contratacion,Manrique,urbana,302.0,323.0347094731131,-21.034709473113082
+305001022461,col gente unida jovenes por la paz - luz de oriente,9,contratacion,Manrique,urbana,307.0,328.38884647222875,-21.38884647222875
+305001022470,col lujan,9,privado,Laureles-Estadio,urbana,315.0,378.18777419411856,-63.18777419411856
+305001022496,institución educativa pequeña maria,5,contratacion,Popular,urbana,398.0,317.2998712562547,80.70012874374532
+305001022496,institución educativa pequeña maria,9,contratacion,Popular,urbana,391.0,325.33289429655196,65.66710570344804
+305001022518,col combos comunidad educativa de base,5,contratacion,La Candelaria,urbana,259.0,326.4000276400625,-67.40002764006249
+305001022534,col gente unida jovenes por la paz - sede villa cafe,5,contratacion,Belén,urbana,351.0,318.4842339994034,32.515766000596614
+305001022569,col fundadores en administracion (ac),5,contratacion,San Javier,urbana,326.0,319.56943463768073,6.430565362319271
+305001022569,col fundadores en administracion (ac),9,contratacion,San Javier,urbana,338.0,325.1483062855315,12.851693714468524
+305001022640,inst educ el bosque,5,oficial,Aranjuez,urbana,286.0,306.91691848930174,-20.916918489301736
+305001022640,inst educ el bosque,9,oficial,Aranjuez,urbana,320.0,318.2472743411743,1.7527256588256819
+305001024125,cent educ momo,5,privado,Castilla,urbana,317.0,338.7405654237592,-21.74056542375922
+305001024229,corporacion cier,9,contratacion,San Cristóbal,rural,268.0,325.6633302868733,-57.663330286873304
+305001024236,centro educativo hogar jesús redentor,5,contratacion,Doce de Octubre,urbana,327.0,319.8353598459294,7.164640154070582
+305001024393,cent educ paraisos de color,5,privado,Aranjuez,urbana,404.0,340.2171960743162,63.78280392568382
+305001024419,col antares,5,privado,Robledo,urbana,284.0,348.5136763520951,-64.5136763520951
+305001024419,col antares,9,privado,Robledo,urbana,315.0,353.0687049839152,-38.06870498391521
+305001024569,col ciencia y vida,5,privado,La Candelaria,urbana,344.0,344.3402143734388,-0.3402143734388119
+305001024569,col ciencia y vida,9,privado,La Candelaria,urbana,337.0,350.9857135924546,-13.985713592454601
+305001025118,cent educ sol y luna,5,privado,Aranjuez,urbana,395.0,340.88741621476254,54.11258378523746
+305001025185,col basico camino de paz,5,contratacion,Villa Hermosa,urbana,305.0,323.24458659930707,-18.24458659930707
+305001025185,col basico camino de paz,9,contratacion,Villa Hermosa,urbana,312.0,327.7585176947623,-15.758517694762304
+305001025487,cent educ caicedo,5,privado,Villa Hermosa,urbana,373.0,328.84993288431303,44.150067115686966
+305001025592,colegio empresarial,5,contratacion,San Antonio de Prado,rural,345.0,323.27719367659813,21.72280632340187
+305001025592,colegio empresarial,9,contratacion,San Antonio de Prado,rural,370.0,330.4816527147985,39.518347285201514
+305001025606,cibercolegio ucn,5,contratacion,Palmitas,rural,365.0,322.3299510300107,42.670048969989296
+305001025606,cibercolegio ucn,9,contratacion,Palmitas,rural,355.0,329.27722776587905,25.722772234120953
+305001025622,cent educ nuevo amanecer,5,contratacion,Manrique,urbana,390.0,316.6633237542565,73.33667624574349
+305001025711,cent educ revivir,5,privado,Santa Cruz,urbana,323.0,339.79795334409044,-16.797953344090445
+305001025711,cent educ revivir,9,privado,Santa Cruz,urbana,317.0,345.17243945682924,-28.17243945682924
+305001025819,col cent fraternal cristiano,5,privado,La Candelaria,urbana,353.0,342.7441421258519,10.255857874148091
+305001025819,col cent fraternal cristiano,9,privado,La Candelaria,urbana,357.0,349.0709872022137,7.929012797786299
+305001025886,c.e. mi segundo hogar,5,privado,Doce de Octubre,urbana,301.0,338.08331065067324,-37.08331065067324
+305001026335,colegio básico santa maria de la cruz,5,contratacion,Manrique,urbana,308.0,318.7172929726488,-10.717292972648806
+305001026343,colegio luis amigo y ferrer,5,contratacion,Robledo,urbana,270.0,325.1449724660958,-55.144972466095794
+305001026343,colegio luis amigo y ferrer,9,contratacion,Robledo,urbana,240.0,331.98748837427195,-91.98748837427195
+405001013912,esc popular eucaristica santa angela,5,contratacion,San Cristóbal,rural,291.0,320.4787181449124,-29.47871814491242
+405001016946,col coop san antonio de prado (ac),5,contratacion,San Antonio de Prado,rural,324.0,327.75292636561056,-3.7529263656105627
+405001016946,col coop san antonio de prado (ac),9,contratacion,San Antonio de Prado,rural,359.0,335.1754761007704,23.824523899229575

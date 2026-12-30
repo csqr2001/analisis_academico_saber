@@ -1,0 +1,9 @@
+modelo,configuracion,entrenamientos,segundos_medio,segundos_suma
+Línea base (media del grado),sin hiperparámetros,50,0.001,0.05
+Regresión lineal múltiple,sin hiperparámetros,50,0.088,4.409
+Bosque aleatorio,por defecto,50,0.345,17.262
+Bosque aleatorio,optimizado con Optuna,50,29.24,1462.005
+LightGBM,por defecto,50,0.026,1.277
+LightGBM,optimizado con Optuna,50,5.756,287.782
+Red neuronal MLP,por defecto,50,0.148,7.417
+Red neuronal MLP,optimizado con Optuna,50,21.589,1079.459

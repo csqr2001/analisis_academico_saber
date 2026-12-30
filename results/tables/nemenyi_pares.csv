@@ -1,0 +1,61 @@
+analisis,modelo_A,modelo_B,dif_rango,p_nemenyi,supera_DC
+50 particiones (validación repetida),Línea base (media del grado),Regresión lineal múltiple,2.18,5.432632121937786e-11,True
+50 particiones (validación repetida),Línea base (media del grado),Bosque aleatorio,2.64,7.771561172376096e-16,True
+50 particiones (validación repetida),Línea base (media del grado),LightGBM,2.78,1.1102230246251565e-16,True
+50 particiones (validación repetida),Línea base (media del grado),Red neuronal MLP,2.4,3.212985433265203e-13,True
+50 particiones (validación repetida),Regresión lineal múltiple,Bosque aleatorio,0.45999999999999996,0.5921145785288988,False
+50 particiones (validación repetida),Regresión lineal múltiple,LightGBM,0.5999999999999996,0.3186445950516321,False
+50 particiones (validación repetida),Regresión lineal múltiple,Red neuronal MLP,0.21999999999999975,0.9574867386035789,False
+50 particiones (validación repetida),Bosque aleatorio,LightGBM,0.13999999999999968,0.9920519709860529,False
+50 particiones (validación repetida),Bosque aleatorio,Red neuronal MLP,0.2400000000000002,0.9422226376673608,False
+50 particiones (validación repetida),LightGBM,Red neuronal MLP,0.3799999999999999,0.7504582308064709,False
+Repetición 1 (10 particiones),Línea base (media del grado),Regresión lineal múltiple,1.9,0.05586808458754888,False
+Repetición 1 (10 particiones),Línea base (media del grado),Bosque aleatorio,2.6,0.002197595601345137,True
+Repetición 1 (10 particiones),Línea base (media del grado),LightGBM,3.0,0.00021424261433133918,True
+Repetición 1 (10 particiones),Línea base (media del grado),Red neuronal MLP,2.5,0.0037302738051944173,True
+Repetición 1 (10 particiones),Regresión lineal múltiple,Bosque aleatorio,0.7000000000000002,0.8599910470208286,False
+Repetición 1 (10 particiones),Regresión lineal múltiple,LightGBM,1.1,0.5261007111218936,False
+Repetición 1 (10 particiones),Regresión lineal múltiple,Red neuronal MLP,0.6000000000000001,0.9153201820711789,False
+Repetición 1 (10 particiones),Bosque aleatorio,LightGBM,0.3999999999999999,0.9799833382926707,False
+Repetición 1 (10 particiones),Bosque aleatorio,Red neuronal MLP,0.10000000000000009,0.9999102168567932,False
+Repetición 1 (10 particiones),LightGBM,Red neuronal MLP,0.5,0.9549548551886442,False
+Repetición 2 (10 particiones),Línea base (media del grado),Regresión lineal múltiple,2.3,0.010067140820813836,True
+Repetición 2 (10 particiones),Línea base (media del grado),Bosque aleatorio,2.6,0.002197595601345137,True
+Repetición 2 (10 particiones),Línea base (media del grado),LightGBM,2.6,0.002197595601345137,True
+Repetición 2 (10 particiones),Línea base (media del grado),Red neuronal MLP,2.5,0.0037302738051944173,True
+Repetición 2 (10 particiones),Regresión lineal múltiple,Bosque aleatorio,0.30000000000000027,0.9932470998209948,False
+Repetición 2 (10 particiones),Regresión lineal múltiple,LightGBM,0.30000000000000027,0.9932470998209948,False
+Repetición 2 (10 particiones),Regresión lineal múltiple,Red neuronal MLP,0.20000000000000018,0.9986029912287665,False
+Repetición 2 (10 particiones),Bosque aleatorio,LightGBM,0.0,1.0,False
+Repetición 2 (10 particiones),Bosque aleatorio,Red neuronal MLP,0.10000000000000009,0.9999102168567932,False
+Repetición 2 (10 particiones),LightGBM,Red neuronal MLP,0.10000000000000009,0.9999102168567932,False
+Repetición 3 (10 particiones),Línea base (media del grado),Regresión lineal múltiple,2.7,0.0012672352768848816,True
+Repetición 3 (10 particiones),Línea base (media del grado),Bosque aleatorio,2.8,0.0007154604626948835,True
+Repetición 3 (10 particiones),Línea base (media del grado),LightGBM,2.8,0.0007154604626948835,True
+Repetición 3 (10 particiones),Línea base (media del grado),Red neuronal MLP,1.7000000000000002,0.1141119531735948,False
+Repetición 3 (10 particiones),Regresión lineal múltiple,Bosque aleatorio,0.09999999999999964,0.9999102168567932,False
+Repetición 3 (10 particiones),Regresión lineal múltiple,LightGBM,0.09999999999999964,0.9999102168567932,False
+Repetición 3 (10 particiones),Regresión lineal múltiple,Red neuronal MLP,1.0,0.6184494805509919,False
+Repetición 3 (10 particiones),Bosque aleatorio,LightGBM,0.0,1.0,False
+Repetición 3 (10 particiones),Bosque aleatorio,Red neuronal MLP,1.0999999999999996,0.526100711121894,False
+Repetición 3 (10 particiones),LightGBM,Red neuronal MLP,1.0999999999999996,0.526100711121894,False
+Repetición 4 (10 particiones),Línea base (media del grado),Regresión lineal múltiple,2.1,0.02484121553783003,True
+Repetición 4 (10 particiones),Línea base (media del grado),Bosque aleatorio,2.4,0.006195940916914777,True
+Repetición 4 (10 particiones),Línea base (media del grado),LightGBM,2.7,0.0012672352768848816,True
+Repetición 4 (10 particiones),Línea base (media del grado),Red neuronal MLP,2.8,0.0007154604626948835,True
+Repetición 4 (10 particiones),Regresión lineal múltiple,Bosque aleatorio,0.2999999999999998,0.9932470998209948,False
+Repetición 4 (10 particiones),Regresión lineal múltiple,LightGBM,0.6000000000000001,0.9153201820711789,False
+Repetición 4 (10 particiones),Regresión lineal múltiple,Red neuronal MLP,0.6999999999999997,0.859991047020829,False
+Repetición 4 (10 particiones),Bosque aleatorio,LightGBM,0.30000000000000027,0.9932470998209948,False
+Repetición 4 (10 particiones),Bosque aleatorio,Red neuronal MLP,0.3999999999999999,0.9799833382926707,False
+Repetición 4 (10 particiones),LightGBM,Red neuronal MLP,0.09999999999999964,0.9999102168567932,False
+Repetición 5 (10 particiones),Línea base (media del grado),Regresión lineal múltiple,1.9,0.05586808458754888,False
+Repetición 5 (10 particiones),Línea base (media del grado),Bosque aleatorio,2.8,0.0007154604626948835,True
+Repetición 5 (10 particiones),Línea base (media del grado),LightGBM,2.8,0.0007154604626948835,True
+Repetición 5 (10 particiones),Línea base (media del grado),Red neuronal MLP,2.5,0.0037302738051944173,True
+Repetición 5 (10 particiones),Regresión lineal múltiple,Bosque aleatorio,0.8999999999999999,0.7080126958856183,False
+Repetición 5 (10 particiones),Regresión lineal múltiple,LightGBM,0.8999999999999999,0.7080126958856183,False
+Repetición 5 (10 particiones),Regresión lineal múltiple,Red neuronal MLP,0.6000000000000001,0.9153201820711789,False
+Repetición 5 (10 particiones),Bosque aleatorio,LightGBM,0.0,1.0,False
+Repetición 5 (10 particiones),Bosque aleatorio,Red neuronal MLP,0.2999999999999998,0.9932470998209948,False
+Repetición 5 (10 particiones),LightGBM,Red neuronal MLP,0.2999999999999998,0.9932470998209948,False

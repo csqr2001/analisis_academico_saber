@@ -1,0 +1,53 @@
+{
+  "modelo": "LightGBM",
+  "clave": "lgbm",
+  "alpha_lasso": 0.020452473770915476,
+  "variables_seleccionadas": [
+    "grado_9",
+    "sector_privado",
+    "sector_contratacion",
+    "comuna_1",
+    "comuna_2",
+    "comuna_3",
+    "comuna_4",
+    "comuna_6",
+    "comuna_7",
+    "comuna_8",
+    "comuna_9",
+    "comuna_10",
+    "comuna_11",
+    "comuna_13",
+    "comuna_14",
+    "comuna_15",
+    "comuna_16",
+    "comuna_50",
+    "comuna_60",
+    "comuna_70",
+    "comuna_80",
+    "comuna_90",
+    "ofrece_5_y_9",
+    "media_comuna_suav",
+    "prop_privado_comuna"
+  ],
+  "variables_descartadas": [
+    "comuna_5",
+    "comuna_12",
+    "zona_urbana"
+  ],
+  "hiperparametros": {
+    "n_estimators": 153,
+    "learning_rate": 0.044287185305958966,
+    "num_leaves": 46,
+    "min_child_samples": 8,
+    "subsample": 0.7290021837658233,
+    "colsample_bytree": 0.37178329722448994,
+    "reg_lambda": 2.4435394650125994
+  },
+  "rmse_validacion_interna_optuna": 24.078277746699257,
+  "ajuste_en_entrenamiento": {
+    "RMSE": 20.37502893581856,
+    "MAE": 15.700499930901335,
+    "R2": 0.6276530683501185
+  },
+  "tiempo_s": 10.709221292000166
+}
