@@ -198,12 +198,12 @@ revisar("No hay documentos Word", not [*RAIZ.rglob("*.doc"), *RAIZ.rglob("*.docx
 
 # Rutas citadas entre comillas invertidas en el README
 texto = (RAIZ / "README.md").read_text(encoding="utf-8")
-rutas = {r for r in re.findall(r"`([\w./-]+)`", texto) if re.match(r"(data|docs|models|notebooks|results|src)/", r)}
+rutas = {r for r in re.findall(r"`([\w./-]+)`", texto) if re.match(r"(dashboard|data|docs|models|notebooks|results|src)/", r)}
 faltan = sorted(r for r in rutas if not (RAIZ / r).exists() and "prueba_rapida" not in r)
 revisar(f"Existen las {len(rutas)} rutas citadas en el README {faltan or ''}", not faltan)
 numeros = lambda tipo: {int(n) for n in re.findall(rf"^\| {tipo} (\d+) \|", texto, flags=re.M)}
-revisar("El README identifica las 32 tablas y las 18 figuras",
-        numeros("Tabla") == set(range(1, 33)) and numeros("Figura") == set(range(1, 19)))
+revisar("El README identifica las 35 tablas y las 20 figuras",
+        numeros("Tabla") == set(range(1, 36)) and numeros("Figura") == set(range(1, 21)))
 
 for ruta in sorted((RAIZ / "notebooks").glob("*.ipynb")):
     nb = nbformat.read(ruta, 4)

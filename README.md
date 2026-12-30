@@ -2,7 +2,7 @@
 
 Repositorio técnico del Proyecto de la Especialización en Analítica de Datos (CUN). **Versión v1.0** (ACA 3).
 
-Equipo: Edwin Javier López Corrales, Laura Vanessa González Beltrán, Jessica Loraine Pérez Zarate,  y Cristian Stiven Quitian Rojas. Director: Andrés Felipe Solís Pino.
+Equipo: Edwin Javier López Corrales, Jessica Loraine Pérez Zarate, Laura Vanessa González Beltrán y Cristian Stiven Quitian Rojas. Director: Andrés Felipe Solís Pino.
 
 ## 1. Descripción general
 
@@ -95,7 +95,7 @@ pip install -r requirements.txt
 | Paso 1 | `src/01_modelado_optuna.py` | Base limpia | `results/experimentos/paso1_comparacion.csv`, `results/metricas_por_particion.csv`, `results/predicciones_oof.csv`, `results/optuna_trials.csv` |
 | Paso 2 | `src/02_pruebas_estadisticas.py` | Paso 1 | Tablas estadísticas y figuras 9, 11 y 12 |
 | Paso 3 | `src/03_modelo_final_shap_ablacion.py` | Pasos 1 y 2 | `results/experimentos/paso3_ablacion_y_modelo_final.csv`, ablación, SHAP y `models/modelo_final_lgbm.joblib` |
-| Paso 4 | `src/04_tablero.py` | Pasos 2 y 3 | `results/tablero/` y figura 18 |
+| Paso 4 | `src/04_tablero.py` | Pasos 2 y 3 | `results/tablero/`, que alimenta el tablero de Power BI |
 | Paso 5 | `src/05_friedman_niveles_estabilidad.py` | Pasos 1 y 2 | Friedman con Nemenyi, niveles de 5.° y 9.°, error por subgrupo y estabilidad por semilla |
 
 Para correr los cinco pasos y la revisión final: `bash run_all.sh`. El cuaderno `notebooks/ACA3_Saber59_Medellin.ipynb` ejecuta los mismos cinco pasos y muestra todos los resultados; se puede abrir desde la raíz o desde `notebooks/`.
@@ -157,6 +157,9 @@ La numeración es la del documento del ACA 3. «Celda [n]» es el número de eje
 | Tabla 30 | Indicadores del tablero | Definiciones del equipo; valores en `src/04_tablero.py` | `results/tablero/kpi.csv` y `results/tablero/indicadores_grupo.csv` |
 | Tabla 31 | Entorno de cómputo y versiones | Registro de la ejecución del 16/12/2026 | `requirements.txt` y `docs/registros_ejecucion/tiempos_2026-12-16.txt` |
 | Tabla 32 | Ficha resumida del modelo final | Redacción del equipo con los resultados de los pasos 2 y 3 | `models/model_card.md` |
+| Tabla 33 | Prueba de Friedman y rangos medios | `src/05_friedman_niveles_estabilidad.py` | `results/tables/friedman_nemenyi.csv` |
+| Tabla 34 | Puntaje de los colegios frente a los rangos de desempeño | `src/05_friedman_niveles_estabilidad.py` | `results/tables/niveles_5_y_9.csv` |
+| Tabla 35 | Error de LightGBM por subgrupo | `src/05_friedman_niveles_estabilidad.py` | `results/tables/error_por_subgrupo.csv` |
 
 **Otras tablas de apoyo del apartado 10.3:** `results/tables/error_y_niveles.csv` y `results/tables/matriz_bandas_9.csv`, generadas por `src/02_pruebas_estadisticas.py`.
 
@@ -195,7 +198,11 @@ La numeración es la del documento del ACA 3. «Celda [n]» es el número de eje
 | Figura 15 | Dependencia SHAP | `src/03_modelo_final_shap_ablacion.py` | `results/figures/figura_shap_dependencia.png` |
 | Figura 16 | SHAP en tres casos individuales | `src/03_modelo_final_shap_ablacion.py` | `results/figures/figura_shap_casos.png` |
 | Figura 17 | SHAP y permutación | `src/03_modelo_final_shap_ablacion.py` | `results/figures/figura_shap_vs_permutacion.png` |
-| Figura 18 | Maqueta del tablero | `src/04_tablero.py` | `results/figures/figura_tablero_maqueta.png` |
+| Figura 18 | Tablero exploratorio en Power BI | Captura de `dashboard/Tablero_Saber_Medellin.pbix` | `dashboard/Captura_tablero.png` |
+| Figura 19 | Diagrama de diferencia crítica de Nemenyi | `src/05_friedman_niveles_estabilidad.py` | `results/figures/figura_diferencia_critica.png` |
+| Figura 20 | Puntajes de 5.° y 9.° frente a los cortes de nivel | `src/05_friedman_niveles_estabilidad.py` | `results/figures/figura_error_niveles_5_y_9.png` |
+
+El paso 4 también dibuja `results/figures/figura_tablero_maqueta.png`, la maqueta con la que se diseñó el tablero. No aparece en el documento.
 
 (*) Son las imágenes que el equipo publicó en la v0.2 y están idénticas en el documento. El código con el que se dibujaron no quedó guardado en los cuadernos; se indica dónde están los valores que muestran.
 

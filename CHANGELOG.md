@@ -30,6 +30,8 @@
 | `results/figures/figura*.png` (8 imágenes) | `results/aca2/figures/` |
 | `results/tables/metricas_por_particion.csv` | `results/aca2/tables/metricas_por_particion.csv` |
 
+Las ocho imágenes de v0.2 pueden conservarse también en `results/figures/`; son iguales a las de `results/aca2/figures/`.
+
 **Retirados**: el documento Word, que se entrega aparte, y la copia repetida de `metricas_por_particion.csv` en `results/tables/`.
 
 ## v0.2 · ACA 2
