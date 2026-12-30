@@ -2,7 +2,7 @@
 
 Repositorio técnico del Proyecto de la Especialización en Analítica de Datos (CUN). **Versión v1.0** (ACA 3).
 
-Equipo: Edwin Javier López Corrales, Jessica Loraine Pérez Zarate, Laura Vanessa González Beltrán y Cristian Stiven Quitian Rojas. Director: Andrés Felipe Solís Pino.
+Equipo: Edwin Javier López Corrales, Laura Vanessa González Beltrán, Jessica Loraine Pérez Zarate,  y Cristian Stiven Quitian Rojas. Director: Andrés Felipe Solís Pino.
 
 ## 1. Descripción general
 
